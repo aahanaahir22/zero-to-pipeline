@@ -268,3 +268,5 @@ svg {
     transition: none !important;
   }
 }
+button[aria-pressed=true]{color:white;background:#17604c}
+@media print{header,button,nav{display:none!important}.panel{background:white;color:black}}

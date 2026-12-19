@@ -124,24 +124,86 @@ const slides = [
   ],
 ];
 const pdf = "reports/Zero_to_Pipeline_Case_Study.pdf";
+slides.push(
+  [
+    "Commercial risk",
+    "What does a discount cost?",
+    "At 40 hours and $12 per hour, cutting an illustrative $800 quote to $600 reduces gross profit from $320 to $120.",
+    "−62.5%",
+    "A hypothetical decision. Try another eight hours of revisions.",
+  ],
+  [
+    "Qualification",
+    "Find the weak assumption",
+    "Compare fit and urgency with evidence of budget and decision authority. Record unanswered questions before advancing the deal.",
+    "5 signals",
+    "Open the scorecard and change a weight.",
+  ],
+  [
+    "Measurement",
+    "A reply is not a sale",
+    "Aggregate totals cannot establish where individual buyers left the process. Link each pitch to an account and first meeting.",
+    "22% replies",
+    "55 positive responses divided by 250 pitches.",
+  ],
+  [
+    "Planning",
+    "Capacity changes the forecast",
+    "At a 22% response rate and 2% reply-to-close assumption, 250 pitches imply 1.1 expected customers before capacity limits.",
+    "$880 model",
+    "Compare this illustrative expectation with the $800 reported sale.",
+  ],
+  [
+    "Future test",
+    "Can this repeat?",
+    "Plan two message variants across 100 qualified prospects over 30 days. Track outcomes by account and review after the follow-up window.",
+    "$2k target",
+    "The two-customer goal is a planning assumption.",
+  ],
+);
+const paths = {
+  "Full story": [0, 1, 2, 3, 4, 5, 6, 7, 12, 10, 11, 13, 8, 14, 9],
+  Sales: [3, 4, 5, 10, 9],
+  "Business development": [0, 1, 2, 5, 14],
+  Operations: [11, 12, 13, 8],
+  Growth: [3, 7, 12, 14],
+  "Customer success": [4, 6, 8, 9],
+  Solutions: [2, 4, 6, 10],
+};
 function brief() {
   main.innerHTML = `<div class="deck"><div class="row"><small>OWNER-REPORTED / OCTOBER 2026</small>${button("Full screen", "full")}<a href="${pdf}" download>Executive PDF</a></div><div id="slide"></div><div><div class="track"><i></i></div><div class="row">${button("← Previous", "prev")}<span id="position"></span>${button("Next →", "next")}<a href="./#analytics">Sales intelligence</a></div></div></div>
 <section><h2>India to Dubai</h2><details open><summary>Toggle route graphic</summary><svg viewBox="0 0 600 175" role="img" aria-label="Schematic commercial route from India to Dubai"><path fill="none" stroke="#176B52" stroke-width="4" class="route" d="M500 118 Q300 -70 100 118"/><circle cx="100" cy="118" r="8"/><circle cx="500" cy="118" r="8"/><text x="60" y="155">Dubai, UAE</text><text x="480" y="155">India</text></svg></details>October 2 · Campaign start → October 10 · Dubai agreement → approximately one month of implementation. <a href="https://freezoneb2b.vercel.app/">View FreeZone B2B</a></section>`;
-  let i = 0;
-  function turn(n) {
-    i = Math.max(0, Math.min(9, n));
-    const [topic, h, copy, value, note] = slides[i];
-    $("#slide").innerHTML =
-      `<div class="spread"><div><small>${topic}</small><h1>${h}</h1><p>${copy}</p><details><summary>Presenter notes</summary>${note}</details></div><div class="photo"><span class="number">${value}</span>${i === 6 ? '<a href="https://freezoneb2b.vercel.app/">Open delivered website</a>' : ""}</div></div>`;
-    $("#position").textContent = i + 1 + " / 10";
-    $(".track i").style.width = (i + 1) * 10 + "%";
-    $("#prev").disabled = !i;
-    $("#next").disabled = i === 9;
+  let i = 0,
+    order = paths["Full story"];
+  $(".deck").insertAdjacentHTML(
+    "afterbegin",
+    '<div class="grid">' +
+      select("role", Object.keys(paths), null, "Choose a tour") +
+      '<label>Jump to chapter<select id="jump"></select></label></div>',
+  );
+  function changeTour() {
+    order = paths[$("[name=role]").value];
+    $("#jump").innerHTML = options(order.map((k) => slides[k][0]));
+    turn(0);
   }
-  turn(0);
+  $("[name=role]").onchange = changeTour;
+  $("#jump").onchange = () => turn($("#jump").selectedIndex);
+  function turn(n) {
+    i = Math.max(0, Math.min(order.length - 1, n));
+    const [topic, h, copy, value, note] = slides[order[i]];
+    $("#jump").selectedIndex = i;
+    $("#slide").innerHTML =
+      `<div class="spread"><div><small>${topic}</small><h1>${h}</h1><p>${copy}</p><details><summary>Presenter notes</summary>${note}</details></div><div class="photo"><span class="number">${value}</span>${order[i] === 6 ? '<a href="https://freezoneb2b.vercel.app/">Open delivered website</a>' : ""}</div></div>`;
+    $("#position").textContent = i + 1 + " / " + order.length;
+    $(".track i").style.width = ((i + 1) * 100) / order.length + "%";
+    $("#prev").disabled = !i;
+    $("#next").disabled = i === order.length - 1;
+  }
+  changeTour();
   $("#next").onclick = () => turn(i + 1);
   $("#prev").onclick = () => turn(i - 1);
   document.onkeydown = (ev) => {
+    if (ev.target.tagName === "SELECT") return;
     if (ev.key === "ArrowRight") turn(i + 1);
     if (ev.key === "ArrowLeft") turn(i - 1);
   };
