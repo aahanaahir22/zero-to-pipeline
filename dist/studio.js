@@ -364,7 +364,7 @@ function accounts() {
         })
         .join(
           "",
-        )}</div><div class="grid">${select("bulk", Sales.stages, null, "Move selected to")}${button("Apply stage", "apply")}</div><div class="board">${Sales.stages
+        )}</div><div class="grid">${select("bulk", Sales.stages, null, "Move selected to")}${button("Apply stage", "apply")}</div><div class="board" tabindex="0" role="region" aria-label="Opportunity stage board">${Sales.stages
         .map(
           (s, i) =>
             `<div class="lane" data-lane="${i}">${s}${list
@@ -463,3 +463,4 @@ function accounts() {
     }
   };
 }
+

@@ -1,1 +1,14 @@
-{"framework":null,"outputDirectory":"dist","buildCommand":null}
+{
+  "framework": null,
+  "outputDirectory": "dist",
+  "buildCommand": null,
+  "headers": [
+    {"source": "/owner.html", "headers": [
+      {"key":"Cache-Control","value":"no-store, private"},
+      {"key":"X-Robots-Tag","value":"noindex, nofollow"},
+      {"key":"Content-Security-Policy","value":"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"},
+      {"key":"Referrer-Policy","value":"no-referrer"}
+    ]},
+    {"source": "/assets/fonts/(.*)", "headers":[{"key":"Cache-Control","value":"public, max-age=86400"}]}
+  ]
+}

@@ -1,14 +1,14 @@
 @font-face {
   font-family: Poster;
-  src: url(assets/fonts/BebasNeue_400Regular.ttf);
+  src: url(assets/fonts/BebasNeue_400Regular.woff2);
 }
 @font-face {
   font-family: Space;
-  src: url(assets/fonts/SpaceGrotesk_400Regular.ttf);
+  src: url(assets/fonts/SpaceGrotesk_400Regular.woff2);
 }
 @font-face {
   font-family: Mono;
-  src: url(assets/fonts/DMMono_400Regular.ttf);
+  src: url(assets/fonts/DMMono_400Regular.woff2);
 }
 * {
   box-sizing: border-box;

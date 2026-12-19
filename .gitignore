@@ -1,8 +1,6 @@
-.env*
-.vercel/
-node_modules/
 .DS_Store
-__pycache__/
-*.csv
-*backup*.json
-private/
+node_modules/
+.env
+.env.*
+!.env.example
+*.inspect.ndjson
