@@ -287,6 +287,7 @@ function kit() {
       "Sales kit",
       "Reusable planning resources. Download a worksheet or fill in an editable PDF. Customer documents stay private.",
     ) +
+    input("filterKit", "", "Search by title or file type") +
     '<div class="grid">' +
     resources
       .map(
@@ -295,9 +296,27 @@ function kit() {
       )
       .join("") +
     "</div>";
+  const filter = $("[name=filterKit]");
+  filter.oninput = () =>
+    document
+      .querySelectorAll("article")
+      .forEach(
+        (a) =>
+          (a.hidden = !a.textContent
+            .toLowerCase()
+            .includes(filter.value.toLowerCase())),
+      );
 }
 function route() {
-  const pages = { brief, accounts, forecast, campaign, practice, kit };
+  const pages = {
+    brief,
+    accounts,
+    forecast,
+    campaign,
+    practice,
+    kit,
+    decisions,
+  };
   const id = location.hash.slice(1);
   document.onkeydown = null;
   const page = Object.hasOwn(pages, id) ? id : "brief";

@@ -6,9 +6,17 @@ I sold a custom B2B website for **$800** eight days after starting the campaign.
 
 **[Play the deal replay](https://zero-to-pipeline-aahana.vercel.app/) · [Read the one-page case study](dist/reports/Zero_to_Pipeline_Case_Study.pdf) · [Explore FreeZone B2B](https://freezoneb2b.vercel.app/)**
 
+[Try the counteroffer simulator](https://zero-to-pipeline-aahana.vercel.app/studio.html#decisions)
+
+**Would you take $600 for an $800 build?** In this hypothetical exercise, 40 hours at $12 leave $120 gross profit on the discounted offer. Add eight revision hours and only $24 remains. Compare a smaller scope, a change order and milestone payments. These are practice decisions, separate from the reported Dubai sale.
+
+The 15-slide recruiter deck includes six shorter tours. The kit includes 12 editable Word worksheets alongside the original 18 resources. Regenerate those additions with `python scripts/worksheets.py` using python-docx after building the original kit.
+
+Run `python analytics/check.py` for a synthetic SQLite example that reconciles two payments against multiple meetings without duplicating revenue. The SQL returns one row per opportunity. Dates use ISO calendar days, amounts use cents and probabilities use fractions.
+
 ## Three ways to explore the sale
 
-[Story and replay](https://zero-to-pipeline-aahana.vercel.app/) · [Ten-slide recruiter presentation](https://zero-to-pipeline-aahana.vercel.app/studio.html#brief) · [Strategy workbench](https://zero-to-pipeline-aahana.vercel.app/studio.html#accounts) · [18 sales resources](https://zero-to-pipeline-aahana.vercel.app/studio.html#kit)
+[Story and replay](https://zero-to-pipeline-aahana.vercel.app/) · [Ten-slide recruiter presentation](https://zero-to-pipeline-aahana.vercel.app/studio.html#brief) · [Strategy workbench](https://zero-to-pipeline-aahana.vercel.app/studio.html#accounts) · [30 sales resources](https://zero-to-pipeline-aahana.vercel.app/studio.html#kit)
 
 In three minutes, open the presentation and use the arrow keys to review the sale. Compare $800 of owner-reported revenue with the separate illustrative forecast. In Prospects, enter the sandbox and create a test account. Move it from Discovery to Proposal and inspect the recorded date.
 
