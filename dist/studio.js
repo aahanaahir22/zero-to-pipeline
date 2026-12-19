@@ -162,6 +162,7 @@ slides.push(
   ],
 );
 const paths = {
+  "Three-minute pitch": [0,3,4,5,6,7,14,9],
   "Full story": [0, 1, 2, 3, 4, 5, 6, 7, 12, 10, 11, 13, 8, 14, 9],
   Sales: [3, 4, 5, 10, 9],
   "Business development": [0, 1, 2, 5, 14],
@@ -171,10 +172,10 @@ const paths = {
   Solutions: [2, 4, 6, 10],
 };
 function brief() {
-  main.innerHTML = `<div class="deck"><div class="row"><small>OWNER-REPORTED / OCTOBER 2026</small>${button("Full screen", "full")}<a href="${pdf}" download>Executive PDF</a></div><div id="slide"></div><div><div class="track"><i></i></div><div class="row">${button("← Previous", "prev")}<span id="position"></span>${button("Next →", "next")}<a href="./#analytics">Sales intelligence</a></div></div></div>
+  main.innerHTML = `<div class="deck"><div class="row"><small>OWNER-REPORTED / OCTOBER 2026</small>${button("Full screen", "full")}<a href="${pdf}" download>Executive PDF</a></div><div id="slide"></div><div><div class="track"><i></i></div><div class="row">${button("← Previous", "prev")}<span id="position"></span>${button("Next →", "next")}<a href="#intelligence">Sales intelligence</a><a href="#map">International route</a></div></div></div>
 <section><h2>India to Dubai</h2><details open><summary>Toggle route graphic</summary><svg viewBox="0 0 600 175" role="img" aria-label="Schematic commercial route from India to Dubai"><path fill="none" stroke="#176B52" stroke-width="4" class="route" d="M500 118 Q300 -70 100 118"/><circle cx="100" cy="118" r="8"/><circle cx="500" cy="118" r="8"/><text x="60" y="155">Dubai, UAE</text><text x="480" y="155">India</text></svg></details>October 2 · Campaign start → October 10 · Dubai agreement → approximately one month of implementation. <a href="https://freezoneb2b.vercel.app/">View FreeZone B2B</a></section>`;
   let i = 0,
-    order = paths["Full story"];
+    order = paths["Three-minute pitch"];
   $(".deck").insertAdjacentHTML(
     "afterbegin",
     '<div class="grid">' +
@@ -193,7 +194,7 @@ function brief() {
     const [topic, h, copy, value, note] = slides[order[i]];
     $("#jump").selectedIndex = i;
     $("#slide").innerHTML =
-      `<div class="spread"><div><small>${topic}</small><h1>${h}</h1><p>${copy}</p><details><summary>Presenter notes</summary>${note}</details></div><div class="photo"><span class="number">${value}</span>${order[i] === 6 ? '<a href="https://freezoneb2b.vercel.app/">Open delivered website</a>' : ""}</div></div>`;
+      `<div class="spread"><div><small>${topic}</small><h1>${h}</h1><p>${copy}</p><details><summary>Presenter notes</summary>${note}</details></div><div class="photo" style="${order[i] === 6 ? "background-image:linear-gradient(0deg,#111313dd,transparent),url(assets/freezone-public.jpg)" : ""}"><span class="number">${value}</span>${order[i] === 6 ? '<a href="https://freezoneb2b.vercel.app/">Open delivered website</a>' : ""}</div></div>`;
     $("#position").textContent = i + 1 + " / " + order.length;
     $(".track i").style.width = ((i + 1) * 100) / order.length + "%";
     $("#prev").disabled = !i;
@@ -249,10 +250,10 @@ function accounts() {
   main.innerHTML =
     title(
       "Prospect intelligence",
-      'Local planning records stay on this browser. The anonymized Dubai sale is in the <a href="./#pipeline">original CRM</a>.',
+      'Non-confidential planning records stay on this browser. For sensitive records, use the encrypted vault. The anonymized Dubai sale is in the <a href="./#pipeline">original CRM</a>.',
     ) +
     `<div class="row">${button(sandbox ? "Return to working records" : "Enter sandbox", "switch")}<strong>${sandbox ? "Sandbox · practice only" : "Working records"}</strong>${button("Add prospect", "create")}${button("Export CSV", "export")}</div><label>Import CSV using the export headers<input type="file" id="csv" accept=".csv"></label><div id="edit"></div>
-<details><summary>Scoring weights · missing evidence earns zero</summary><form id="weights" class="grid">${Sales.dimensions.map((k, i) => input(k, db.weights[i], k, "number", "required")).join("")}<button>Apply weights</button></form></details>
+<details><summary>Scoring weights · missing evidence reduces coverage</summary><form id="weights" class="grid">${Sales.dimensions.map((k, i) => input(k, db.weights[i], k, "number", "required")).join("")}<button>Apply weights</button></form></details>
 <form class="grid" id="filter">${input("q", "", "Search all fields")}${select("stage", ["All stages", ...Sales.stages])}${select("order", ["Score", "Value", "Follow-up", "Market"])}${select("due", ["All dates", "Due today or overdue"])}<button>Save view</button></form><div class="row" id="views"></div><div id="results"></div>`;
   $("#switch").onclick = () => {
     sandbox = !sandbox;
@@ -329,7 +330,7 @@ function accounts() {
   function draw() {
     const { q, stage, order, due } = values(filter),
       today = new Date().toLocaleDateString("sv-SE");
-    const score = (r) => Sales.score(r, db.weights);
+    const score = (r) => Intel.qualification(r, db.weights).conservative;
     const list = rows
       .filter(
         (r) =>
@@ -376,7 +377,7 @@ function accounts() {
         )
         .join(
           "",
-        )}</div>${list.map((r) => `<article><label><input type="checkbox" value="${rows.indexOf(r)}"> ${e(r.Company)} · ${e(r.Market)} · ${e(r.Stage)}</label><b>${score(r).toFixed(1)} / 100</b> · ${Sales.dimensions.map((k) => k + " " + (r[k] || "unknown")).join(" / ")}<p>${r.FollowUp && r.FollowUp <= today ? "Follow-up due · " : ""}${e(r.Next || "Confirm " + (Sales.dimensions.find((k) => !r[k]) || "decision date"))} ${e(r.FollowUp)}</p><button data-row="${rows.indexOf(r)}">Details & history</button> · ${Math.floor((Date.now() - Date.parse(r.history[0].split(" · ")[0])) / 86400000)} days on file</article>`).join("") || "<p>Add or import an account to start.</p>"}`;
+        )}</div>${list.map((r) => `<article><label><input type="checkbox" value="${rows.indexOf(r)}"> ${e(r.Company)} · ${e(r.Market)} · ${e(r.Stage)}</label><b>${score(r).toFixed(1)} / 100</b> · ${Math.round(Intel.qualification(r,db.weights).coverage*100)}% evidence coverage · ${Sales.dimensions.map((k) => k + " " + (r[k] === "" || r[k] == null ? "unknown" : e(r[k]))).join(" / ")}<p>${r.FollowUp && r.FollowUp <= today ? "Follow-up due · " : ""}${e(r.Next || "Confirm " + (Sales.dimensions.find((k) => !r[k]) || "decision date"))} ${e(r.FollowUp)}</p><button data-row="${rows.indexOf(r)}">Details & history</button> · ${Math.floor((Date.now() - Date.parse(r.history[0].split(" · ")[0])) / 86400000)} days on file</article>`).join("") || "<p>Add or import an account to start.</p>"}`;
     document.querySelectorAll("[data-row]").forEach((b) => {
       b.onclick = () => edit(rows[b.dataset.row]);
       b.ondragstart = (ev) =>
