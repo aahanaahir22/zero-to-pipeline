@@ -53,3 +53,10 @@ html{scroll-padding-top:86px;scroll-behavior:smooth}body{font-family:Space, sans
 .pitch-grid i{display:block;aspect-ratio:1;background:#dfff42;border-radius:50%}
 @media(prefers-reduced-motion:no-preference){.pitch-grid i{animation:arrive .28s backwards}@keyframes arrive{from{opacity:0;transform:translateY(10px)}}}
 .hero-actions{flex-wrap:wrap}
+.review-suite{background:#f4f1e8;color:#111313;display:grid;grid-template-columns:1fr 1.2fr;gap:4vw;align-items:center;padding:5vw}
+.review-suite h2{font:normal clamp(48px,6vw,100px)/.95 Bebas,sans-serif;margin:.25em 0}
+.review-suite p{font:18px/1.5 Space,sans-serif}
+.review-suite small{font:13px DMMono,monospace}
+.review-suite a{display:inline-block;color:#12543e;font-weight:bold;text-decoration:underline;margin:12px 16px 12px 0}
+.review-suite video{width:100%;aspect-ratio:1.6;background:#111313;object-fit:contain}
+@media(max-width:760px){.review-suite{grid-template-columns:1fr;padding:26px 18px}}
