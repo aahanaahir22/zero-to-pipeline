@@ -6,6 +6,12 @@ I sold a custom B2B website for **$800** eight days after starting the campaign.
 
 **[Play the deal replay](https://zero-to-pipeline-aahana.vercel.app/) · [Read the one-page case study](dist/reports/Zero_to_Pipeline_Case_Study.pdf) · [Explore FreeZone B2B](https://freezoneb2b.vercel.app/)**
 
+## Three ways to explore the sale
+
+[Story and replay](https://zero-to-pipeline-aahana.vercel.app/) · [Ten-slide recruiter presentation](https://zero-to-pipeline-aahana.vercel.app/studio.html#brief) · [Strategy workbench](https://zero-to-pipeline-aahana.vercel.app/studio.html#accounts) · [18 sales resources](https://zero-to-pipeline-aahana.vercel.app/studio.html#kit)
+
+In three minutes, open the presentation and use the arrow keys to review the sale. Compare $800 of owner-reported revenue with the separate illustrative forecast. In Prospects, enter the sandbox and create a test account. Move it from Discovery to Proposal and inspect the recorded date.
+
 ## The conversation that shaped the sale
 
 The customer knew how he wanted his B2B business to work. He needed someone to translate that idea into a website. During discovery, I asked him to walk me through the business model and the scope he had in mind. That gave us a shared starting point for what I would build.
@@ -85,3 +91,20 @@ The checks cover scoring, invalid payments, duplicate IDs, CSV round trips, repl
 Serve **dist/** as the static output directory. The Vercel configuration is included at the repository root. Browser data belongs to the current origin and profile. Moving between localhost and Vercel starts a separate workspace. Export a JSON backup before clearing storage. Save attachments separately because the backup contains only their metadata.
 
 Anyone using the same browser profile can open the workspace. Use fictional or redacted records in demos. Keep client files and exported backups out of Git. Font licenses are included in [assets/fonts](dist/assets/fonts).
+
+## Strategy workbench reference
+
+The static studio uses sales.js for arithmetic and record rules, studio.js for presentation and accounts, and labs.js for experiments, planning and rehearsal. Its localStorage key is ztp.studio.1. Working prospects and the sandbox are separate arrays. The original seven-stage CRM remains available independently. CSV moves flat prospect fields only. Views, notes in stage history and scoring settings stay in browser storage. Use anonymized working data on shared devices.
+
+| Field | Interpretation |
+| --- | --- |
+| Company and Market | Trimmed case-insensitive duplicate key |
+| Fit, Need, Access, Potential, Urgency | Ratings from 0 to 100, weighted 25/25/15/20/15 by default. Blank ratings contribute zero |
+| Value and Probability | USD and percentage. Weighted forecast sums their products divided by 100 for open records |
+| FollowUp and Stage | Local calendar reminder and current commercial stage |
+| Framework and Evidence | Selected qualification guide and user notes |
+| Campaign 02 | User-entered future activity. B minus A compares response and meeting percentages descriptively |
+
+At 250 monthly pitches × 22% replies × 2% closes × $800 the forecast is $880 before costs. Adjust capacity and enter costs to explore feasibility. This scenario is independent of the historical result. Practice paths are fictional. No automated sending or cross-device synchronization.
+
+Run `node tests/sales.test.cjs` alongside the original tests. Regenerate the editable guides with Python ReportLab using `python scripts/kit.py` and the four workbooks with `node scripts/kit.mjs` in an environment with @oai/artifact-tool. Deploy dist as the static output directory.
