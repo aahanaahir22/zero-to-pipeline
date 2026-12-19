@@ -1,0 +1,270 @@
+@font-face {
+  font-family: Poster;
+  src: url(assets/fonts/BebasNeue_400Regular.ttf);
+}
+@font-face {
+  font-family: Space;
+  src: url(assets/fonts/SpaceGrotesk_400Regular.ttf);
+}
+@font-face {
+  font-family: Mono;
+  src: url(assets/fonts/DMMono_400Regular.ttf);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f1e8;
+  color: #111313;
+  font:
+    17px/1.5 Space,
+    sans-serif;
+}
+header,
+nav,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  padding: 16px 5vw;
+  background: #111313;
+  color: white;
+  justify-content: space-between;
+}
+a {
+  color: inherit;
+  text-underline-offset: 5px;
+}
+nav a {
+  padding: 8px;
+  font-size: 15px;
+  text-decoration: none;
+}
+nav a[aria-current],
+.brand {
+  color: #dfff42;
+}
+.brand {
+  font: bold 23px Space;
+  text-decoration: none;
+}
+main {
+  padding: 4vw 6vw;
+  max-width: 1650px;
+  margin: auto;
+}
+h1,
+h2,
+.number {
+  font: normal clamp(50px, 7vw, 114px)/0.95 Poster;
+  margin: 0.28em 0;
+  text-wrap: balance;
+}
+h2 {
+  font-size: 38px;
+}
+small,
+summary {
+  font:
+    14px/1.6 Mono,
+    monospace;
+}
+summary {
+  cursor: pointer;
+  padding: 13px 0;
+}
+p {
+  max-width: 65ch;
+}
+.spread {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 4vw;
+  align-items: center;
+}
+.photo {
+  position: relative;
+  background:
+    linear-gradient(0deg, #111313ed, transparent 85%),
+    url(assets/dubai-editorial.webp) center/cover;
+  color: white;
+  padding: 2rem;
+  min-height: 46vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+.photo .number {
+  color: #dfff42;
+  font-size: clamp(74px, 10vw, 170px);
+}
+.deck {
+  background: #111313;
+  color: #f4f1e8;
+  padding: 4vw;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.deck:fullscreen {
+  overflow: auto;
+}
+.deck p {
+  font-size: clamp(18px, 1.6vw, 26px);
+}
+.deck small {
+  color: #dfff42;
+}
+.track {
+  height: 5px;
+  background: #424744;
+  margin: 20px 0;
+}
+.track i {
+  display: block;
+  height: 100%;
+  background: #dfff42;
+  transition: width 0.4s;
+}
+button,
+.cta {
+  font: 600 15px Space;
+  background: #dfff42;
+  border: 1px solid #111313;
+  color: #111313;
+  cursor: pointer;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: inline-block;
+}
+button:hover,
+.cta:hover {
+  background: #ff926d;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  font: 16px Space;
+  padding: 11px;
+  border: 1px solid #878981;
+  background: white;
+  color: #111313;
+}
+label {
+  display: block;
+  font-size: 15px;
+}
+label input[type="checkbox"] {
+  width: auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+section,
+details,
+article {
+  border-top: 1px solid;
+  padding: 14px 0;
+  margin: 16px 0;
+}
+article {
+  overflow-wrap: anywhere;
+}
+.panel {
+  padding: 24px;
+  background: #17604c;
+  color: white;
+}
+.panel b {
+  font: 40px Poster;
+  display: block;
+}
+.board {
+  display: flex;
+  overflow: auto;
+  gap: 12px;
+}
+.lane {
+  min-width: 230px;
+  background: #e4e0d6;
+  padding: 14px;
+}
+.lane button {
+  width: 100%;
+  text-align: left;
+  margin: 6px 0;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.lane button:hover {
+  background: #dfff42;
+}
+#notice:not(:empty) {
+  position: fixed;
+  bottom: 10px;
+  left: 5vw;
+  padding: 12px;
+  background: #111313;
+  color: white;
+}
+svg {
+  width: 100%;
+  max-height: 230px;
+}
+.route {
+  stroke-dasharray: 8 5;
+  animation: travel 2s linear infinite;
+}
+@keyframes travel {
+  to {
+    stroke-dashoffset: -52;
+  }
+}
+@keyframes in {
+  from {
+    opacity: 0.3;
+    transform: translateY(12px);
+  }
+}
+.spread {
+  animation: in 0.32s ease-out;
+}
+@media (max-width: 740px) {
+  .spread {
+    grid-template-columns: 1fr;
+  }
+  .photo {
+    min-height: 220px;
+  }
+  nav {
+    gap: 0;
+  }
+  main {
+    padding: 18px;
+  }
+  .deck {
+    padding: 18px;
+  }
+  .deck h1 {
+    font-size: 45px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
