@@ -137,7 +137,7 @@ function decisions() {
     '</form><section id="offer"></section><div id="verdict" aria-live="polite"></div>';
   const form = $("#terms");
   let scenario = 0,
-    pick = 0;
+    pick = 0, follow = "none";
   function show() {
     if (!form.checkValidity()) {
       $("#verdict").textContent = "Enter four nonnegative numbers.";
@@ -146,8 +146,8 @@ function decisions() {
     const { fee, hours, cost, extra } = values(form);
     const rows = deals[scenario][2].map(
       ([label, price, time, advance, note, mid = 0]) => {
-        const amount = fee * price,
-          effort = time ? hours * time + Number(extra) : 0,
+        const amount = fee * price + (follow === "change" && time ? 120 : 0),
+          effort = time ? hours * time + Number(extra) + (follow === "free" || follow === "change" ? 8 : 0) : 0,
           expense = effort * cost;
         return {
           label,
@@ -170,7 +170,7 @@ function decisions() {
     $("#verdict").innerHTML =
       `<div class="panel"><small>${x.label} / Gross profit if accepted</small><b>${usd(x.profit)}</b>${usd(x.amount)} fee − ${usd(x.expense)} direct cost · ${x.amount ? ((x.profit * 100) / x.amount).toFixed(1) + "% margin" : "No sale"}<p>${x.note}</p></div>
  <div class="grid">${rows.map((r, i) => `<article><strong>${r.label}</strong><p>${usd(r.profit)} gross profit<br>${r.effort.toFixed(1)} hours · ${usd(r.gap)} peak cash gap</p><button data-pick="${i}" aria-pressed="${pick === i}">${pick === i ? "Selected" : "Compare"}</button></article>`).join("")}</div>
- <section><h2>Collection schedule</h2>Start ${usd(x.deposit)} · Halfway ${usd(x.mid)} · Acceptance ${usd(x.amount - x.deposit - x.mid)}
+ <section><h2>Follow-up consequence</h2><p>The buyer asks for eight extra hours. Decide how to handle the request (illustrative).</p><div class="row"><button data-follow="none" aria-pressed="${follow==="none"}">No change</button><button data-follow="free" aria-pressed="${follow==="free"}">Absorb eight hours</button><button data-follow="change" aria-pressed="${follow==="change"}">Quote $120 change order</button><button data-follow="reject" aria-pressed="${follow==="reject"}">Decline / defer scope</button></div><p>${follow==="free"?"Extra work raises direct delivery cost; no extra revenue.":follow==="change"?"Assume the customer accepts the additional fee before proceeding.":follow==="reject"?"Preserve original agreed scope; agree a separate future decision.":"Compare the original offer."}</p></section><section><h2>Collection schedule</h2>Start ${usd(x.deposit)} · Halfway ${usd(x.mid)} · Acceptance ${usd(x.amount - x.deposit - x.mid)}
  <p>Costs accrue evenly. The gap is the largest amount you fund before an installment arrives. These figures assume acceptance and full payment. Acquisition costs and taxes are excluded.</p>
  <div class="row">${button("Add 8 revision hours", "revision")}${button("Reset", "reset")}${button("Print decision", "print-decision")}</div></section>`;
     document.querySelectorAll("[data-pick]").forEach(
@@ -181,6 +181,7 @@ function decisions() {
           document.querySelector('[data-pick="' + pick + '"]').focus();
         }),
     );
+    document.querySelectorAll("[data-follow]").forEach(b=>b.onclick=()=>{follow=b.dataset.follow;show();document.querySelector("[data-follow="+follow+"]").focus();});
     $("#revision").onclick = () => {
       form.elements.extra.value = Number(extra) + 8;
       show();
@@ -191,6 +192,7 @@ function decisions() {
   function choose(i) {
     scenario = i;
     pick = 0;
+    follow = "none";
     $("#offer").innerHTML = "<h2>" + deals[i][1] + "</h2>";
     document
       .querySelectorAll("[data-case]")

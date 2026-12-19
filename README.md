@@ -1,30 +1,46 @@
-# Zero to Pipeline
+# ZERO / PIPELINE
+### Real-world customer acquisition · International B2B sales · Commercial intelligence
+
+[![Live project](https://img.shields.io/badge/LIVE-INTERACTIVE%20CASE-dfff42?style=for-the-badge&labelColor=15251d)](https://zero-to-pipeline-aahana.vercel.app/) [![Commercial integrity](https://github.com/aahanaahir22/zero-to-pipeline/actions/workflows/verify.yml/badge.svg)](https://github.com/aahanaahir22/zero-to-pipeline/actions/workflows/verify.yml)
 
 **Aahana Ahir · India → Dubai, UAE · October 2026**
 
-I sold a custom B2B website for **$800** eight days after starting the campaign. Then I spent about a month building it and incorporating the customer's changes. This project lets you follow both parts of the engagement and inspect the numbers behind the sale.
+> I took a B2B business concept from LinkedIn outreach through discovery, agreement and website delivery. One paying customer, $800 in reported revenue, eight calendar days to agreement, and approximately one month of implementation.
 
-**[Play the deal replay](https://zero-to-pipeline-aahana.vercel.app/) · [Read the one-page case study](dist/reports/Zero_to_Pipeline_Case_Study.pdf) · [Explore FreeZone B2B](https://freezoneb2b.vercel.app/)**
+| **100** | **250** | **55** | **45** | **1** | **$800** |
+|---:|---:|---:|---:|---:|---:|
+| Researched | Unique pitches | Positive replies | Meetings | Customer | Paid revenue |
 
-[Try the counteroffer simulator](https://zero-to-pipeline-aahana.vercel.app/studio.html#decisions)
+All historical figures are owner-reported; original evidence is pending. Research and outreach are separate totals, formal priced quotations are unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
 
-**Would you take $600 for an $800 build?** In this hypothetical exercise, 40 hours at $12 leave $120 gross profit on the discounted offer. Add eight revision hours and only $24 remains. Compare a smaller scope, a change order and milestone payments. These are practice decisions, separate from the reported Dubai sale.
+## Experience the deal
 
-The 15-slide recruiter deck includes six shorter tours. The kit includes 12 editable Word worksheets alongside the original 18 resources. Regenerate those additions with `python scripts/worksheets.py` using python-docx after building the original kit.
+| Experience | What to inspect |
+|---|---|
+| [Documentary replay](https://zero-to-pipeline-aahana.vercel.app/) | Five scenes: research → outreach → discovery → close → delivery; 90-second replay and fullscreen |
+| [Recruiter presentation](https://zero-to-pipeline-aahana.vercel.app/studio.html#brief) | Three-minute tour, 15 chapters, role-specific paths |
+| [Acquisition map](https://zero-to-pipeline-aahana.vercel.app/studio.html#map) | Accurate coordinate plot, India country reference, Dubai destination, optional future markets |
+| [Intelligence](https://zero-to-pipeline-aahana.vercel.app/studio.html#intelligence) | Metric denominators, weighted pipeline, stage aging and data coverage |
+| [Prospect workspace](https://zero-to-pipeline-aahana.vercel.app/studio.html#accounts) | Non-confidential planning & sandbox, lead scoring, drag-and-drop stages, CSV |
+| [Commercial decisions](https://zero-to-pipeline-aahana.vercel.app/studio.html#decisions) | Five hypothetical objections; choose follow-up scope consequences and compare gross margin / peak funding gap |
+| [Experiments](https://zero-to-pipeline-aahana.vercel.app/studio.html#experiment) | Wilson intervals, absolute and relative lift, Newcombe difference interval, exportable memo |
+| [Discovery](https://zero-to-pipeline-aahana.vercel.app/studio.html#discovery) / [Messaging](https://zero-to-pipeline-aahana.vercel.app/studio.html#message) | SPICED-style questions, editable message versions, export |
+| [Revenue model](https://zero-to-pipeline-aahana.vercel.app/studio.html#forecast) / [Campaign 02](https://zero-to-pipeline-aahana.vercel.app/studio.html#campaign) | Capacity constraints, sensitivity, future 30-day targets |
+| [Encrypted evidence vault](https://zero-to-pipeline-aahana.vercel.app/studio.html#vault) | Local passphrase-based encryption, backup and restore. No server uploads or public documents. |
+| [Sales kit](https://zero-to-pipeline-aahana.vercel.app/studio.html#kit) | Downloadable worksheets, guides, Excel and editable decks |
 
-Run `python analytics/check.py` for a synthetic SQLite example that reconciles two payments against multiple meetings without duplicating revenue. The SQL returns one row per opportunity. Dates use ISO calendar days, amounts use cents and probabilities use fractions.
+[View the actual public FreeZone B2B site](https://freezoneb2b.vercel.app/) · [One-page PDF](dist/reports/Zero_to_Pipeline_Case_Study.pdf) · [17-sheet workbook](dist/reports/Zero_to_Pipeline_Commercial_Intelligence.xlsx) · [Editable presentation](dist/reports/Commercial_Review.pptx) · [Download toolkit](dist/reports/Toolkit.zip)
 
-[90-second screen walkthrough](https://zero-to-pipeline-aahana.vercel.app/reports/Walkthrough.mp4) · [17-sheet Excel model](dist/reports/Zero_to_Pipeline_Commercial_Intelligence.xlsx) · [Editable PowerPoint](dist/reports/Commercial_Review.pptx) · [Complete document kit](dist/reports/Toolkit.zip)
+![FreeZone public homepage observed December 19, 2026](dist/assets/freezone-public.jpg)
 
-Open Executive Summary in Excel. Compare the $800 reported engagement with the monthly assumptions on Revenue Forecast. In Pricing and Negotiation, edit the hours on the discounted offer to see when the remaining gross profit runs out. On Sales Pipeline, enter Open, a value and a percentage probability to update the weighted total. The workbook uses twelve planning rows per register.
+## Engineering evidence
 
-Rebuild the deck and workbook with `node scripts/commercial.mjs scripts/chapters.json` using @oai/artifact-tool. The silent walkthrough shows captured screens from the public demo.
+- [Architecture and verification](docs/ARCHITECTURE.md)
+- [Security and limitations](docs/SECURITY.md)
+- [SQL and Python reproducibility](analytics/README.md): schema, analytic views, clearly labeled synthetic test data and reconciliation.
+- [CI regression suite](.github/workflows/verify.yml)
 
-## Three ways to explore the sale
-
-[Story and replay](https://zero-to-pipeline-aahana.vercel.app/) · [Ten-slide recruiter presentation](https://zero-to-pipeline-aahana.vercel.app/studio.html#brief) · [Strategy workbench](https://zero-to-pipeline-aahana.vercel.app/studio.html#accounts) · [30 sales resources](https://zero-to-pipeline-aahana.vercel.app/studio.html#kit)
-
-In three minutes, open the presentation and use the arrow keys to review the sale. Compare $800 of owner-reported revenue with the separate illustrative forecast. In Prospects, enter the sandbox and create a test account. Move it from Discovery to Proposal and inspect the recorded date.
+This is a free, static portfolio and local planning system, not an enterprise multi-user CRM. Sensitive records belong only in the encrypted local vault. Server authentication, cloud sync and server authorization are not implemented. No historical records were fabricated.
 
 ## The conversation that shaped the sale
 
@@ -61,67 +77,24 @@ These are my reported totals. The repository includes one anonymized customer re
 3. **[Try the pipeline](https://zero-to-pipeline-aahana.vercel.app/#pipeline)** in Open workspace. Add a fictional prospect, move it through discovery and return to reader mode. The published case stays unchanged.
 4. **[Open the report library](https://zero-to-pipeline-aahana.vercel.app/#resources)** for CSV templates, outreach drafts and discovery worksheets. The drafts are reusable examples.
 
-## Under the hood
 
-```mermaid
-flowchart LR
-  A[Anonymized campaign] --> B[Reader mode]
-  A --> C[Initial workspace]
-  C --> D[Local CRM]
-  D --> E[CSV and JSON exports]
-  D --> F[Local analytics]
-  D --> G[IndexedDB attachments]
-```
-
-| File | Responsibility |
-| --- | --- |
-| [core.js](dist/core.js) | Campaign baseline, qualification scoring, validation, CSV parsing and merging by stable ID |
-| [app.js](dist/app.js) | Hash routes, replay controls, account editing, activity reports and browser storage |
-| [replay.css](dist/replay.css) | Typography, scene transitions, mobile layouts and reduced motion |
-| [tests](tests) | Domain regression tests and browser-independent route rendering checks |
-| [PDF generator](scripts/build_case_study.py) | Rebuilds the one-page brief with the bundled fonts using Python and ReportLab |
-
-The lead score adds four 0–5 ratings for fit, need, access and urgency, then multiplies by five. Missing ratings leave the account unscored. Paid amounts require a won opportunity.
-
-### Run locally
-
-From the repository root, start a static server with Python 3.
+## Run locally
 
 ```sh
-python3 -m http.server 8000 --directory dist
-```
-
-Open [localhost:8000](http://localhost:8000). The site needs no build step, API keys or runtime package installation. Run the checks with Node.js 22.
-
-```sh
+python -m http.server 8080 --directory dist
 node tests/core.test.cjs
 node tests/render.test.cjs
+node tests/sales.test.cjs
+node tests/intelligence.test.cjs
+python analytics/analyze.py
 ```
 
-The checks cover scoring, invalid payments, duplicate IDs, CSV round trips, replay scenes and isolation between reader and workspace views. They use a mock document for rendering and do not measure browser performance.
+Python 3.10+ and Node 18+ are sufficient for the regression suite; the browser app needs no build step or credentials.
 
-### Deployment and data boundaries
+## Prior delivery materials
 
-Serve **dist/** as the static output directory. The Vercel configuration is included at the repository root. Browser data belongs to the current origin and profile. Moving between localhost and Vercel starts a separate workspace. Export a JSON backup before clearing storage. Save attachments separately because the backup contains only their metadata.
+The existing 15-slide deck, Excel model, PDF guides and previous screen walkthrough remain downloadable. The walkthrough shows the earlier interface. New collateral and documentation are in dist/reports and docs. Existing document-generation scripts are retained.
 
-Anyone using the same browser profile can open the workspace. Use fictional or redacted records in demos. Keep client files and exported backups out of Git. Font licenses are included in [assets/fonts](dist/assets/fonts).
-
-## Strategy workbench reference
-
-The static studio uses sales.js for arithmetic and record rules, studio.js for presentation and accounts, and labs.js for experiments, planning and rehearsal. Its localStorage key is ztp.studio.1. Working prospects and the sandbox are separate arrays. The original seven-stage CRM remains available independently. CSV moves flat prospect fields only. Views, notes in stage history and scoring settings stay in browser storage. Use anonymized working data on shared devices.
-
-| Field | Interpretation |
-| --- | --- |
-| Company and Market | Trimmed case-insensitive duplicate key |
-| Fit, Need, Access, Potential, Urgency | Ratings from 0 to 100, weighted 25/25/15/20/15 by default. Blank ratings contribute zero |
-| Value and Probability | USD and percentage. Weighted forecast sums their products divided by 100 for open records |
-| FollowUp and Stage | Local calendar reminder and current commercial stage |
-| Framework and Evidence | Selected qualification guide and user notes |
-| Campaign 02 | User-entered future activity. B minus A compares response and meeting percentages descriptively |
-
-At 250 monthly pitches × 22% replies × 2% closes × $800 the forecast is $880 before costs. Adjust capacity and enter costs to explore feasibility. This scenario is independent of the historical result. Practice paths are fictional. No automated sending. The public sandbox remains browser-local; private records use the separate authenticated service.
-
-Run `node tests/sales.test.cjs` alongside the original tests. Regenerate the editable guides with Python ReportLab using `python scripts/kit.py` and the four workbooks with `node scripts/kit.mjs` in an environment with @oai/artifact-tool. Deploy dist as the static output directory.
 
 ## Experiment decision lab and private workspace
 

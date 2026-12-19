@@ -44,7 +44,7 @@ function forecast() {
     const v = values(form);
     db.settings = v;
     save();
-    const base = Sales.forecast(v);
+    let base; try { base=Sales.forecast(v); } catch(err){$("#projection").textContent=err.message;return;}
     const margin = v.delivery === "" ? null : v.value - v.delivery;
     $("#projection").innerHTML =
       `<div class="panel">Expected monthly revenue<b>${usd(base.revenue)}</b>${base.wins.toFixed(2)} expected customers · CAC ${usd(base.cac)} · gross profit ${usd(base.gross)}</div><p>Required outreach at base rates · ${v.capacity !== "" && v.capacity * v.value < v.target ? "Increase delivery capacity" : (base.required ?? "Unreachable")}. Break-even sales · ${margin === null || v.cost === "" ? "Enter both costs" : margin > 0 ? Math.ceil(v.cost / margin) : "No positive margin"}.</p><h2>Close rate sensitivity</h2><div class="grid">${[
@@ -119,7 +119,7 @@ function campaign() {
       "Campaign 02",
       "Future campaign · enter observed counts only. Drafts stay in this browser. No messages are sent.",
     ) +
-    `<form class="grid">${plan.map((k, i) => input(k, db.plan[k], k, i < 11 ? "text" : "number")).join("")}</form><div class="panel" id="comparison"></div><p><a href="./#outreach">Open outbound message drafts</a></p>`;
+    `<form class="grid">${plan.map((k, i) => input(k, db.plan[k] ?? ({"Market":"UAE / United Kingdom / Singapore","Offer":"Customized B2B website development","Outreach target":100,"Weekly target":25,"Commercial objective":"2 paying customers · USD 2,000 in 30 days"})[k], k, i < 11 ? "text" : "number")).join("")}</form><div class="panel" id="comparison"></div><p><a href="./#outreach">Open outbound message drafts</a></p>`;
   const form = $("form");
   function compare() {
     const v = values(form),
@@ -132,6 +132,7 @@ function campaign() {
     )
       return ($("#comparison").textContent =
         "Use nonnegative whole counts and positive sample sizes.");
+    if (n && ["Actual replies","Actual customers"].some(k=>v[k]!==""&&Number(v[k])>n)) {$("#comparison").textContent="Unique positive responses and customers cannot exceed actual pitches.";return;}
     db.plan = v;
     save();
     let report =
@@ -340,8 +341,10 @@ function route() {
     practice,
     kit,
     decisions,
+    intelligence, map: acquisitionMap, experiment: experimentLab, discovery: discoveryStudio, message: messageLab, vault: vaultPage,
   };
   const id = location.hash.slice(1);
+  lockVaultOnRoute();
   document.onkeydown = null;
   const page = Object.hasOwn(pages, id) ? id : "brief";
   document

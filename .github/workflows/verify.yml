@@ -1,0 +1,19 @@
+name: Commercial integrity
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          node tests/core.test.cjs
+          node tests/render.test.cjs
+          node tests/sales.test.cjs
+          node tests/intelligence.test.cjs
+          python analytics/analyze.py

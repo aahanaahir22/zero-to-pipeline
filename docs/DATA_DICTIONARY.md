@@ -1,0 +1,25 @@
+# Metric and data definitions
+
+| Measure | Definition | Provenance |
+|---|---|---|
+| Researched prospects | Initial research pool, 100 | Owner-reported; overlap unknown |
+| Unique outreach pitches | 250 distinct LinkedIn initial pitches | Owner-reported |
+| Positive responses | 55 | Owner-reported |
+| Meeting events | 45 reported discovery meetings; uniqueness not established | Owner-reported |
+| Formal quote count | Unknown | Missing |
+| Paying customers | 1 | Owner-reported |
+| Collected revenue | USD 800 | Owner-reported |
+| Elapsed sales period | Oct 10 minus Oct 2, 2026 = 8 days | Owner-reported dates |
+| Delivery | Approximately one month after agreement | Owner-reported |
+| Reply/pitch | 55/250 = 22% | Derived ratio |
+| Meetings/pitch | 45/250 = 18% | Derived activity ratio |
+| Customers/pitch | 1/250 = 0.4% | Derived ratio |
+| Revenue/pitch | 800/250 = USD 3.20 | Derived ratio |
+| Weighted open pipeline | Sum open value × entered probability | Planning / sandbox only |
+| Resolved win rate | Won / (won + lost); no resolved records = undefined | Planning / sandbox only |
+| Qualification | Weighted observed rating and coverage; unknown is not rated zero | Planning / sandbox only |
+| CAC, profit, margin | Unknown for historical campaign | No costs/hours supplied |
+| Experiment | Unique successful outcomes / assigned contacts; Wilson / Newcombe 95% intervals | User-entered or illustrative |
+| Forecast | Expected wins = min(outreach × response × close, capacity); gross = revenue − direct cost; contribution − acquisition spend | Hypothetical / planning |
+
+Granular records are never reconstructed from aggregate results. The SQL fixture is explicitly synthetic. See analytics/README.md.

@@ -23,20 +23,7 @@
     delivery,
     target,
   }) {
-    const conversion = (rate * close) / 10000;
-    const wins = Math.min(
-      volume * conversion,
-      capacity === "" ? Infinity : +capacity,
-    );
-    const gross = delivery === "" ? null : wins * (value - delivery);
-    return {
-      wins,
-      revenue: wins * value,
-      gross,
-      cac: cost !== "" && wins ? cost / wins : null,
-      required:
-        conversion * value ? Math.ceil(target / (conversion * value)) : null,
-    };
+    return (typeof module==="object"?require("./intelligence"):Intel).forecast({volume,rate,close,value,capacity,cost,delivery,target});
   }
   function add(rows, row) {
     if (
@@ -58,7 +45,7 @@
     }
   }
   function experiment(a, b) {
-    if ([a, b].some((x) => x.n <= 0 || x.replies > x.n || x.meetings > x.n))
+    if ([a, b].some((x) => [x.n,x.replies,x.meetings].some(v=>!Number.isSafeInteger(v)||v<0) || x.n <= 0 || x.replies > x.n || x.meetings > x.n))
       throw Error("Use positive samples and counts within sample size.");
     return [
       (b.replies / b.n - a.replies / a.n) * 100,
