@@ -41,3 +41,7 @@ The 95 performance stretch target has not been met. Retained first-screen image 
 
 ## Limits
 Single-owner credential model, no MFA/multi-tenant authorization; no independent penetration test. Browser-local records and attachments require explicit migration. The public FreeZone screenshot verifies only the site's public availability on the capture date, not payment or business outcome. Native Excel recalculation and historical commercial records remain open. No campaign messages or paid ads were sent.
+
+
+## Combined release reconciliation
+A concurrent commercial-intelligence upgrade was reconciled with the owner CRM and account-level experiment lab. The combined build retained the encrypted offline vault and aggregate experimentation tools alongside the new capabilities. In the same 36 viewport checks and 18 automated axe scans, no horizontal overflow, automated violations or page errors were detected. All ten Node test entries, including 25 intelligence assertions, and Python fixture reconciliation passed. The combined local Lighthouse run measured 85 performance / 100 accessibility / 100 best practices / 100 SEO, FCP 2.3 s, LCP 3.7 s, TBT 90 ms, CLS 0.096. The earlier 89 score refers to the narrower build, not the combined build. Production deployment `dpl_HQnFyFab1j2npwiXt4kokpg6DcgX` is READY; all four GitHub check runs passed on the combined source.
