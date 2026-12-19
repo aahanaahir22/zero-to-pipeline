@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict');
+const {seed,score,counts,parseCSV,csv,mergeAccounts,validateAccount}=require('../dist/core.js');
+let n=0;const test=(name,fn)=>{fn();n++;console.log('PASS',name)};
+test('baseline reported deal is one won record, $800 paid',()=>{const c=counts(seed.accounts);assert.equal(c.records,1);assert.equal(c.won,1);assert.equal(c.paid,800)});
+test('qualification remains unknown when inputs missing',()=>assert.equal(score(seed.accounts[0]),null));
+test('lead score scales four 0–5 inputs to 0–100',()=>{assert.equal(score({fit:5,need:5,access:5,urgency:5}),100);assert.equal(score({fit:0,need:0,access:0,urgency:0}),0);assert.equal(score({fit:5,need:3,access:2,urgency:4}),70)});
+test('reject paid amount on non-won stage',()=>assert.throws(()=>validateAccount({name:'x',stage:'Proposal',paid:4})));
+test('reject negative value and invalid score',()=>{assert.throws(()=>validateAccount({name:'x',stage:'Won',paid:-1}));assert.throws(()=>validateAccount({name:'x',stage:'Won',fit:6}))});
+test('CSV supports commas, escaped quotes, and multiline notes',()=>{const input='id,name,notes\r\nA,"One, Inc.","he said ""yes""\nsecond line"';assert.deepEqual(parseCSV(input),[{id:'A',name:'One, Inc.',notes:'he said "yes"\nsecond line'}])});
+test('malformed CSV fails instead of dropping fields',()=>{assert.throws(()=>parseCSV('id,name\nA'));assert.throws(()=>parseCSV('id,name\nA,"B'))});
+test('CSV neutralizes spreadsheet formula injection',()=>assert.ok(csv([{name:'=2+2'}],['name']).includes("'=2+2")));
+test('idempotent imported record IDs update instead of duplicating',()=>{const a={id:'FIX-1',name:'Test',stage:'Contacted',paid:0};let x=mergeAccounts(seed.accounts,[a]);x=mergeAccounts(x,[{...a,stage:'Replied'}]);assert.equal(x.length,2);assert.equal(x.find(x=>x.id==='FIX-1').stage,'Replied');assert.equal(counts(x).paid,800)});
+test('invalid incoming batch does not mutate original records',()=>{const before=JSON.stringify(seed.accounts);assert.throws(()=>mergeAccounts(seed.accounts,[{id:'X',name:'A',stage:'Bad'}]));assert.equal(JSON.stringify(seed.accounts),before)});
+test('CSV round trip preserves prospect identity and amount',()=>{const headers=['id','name','stage','paid'];const r=mergeAccounts([],parseCSV(csv(seed.accounts,headers)));assert.equal(r[0].id,'FZ-001');assert.equal(r[0].paid,800)});
+console.log(n+' domain regression tests passed.');

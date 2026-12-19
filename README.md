@@ -1,2 +1,87 @@
-# zero-to-pipeline
-An interactive case study of an $800 Dubai B2B website sale, with a five-stage deal replay, campaign analytics and a browser-local CRM.
+# Zero to Pipeline
+
+**Aahana Ahir · India → Dubai, UAE · October 2026**
+
+I sold a custom B2B website for **$800** eight days after starting the campaign. Then I spent about a month building it and incorporating the customer's changes. This project lets you follow both parts of the engagement and inspect the numbers behind the sale.
+
+**[Play the deal replay](https://zero-to-pipeline-aahana.vercel.app/) · [Read the one-page case study](dist/reports/Zero_to_Pipeline_Case_Study.pdf) · [Explore FreeZone B2B](https://freezoneb2b.vercel.app/)**
+
+## The conversation that shaped the sale
+
+The customer knew how he wanted his B2B business to work. He needed someone to translate that idea into a website. During discovery, I asked him to walk me through the business model and the scope he had in mind. That gave us a shared starting point for what I would build.
+
+| Milestone | What happened |
+| --- | --- |
+| October 2 | I began the campaign and used LinkedIn for outreach. |
+| October 10 | The Dubai customer and I agreed on the website engagement. |
+| Following month | I built FreeZone B2B, incorporated requested changes and upgrades, and delivered the site. |
+
+The eight days measure elapsed time to agreement. Delivery took a separate month.
+
+## Read the numbers
+
+| Campaign measure | Reported total | Per 250 outreach proposals |
+| --- | ---: | ---: |
+| Unique LinkedIn outreach proposals | 250 | — |
+| Positive replies | 55 | 22% |
+| Discovery meetings | 45 | 18% |
+| Paying customers | 1 | 0.4% |
+| Paid revenue | $800 | $3.20 per proposal |
+
+**Why does the replay show 100 dots?** Each dot represents one person in the initial research pool. The overlap with the 250 outreach proposals is unknown. I keep those totals separate. Outreach proposals were initial pitches, and the number of formal price quotes is unknown.
+
+These are my reported totals. The repository includes one anonymized customer record and omits private conversations and payment documents. The ratios describe activity volume. For example, 45 meetings divided by 250 pitches gives 18 meetings per 100 pitches. Without linked records, I cannot say how many different people attended or which message worked best.
+
+**What I would measure next.** I would link each pitch to a prospect ID, record first meetings separately from follow-ups, and capture a reason when an opportunity ends. That would let me investigate where deals stalled before changing the pitch.
+
+## Take a two-minute tour
+
+1. **[Replay the deal](https://zero-to-pipeline-aahana.vercel.app/#overview)** and select Discover to see how the customer's business knowledge shaped the offer. Use the arrow keys while a replay control has focus.
+2. **[Inspect the analytics](https://zero-to-pipeline-aahana.vercel.app/#analytics)** and compare campaign totals with individual CRM records. A fresh activity log starts empty.
+3. **[Try the pipeline](https://zero-to-pipeline-aahana.vercel.app/#pipeline)** in Open workspace. Add a fictional prospect, move it through discovery and return to reader mode. The published case stays unchanged.
+4. **[Open the report library](https://zero-to-pipeline-aahana.vercel.app/#resources)** for CSV templates, outreach drafts and discovery worksheets. The drafts are reusable examples.
+
+## Under the hood
+
+```mermaid
+flowchart LR
+  A[Anonymized campaign] --> B[Reader mode]
+  A --> C[Initial workspace]
+  C --> D[Local CRM]
+  D --> E[CSV and JSON exports]
+  D --> F[Local analytics]
+  D --> G[IndexedDB attachments]
+```
+
+| File | Responsibility |
+| --- | --- |
+| [core.js](dist/core.js) | Campaign baseline, qualification scoring, validation, CSV parsing and merging by stable ID |
+| [app.js](dist/app.js) | Hash routes, replay controls, account editing, activity reports and browser storage |
+| [replay.css](dist/replay.css) | Typography, scene transitions, mobile layouts and reduced motion |
+| [tests](tests) | Domain regression tests and browser-independent route rendering checks |
+| [PDF generator](scripts/build_case_study.py) | Rebuilds the one-page brief with the bundled fonts using Python and ReportLab |
+
+The lead score adds four 0–5 ratings for fit, need, access and urgency, then multiplies by five. Missing ratings leave the account unscored. Paid amounts require a won opportunity.
+
+### Run locally
+
+From the repository root, start a static server with Python 3.
+
+```sh
+python3 -m http.server 8000 --directory dist
+```
+
+Open [localhost:8000](http://localhost:8000). The site needs no build step, API keys or runtime package installation. Run the checks with Node.js 22.
+
+```sh
+node tests/core.test.cjs
+node tests/render.test.cjs
+```
+
+The checks cover scoring, invalid payments, duplicate IDs, CSV round trips, replay scenes and isolation between reader and workspace views. They use a mock document for rendering and do not measure browser performance.
+
+### Deployment and data boundaries
+
+Serve **dist/** as the static output directory. The Vercel configuration is included at the repository root. Browser data belongs to the current origin and profile. Moving between localhost and Vercel starts a separate workspace. Export a JSON backup before clearing storage. Save attachments separately because the backup contains only their metadata.
+
+Anyone using the same browser profile can open the workspace. Use fictional or redacted records in demos. Keep client files and exported backups out of Git. Font licenses are included in [assets/fonts](dist/assets/fonts).
