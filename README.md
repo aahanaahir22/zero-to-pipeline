@@ -14,6 +14,12 @@ The 15-slide recruiter deck includes six shorter tours. The kit includes 12 edit
 
 Run `python analytics/check.py` for a synthetic SQLite example that reconciles two payments against multiple meetings without duplicating revenue. The SQL returns one row per opportunity. Dates use ISO calendar days, amounts use cents and probabilities use fractions.
 
+[90-second screen walkthrough](https://zero-to-pipeline-aahana.vercel.app/reports/Walkthrough.mp4) · [17-sheet Excel model](dist/reports/Zero_to_Pipeline_Commercial_Intelligence.xlsx) · [Editable PowerPoint](dist/reports/Commercial_Review.pptx) · [Complete document kit](dist/reports/Toolkit.zip)
+
+Open Executive Summary in Excel. Compare the $800 reported engagement with the monthly assumptions on Revenue Forecast. In Pricing and Negotiation, edit the hours on the discounted offer to see when the remaining gross profit runs out. On Sales Pipeline, enter Open, a value and a percentage probability to update the weighted total. The workbook uses twelve planning rows per register.
+
+Rebuild the deck and workbook with `node scripts/commercial.mjs scripts/chapters.json` using @oai/artifact-tool. The silent walkthrough shows captured screens from the public demo.
+
 ## Three ways to explore the sale
 
 [Story and replay](https://zero-to-pipeline-aahana.vercel.app/) · [Ten-slide recruiter presentation](https://zero-to-pipeline-aahana.vercel.app/studio.html#brief) · [Strategy workbench](https://zero-to-pipeline-aahana.vercel.app/studio.html#accounts) · [30 sales resources](https://zero-to-pipeline-aahana.vercel.app/studio.html#kit)

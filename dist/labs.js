@@ -57,8 +57,32 @@ function forecast() {
         })
         .join(
           "",
-        )}</div><small>CAC = acquisition spend / expected customers. Gross profit deducts direct delivery cost only. Break-even covers acquisition spend.</small>`;
+        )}</div><small>CAC = acquisition spend / expected customers. Gross profit deducts direct delivery cost only. Break-even covers acquisition spend.</small>
+<section><h2>Annual outlook</h2><p>At constant monthly assumptions, expected annual revenue is <b>${usd(base.revenue * 12)}</b>. ${base.gross !== null && v.cost !== "" ? "Annual contribution after acquisition spend is " + usd(12 * (base.gross - v.cost)) + "." : "Enter acquisition spend and direct cost to calculate contribution."}</p>
+<details><summary>Monthly cumulative forecast</summary><div class="grid">${Array.from({ length: 12 }, (_, i) => `<div>Month ${i + 1} · ${usd(base.revenue * (i + 1))}</div>`).join("")}</div></details>
+<h2>What changes the outcome?</h2><p>Monthly revenue by response and close rate. Select a result to apply both rates.</p><div class="grid">${[
+        0.75, 1, 1.25,
+      ]
+        .map((scale) => {
+          const rate = Math.min(100, v.rate * scale);
+          return `<div><b>${rate.toFixed(2)}% response</b>${[0.5, 1, 1.5]
+            .map((f) => {
+              const close = Math.min(100, v.close * f);
+              const result = Sales.forecast({ ...v, rate, close });
+              return `<p><button type="button" data-rate="${rate}" data-close="${close}">${close.toFixed(2)}% close · ${usd(result.revenue)}</button></p>`;
+            })
+            .join("")}</div>`;
+        })
+        .join("")}</div></section>`;
   }
+  $("#projection").onclick = (event) => {
+    const cell = event.target.closest("[data-rate]");
+    if (!cell) return;
+    form.elements.rate.value = cell.dataset.rate;
+    form.elements.close.value = cell.dataset.close;
+    calculate();
+    form.elements.rate.focus();
+  };
   form.oninput = calculate;
   form.onsubmit = (ev) => ev.preventDefault();
   calculate();
