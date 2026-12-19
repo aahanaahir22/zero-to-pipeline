@@ -119,6 +119,25 @@ The static studio uses sales.js for arithmetic and record rules, studio.js for p
 | Framework and Evidence | Selected qualification guide and user notes |
 | Campaign 02 | User-entered future activity. B minus A compares response and meeting percentages descriptively |
 
-At 250 monthly pitches × 22% replies × 2% closes × $800 the forecast is $880 before costs. Adjust capacity and enter costs to explore feasibility. This scenario is independent of the historical result. Practice paths are fictional. No automated sending or cross-device synchronization.
+At 250 monthly pitches × 22% replies × 2% closes × $800 the forecast is $880 before costs. Adjust capacity and enter costs to explore feasibility. This scenario is independent of the historical result. Practice paths are fictional. No automated sending. The public sandbox remains browser-local; private records use the separate authenticated service.
 
 Run `node tests/sales.test.cjs` alongside the original tests. Regenerate the editable guides with Python ReportLab using `python scripts/kit.py` and the four workbooks with `node scripts/kit.mjs` in an environment with @oai/artifact-tool. Deploy dist as the static output directory.
+
+## Experiment decision lab and private workspace
+
+- [Account-level experiment lab](https://zero-to-pipeline-aahana.vercel.app/experiment.html): paste or import a de-identified account ledger. The clearly labelled practice example illustrates an observed meeting-rate lift with insufficient sample. The lab computes Wilson/Newcombe intervals, planned sample size, maturity and assignment checks; the downloadable memo records the decision and caveats. No campaign was run by the tool.
+- [Private owner sign-in](https://zero-to-pipeline-aahana.vercel.app/owner.html): separate server-authorized single-owner workspace. The public recruiter sandbox does not call its API. Do not enter private information into the old browser-local sandbox.
+- Public delivery snapshot: the FreeZone B2B public homepage was captured on 19 December 2026. It corroborates an accessible deliverable, not revenue or customer satisfaction.
+
+### Database and security architecture
+
+Static recruiter experience → browser-local practice sandbox (no private API).
+Private owner page → same-origin HTTPS Vercel function → isolated Lakebase Postgres database. The schema is in `db/001_owner.sql`. Store only the high-entropy owner's SHA-256 access-key digest in a sensitive `ZTP_OWNER_KEY_HASH` server environment variable, and set `ZTP_DATABASE_URL` as a sensitive server environment variable. Use a fresh 32-byte random key; never commit or distribute it publicly. Apply the migration in a dedicated empty database. The owner key is not a general-purpose password, and there is no self-service registration, multi-user permissions or MFA.
+
+Sessions have an eight-hour expiry, a random revocable token stored hashed in the database, and a Secure, HttpOnly, SameSite=Strict host cookie. Writes require the same origin. Sign-in failures are throttled by an IP-derived bucket. Private replies are no-store and noindex. Record updates require the last observed version: a stale device receives HTTP 409. Data validation rejects malformed IDs, duplicate IDs, invalid probabilities, unknown stages and orphan activity links. Archived accounts remain recoverable. Files are private, limited to 1 MiB and 100 documents; download as an attachment. Private file metadata and contents are not included in a records-only JSON backup. Use only redacted evidence, and follow applicable privacy/retention requirements.
+
+Migration: export JSON from the previous local workspace, then sign in and use Restore / import JSON. The importer preserves the supported account fields and assigns new IDs for legacy accounts; verify the preview and archive the original backup. Legacy activities and IndexedDB files need to be exported/re-entered individually; the public practice dataset must not be mistaken for private commercial records. Importing a native private JSON backup replaces private CRM records only; files stay separate. No data is copied automatically.
+
+Local static experience: `python3 -m http.server 8000 --directory dist`. Private API: deploy from repo root with the supplied Vercel output-directory configuration, install dependencies, and set the above server-only environment variables. Run `node --test tests/*.test.cjs` and `python analytics/check.py`. For single-owner key rotation, change the sensitive digest in the deployment environment, redeploy and clear prior session tokens under explicit operator authorization. A full independent security review has not been performed.
+
+The historical sale remains owner-reported. The repository does not contain private outreach, customer identity, payment records or original meeting documentation.
