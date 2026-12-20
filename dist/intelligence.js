@@ -22,7 +22,8 @@
   function compare(a,b,complete=false){
     for(const x of [a,b]){if(!Number.isSafeInteger(x.n)||x.n<1||!Number.isSafeInteger(x.success)||x.success<0||x.success>x.n)throw Error("Enter whole counts: 0 ≤ successful outcomes ≤ assigned outreach.");}
     const p=a.success/a.n,q=b.success/b.n,ai=wilson(a.success,a.n),bi=wilson(b.success,b.n),delta=q-p;
-    const interval=[delta-Math.hypot(p-ai[0],bi[1]-q),delta+Math.hypot(ai[1]-p,q-bi[0])];
+    const experiment=typeof module==="object"?require("./experiment"):root.Experiment;
+    const interval=experiment?experiment.difference({k:a.success,n:a.n},{k:b.success,n:b.n}).ci:[Math.max(-1,delta-Math.hypot(q-bi[0],ai[1]-p)),Math.min(1,delta+Math.hypot(bi[1]-q,p-ai[0]))];
     const verdict=!complete?"Wait for comparable follow-up windows.":interval[0]>0?"B leads in this sample; validate on a fresh randomized cohort.":interval[1]<0?"A leads in this sample; validate on a fresh randomized cohort.":"Inconclusive; the interval includes no difference.";
     return {p,q,ai,bi,delta,relative:p?delta/p:null,interval,verdict};
   }
@@ -54,3 +55,4 @@
   const api={historical,ratio,metricRows,counts,wilson,compare,qualification,pipeline,forecast};
   if(typeof module==="object")module.exports=api;else root.Intel=api;
 })(globalThis);
+

@@ -1,8 +1,11 @@
 # Privacy and trust boundaries
 
+The Flight Recorder stores only validated illustrative configuration in browser session storage. It does not call the owner API or import arbitrary account details. Its JSON checksum detects accidental edits, not tampering or proof of authorship.
+
 - **Public case:** one anonymized engagement, owner-reported aggregate metrics, publicly accessible FreeZone homepage capture. No customer identifiers, private conversations or payment attachments.
 - **Planning and sandbox:** the legacy CRM and studio use browser-local unencrypted storage. These are for non-confidential planning/test records only; separate arrays and reader mode do not constitute authentication.
 - **Encrypted evidence archive:** browser IndexedDB holds AES-256-GCM authenticated ciphertext. PBKDF2-SHA-256 uses a random 16-byte salt and 600,000 iterations; each write uses a fresh 12-byte IV. The passphrase is never persisted. Archive export is ciphertext; restore validates its authentication tag using the original passphrase. Five-minute auto-lock and navigation lock clear the in-memory key/reference. File size 5 MB; allowed extensions PDF, PNG/JPEG/WebP, TXT, CSV, JSON. Extension screening alone is not malware detection: only add files you trust. No uploads are sent to a backend or exposed via a public URL.
 - **Threat model:** protects at-rest evidence against ordinary inspection of browser storage when locked. Does not defend against compromised browser, malicious extensions, active XSS, device malware, keylogging, forensic recovery, or someone using an unlocked vault. Keep browser/device secure. Export backup before clearing site storage. Passphrase loss is unrecoverable.
 - **Legacy evidence:** any records attached before this upgrade stay in the old browser database. They are not automatically migrated. Export and remove old files, then re-add approved redactions to the vault.
-- **Remaining production controls:** no server-side identity, database access policy, team permissions, server audit or cross-device sync. Do not describe this as a cloud CRM or use unencrypted sections for genuine confidential data. No private information was uploaded during development.
+- **Owner workspace:** separate authenticated single-owner HTTPS API and PostgreSQL persistence; see README for cookie, rate-limit, and access boundaries. Team identity, MFA, multi-tenant permissions and comprehensive independent security audit are not implemented. Do not enter confidential data in the public sandbox. No private information was uploaded during development.
+

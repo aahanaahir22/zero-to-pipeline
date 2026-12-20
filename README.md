@@ -15,6 +15,8 @@ All historical figures are owner-reported; original evidence is pending. Researc
 
 ## Experience the deal
 
+**Start with the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Save branches, inspect a capacity-constrained 2,000-trial forecast, compare cash terms and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
+
 | Experience | What to inspect |
 |---|---|
 | [Documentary replay](https://zero-to-pipeline-aahana.vercel.app/) | Five scenes: research → outreach → discovery → close → delivery; 90-second replay and fullscreen |
@@ -40,7 +42,7 @@ All historical figures are owner-reported; original evidence is pending. Researc
 - [SQL and Python reproducibility](analytics/README.md): schema, analytic views, clearly labeled synthetic test data and reconciliation.
 - [CI regression suite](.github/workflows/verify.yml)
 
-This is a free, static portfolio and local planning system, not an enterprise multi-user CRM. Sensitive records belong only in the encrypted local vault. Server authentication, cloud sync and server authorization are not implemented. No historical records were fabricated.
+This is a free, static portfolio and local planning system, not an enterprise multi-user CRM. Sensitive records belong only in the encrypted local vault or separately authenticated owner workspace. The public experience is static; the owner workspace has single-owner server authentication and PostgreSQL persistence. It is not multi-tenant. No historical records were fabricated.
 
 ## The conversation that shaped the sale
 
@@ -82,10 +84,7 @@ These are my reported totals. The repository includes one anonymized customer re
 
 ```sh
 python -m http.server 8080 --directory dist
-node tests/core.test.cjs
-node tests/render.test.cjs
-node tests/sales.test.cjs
-node tests/intelligence.test.cjs
+node --test tests/*.test.cjs
 python analytics/analyze.py
 ```
 
@@ -105,7 +104,7 @@ The existing 15-slide deck, Excel model, PDF guides and previous screen walkthro
 ### Database and security architecture
 
 Static recruiter experience → browser-local practice sandbox (no private API).
-Private owner page → same-origin HTTPS Vercel function → isolated Lakebase Postgres database. The schema is in `db/001_owner.sql`. Store only the high-entropy owner's SHA-256 access-key digest in a sensitive `ZTP_OWNER_KEY_HASH` server environment variable, and set `ZTP_DATABASE_URL` as a sensitive server environment variable. Use a fresh 32-byte random key; never commit or distribute it publicly. Apply the migration in a dedicated empty database. The owner key is not a general-purpose password, and there is no self-service registration, multi-user permissions or MFA.
+Private owner page → same-origin HTTPS Vercel function → isolated PostgreSQL database. The schema is in `db/001_owner.sql`. Store only the high-entropy owner's SHA-256 access-key digest in a sensitive `ZTP_OWNER_KEY_HASH` server environment variable, and set `ZTP_DATABASE_URL` as a sensitive server environment variable. Use a fresh 32-byte random key; never commit or distribute it publicly. Apply the migration in a dedicated empty database. The owner key is not a general-purpose password, and there is no self-service registration, multi-user permissions or MFA.
 
 Sessions have an eight-hour expiry, a random revocable token stored hashed in the database, and a Secure, HttpOnly, SameSite=Strict host cookie. Writes require the same origin. Sign-in failures are throttled by an IP-derived bucket. Private replies are no-store and noindex. Record updates require the last observed version: a stale device receives HTTP 409. Data validation rejects malformed IDs, duplicate IDs, invalid probabilities, unknown stages and orphan activity links. Archived accounts remain recoverable. Files are private, limited to 1 MiB and 100 documents; download as an attachment. Private file metadata and contents are not included in a records-only JSON backup. Use only redacted evidence, and follow applicable privacy/retention requirements.
 

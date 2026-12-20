@@ -10,7 +10,7 @@ flowchart TD
   J["Synthetic SQL fixture"] --> K["SQLite analysis"]
 ```
 
-Static, dependency-free browser runtime. Core and Intel are shared pure domain modules. Browser navigation uses hash routes (direct links do not require server rewrite). Assets and downloads are served from dist. The older and new CRM workspaces are separate by design. No third-party analytics, automated email or LinkedIn messaging, paid service or server API is required.
+Static, dependency-free browser runtime. Core and Intel are shared pure domain modules. Browser navigation uses hash routes (direct links do not require server rewrite). Assets and downloads are served from dist. The older and new CRM workspaces are separate by design. No third-party analytics, automated email or LinkedIn messaging or paid service is required for the public experience. The separate owner API uses server-authorized PostgreSQL. See README for deployment and security boundaries. The Flight Recorder uses a shared pure commercial model and shared experiment interval implementation; public session records do not reach the private API.
 
 Run the automated suite:
 ```sh
@@ -23,3 +23,4 @@ python -m http.server 8080 --directory dist
 ```
 
 CI runs the same tests. Workbook and PowerPoint file structure was checked with Python zipfile; spreadsheet formulas were not recalculated in Excel in this upgrade. Automated viewport and Lighthouse scores are not claimed; local Chromium executable was unavailable. Public screenshot of FreeZone is a website-access observation, not proof of payment or the original delivery date.
+
