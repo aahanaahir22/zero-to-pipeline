@@ -1,6 +1,6 @@
 # Privacy and trust boundaries
 
-The Flight Recorder stores only validated illustrative configuration in browser session storage. It does not call the owner API or import arbitrary account details. Its JSON checksum detects accidental edits, not tampering or proof of authorship.
+The recruiter landing page links to public resources and runs illustrative offer comparisons in the browser; no personal records are collected. The Experiment Lab parses user-entered de-identified CSV locally and does not upload it. Imported account data is unverified; never paste personal information. The Flight Recorder stores only validated illustrative configuration in browser session storage. It does not call the owner API or import arbitrary account details. Its JSON checksum detects accidental edits, not tampering or proof of authorship.
 
 - **Public case:** one anonymized engagement, owner-reported aggregate metrics, publicly accessible FreeZone homepage capture. No customer identifiers, private conversations or payment attachments.
 - **Planning and sandbox:** the legacy CRM and studio use browser-local unencrypted storage. These are for non-confidential planning/test records only; separate arrays and reader mode do not constitute authentication.
