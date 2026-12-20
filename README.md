@@ -15,11 +15,17 @@ All historical figures are owner-reported; original evidence is pending. Researc
 
 ## Experience the deal
 
-**Start with the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Try the $5,000 recruiter challenge, save or replay branches and decision changes, inspect a capacity-constrained 2,000-trial forecast, compare three negotiation terms and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
+**[Start with the recruiter overview](https://zero-to-pipeline-aahana.vercel.app/)** — 30-second executive summary, five chapters, switchable role-specific capability map and an interactive commercial decision. [Sales](https://zero-to-pipeline-aahana.vercel.app/?role=business#capabilities) · [Marketing](https://zero-to-pipeline-aahana.vercel.app/?role=marketing#capabilities) · [Growth](https://zero-to-pipeline-aahana.vercel.app/?role=growth#capabilities) · [Technical](https://zero-to-pipeline-aahana.vercel.app/?role=technical#capabilities).
+
+[![Recruiter experience preview](dist/assets/recruiter-preview.jpg)](https://zero-to-pipeline-aahana.vercel.app/)
+
+[Executive brief PDF](dist/reports/Zero_to_Pipeline_Executive_Brief.pdf) · [Recruiter experience notes](docs/RECRUITER_EXPERIENCE.md) · [Interview guide](docs/INTERVIEW_GUIDE.md)
+
+**Explore the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Try the $5,000 recruiter challenge, save or replay branches and decision changes, inspect a capacity-constrained 2,000-trial forecast, compare three negotiation terms and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
 
 | Experience | What to inspect |
 |---|---|
-| [Documentary replay](https://zero-to-pipeline-aahana.vercel.app/) | Five scenes: research → outreach → discovery → close → delivery; 90-second replay and fullscreen |
+| [Documentary replay](https://zero-to-pipeline-aahana.vercel.app/workbench.html#case) | Five scenes: research → outreach → discovery → close → delivery; 90-second replay and fullscreen |
 | [Recruiter presentation](https://zero-to-pipeline-aahana.vercel.app/studio.html#brief) | Three-minute tour, 15 chapters, role-specific paths |
 | [Acquisition map](https://zero-to-pipeline-aahana.vercel.app/studio.html#map) | Accurate coordinate plot, India country reference, Dubai destination, optional future markets |
 | [Intelligence](https://zero-to-pipeline-aahana.vercel.app/studio.html#intelligence) | Metric denominators, weighted pipeline, stage aging and data coverage |
@@ -92,12 +98,12 @@ Python 3.10+ and Node 18+ are sufficient for the regression suite; the browser a
 
 ## Prior delivery materials
 
-The existing 15-slide deck, Excel model, PDF guides and previous screen walkthrough remain downloadable. The walkthrough shows the earlier interface. New collateral and documentation are in dist/reports and docs. Existing document-generation scripts are retained.
+The existing 15-slide deck, Excel model, PDF guides and previous screen walkthrough remain downloadable. The older walkthrough, Excel model and presentation are retained and show the earlier release; the new executive PDF and live overview describe the current release. New collateral and documentation are in dist/reports and docs. Existing document-generation scripts are retained.
 
 
 ## Experiment decision lab and private workspace
 
-- [Account-level experiment lab](https://zero-to-pipeline-aahana.vercel.app/experiment.html): paste or import a de-identified account ledger. The clearly labelled practice example illustrates an observed meeting-rate lift with insufficient sample. The lab computes Wilson/Newcombe intervals, planned sample size, maturity and assignment checks; the downloadable memo records the decision and caveats. No campaign was run by the tool.
+- [Account-level experiment lab](https://zero-to-pipeline-aahana.vercel.app/experiment.html): paste or import a de-identified account ledger. Three clearly labelled practice fixtures show an inconclusive outcome, a rollout candidate and assignment imbalance. The lab computes Wilson/Newcombe intervals, planned sample size, maturity and assignment checks; the downloadable memo records the decision and caveats. No campaign was run by the tool.
 - [Private owner sign-in](https://zero-to-pipeline-aahana.vercel.app/owner.html): separate server-authorized single-owner workspace. The public recruiter sandbox does not call its API. Do not enter private information into the old browser-local sandbox.
 - Public delivery snapshot: the FreeZone B2B public homepage was captured on 19 December 2026. It corroborates an accessible deliverable, not revenue or customer satisfaction.
 
