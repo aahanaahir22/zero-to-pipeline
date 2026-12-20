@@ -9,3 +9,7 @@ The recruiter landing page links to public resources and runs illustrative offer
 - **Legacy evidence:** any records attached before this upgrade stay in the old browser database. They are not automatically migrated. Export and remove old files, then re-add approved redactions to the vault.
 - **Owner workspace:** separate authenticated single-owner HTTPS API and PostgreSQL persistence; see README for cookie, rate-limit, and access boundaries. Team identity, MFA, multi-tenant permissions and comprehensive independent security audit are not implemented. Do not enter confidential data in the public sandbox. No private information was uploaded during development.
 
+
+## Cinematic release (6.0)
+
+The updated visual layer is public static code. Canvas visuals, role switching and the new X-ray do not request, persist or expose owner CRM data. The prior owner API, authentication, database schema and local vault are unchanged. The refreshed readout and recording contain only public deliverable imagery, owner-reported aggregates and explicitly illustrative practice results. This update is not a new authenticated-CRM or penetration-test certification.

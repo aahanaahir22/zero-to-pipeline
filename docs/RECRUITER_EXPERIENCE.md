@@ -1,4 +1,20 @@
-# Recruiter experience 5.0
+# Recruiter experience 6.0 — Cinematic edition
+
+The landing page now uses the previous original Dubai visual as a full-bleed editorial scene, with the reported result immediately visible. The globe is a Canvas orthographic coordinate projection with a great-circle route between the country reference and Dubai (not a tracking map). Five scroll-driven acquisition scenes use reported totals and explicitly illustrative analysis; the decision scene uses the current seeded model, not fabricated business outcomes. The role diagram links actual capability paths. Visitors can pause animation, use keyboard-accessible controls or enable reduced motion. Cross-page transitions are progressive enhancement. No gated intro, background audio or third-party motion service.
+
+The Decision Lab preserves the commercial engine and exposes actual input-output relationships in its Commercial X-ray. The Experiment Lab renders the actual calculated arm rates, confidence interval and decision status. The executive brief is a refreshed one-page HTML/PDF; the 73-second captioned recording is captured from the running application. Workbook, PowerPoint, legacy toolkit and earlier recordings are retained as prior-release material.
+
+## 6.0 verification — 20 December 2026
+- Node: 15 passing tests; SQLite fixture and independent Python reference passed.
+- Chromium: 320, 360, 390, 768, 1024, 1440 and 1920 widths, reduced-motion behavior, chapter navigation, role deep links, negotiation comparison, X-ray, challenge and legacy redirect; no uncaught errors or horizontal overflow in checked flows.
+- Flight Recorder desktop/mobile regression passed (decisions, branches, undo, sample-ratio mismatch, capacity, import/export, challenge, replay and reset).
+- Targeted homepage axe WCAG 2/2.1 A/AA checks: zero detected violations at 390 and 1440 pixels, 26 passed rules each. Not a complete conformance audit.
+- Local unthrottled headless timing: DOMContentLoaded/load 235/237 ms at 390px and 196/201 ms at 1440px. Not Lighthouse or field performance.
+- Commercial assumptions, private authorization design and historical evidence limits are unchanged. No private mutation or authenticated owner flow was exercised.
+
+## Previous release notes
+
+### Recruiter experience 5.0
 The public landing page is an editorial case study, not an administrative dashboard. It makes the reported result understandable without a login. Role selection changes the capability map and evidence links, not the historical facts.
 
 ## Read in 30 seconds or explore
