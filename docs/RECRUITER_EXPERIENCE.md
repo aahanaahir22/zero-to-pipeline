@@ -23,3 +23,12 @@ The recruiter browser test exercises 320, 390, 768, 1440 and 1920 pixel viewport
 
 ## Evidence limits
 Historical outcomes are owner-reported; original linked outreach, meeting and payment records are not published. The public FreeZone screenshot corroborates a public deliverable only. Practice datasets and forward forecasts are explicitly separate from reported activity. Private customer and contact records do not belong in public pages or public repository artifacts.
+
+## Release verification — 20 December 2026
+- Node: 15 passed. SQLite fixture and independent exact-binomial reference passed.
+- Chromium: five viewport checks passed, plus the Flight Recorder desktop/mobile regression; no uncaught page errors or horizontal overflow in those flows.
+- Targeted axe WCAG 2 A/AA and 2.1 A/AA rule checks on the homepage: zero detected violations at 390 and 1440 pixels (26 passed rules each). This does not establish complete WCAG conformance.
+- Single local headless navigation at 390px: DOMContentLoaded 74ms, load 79ms; at 1440px: DOMContentLoaded 63ms, load 68ms. Unthrottled local results; not Lighthouse, real mobile hardware or production network timing.
+- Both GitHub Actions workflows completed successfully.
+- Production source file manifest matched all 99 tested source files. Public overview, Decision Lab, Experiment Lab, original workbench, executive brief and PDF returned HTTP 200. Private owner API without credentials returned HTTP 401. No private mutations or authenticated owner workflows were performed during this release.
+- The old editable deck and workbook remain prior-release companions; the new executive brief is the current readout. The 89.5-second captioned walkthrough was recorded from the tested running 5.0 browser application; no fabricated client or transaction footage, no audio, no autoplay.

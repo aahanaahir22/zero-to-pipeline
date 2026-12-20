@@ -19,7 +19,7 @@ All historical figures are owner-reported; original evidence is pending. Researc
 
 [![Recruiter experience preview](dist/assets/recruiter-preview.jpg)](https://zero-to-pipeline-aahana.vercel.app/)
 
-[Executive brief PDF](dist/reports/Zero_to_Pipeline_Executive_Brief.pdf) · [Recruiter experience notes](docs/RECRUITER_EXPERIENCE.md) · [Interview guide](docs/INTERVIEW_GUIDE.md)
+[Executive brief PDF](dist/reports/Zero_to_Pipeline_Executive_Brief.pdf) · [90-second screen walkthrough](https://zero-to-pipeline-aahana.vercel.app/reports/Zero_to_Pipeline_Recruiter_Walkthrough.mp4) · [Recruiter experience notes](docs/RECRUITER_EXPERIENCE.md) · [Interview guide](docs/INTERVIEW_GUIDE.md)
 
 **Explore the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Try the $5,000 recruiter challenge, save or replay branches and decision changes, inspect a capacity-constrained 2,000-trial forecast, compare three negotiation terms and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
 
@@ -98,7 +98,7 @@ Python 3.10+ and Node 18+ are sufficient for the regression suite; the browser a
 
 ## Prior delivery materials
 
-The existing 15-slide deck, Excel model, PDF guides and previous screen walkthrough remain downloadable. The older walkthrough, Excel model and presentation are retained and show the earlier release; the new executive PDF and live overview describe the current release. New collateral and documentation are in dist/reports and docs. Existing document-generation scripts are retained.
+The existing 15-slide deck, Excel model, PDF guides and previous screen walkthrough remain downloadable. The older walkthrough, Excel model and presentation are retained and show the earlier release. The 5.0 live overview, executive PDF and new 90-second captioned recording describe the current release. New collateral and documentation are in dist/reports and docs. Existing document-generation scripts are retained.
 
 
 ## Experiment decision lab and private workspace
