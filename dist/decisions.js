@@ -146,7 +146,7 @@ function decisions() {
     const { fee, hours, cost, extra } = values(form);
     const rows = deals[scenario][2].map(
       ([label, price, time, advance, note, mid = 0]) => {
-        const amount = fee * price + (follow === "change" && time ? 120 : 0),
+        const base = fee * price, change = follow === "change" && time ? 120 : 0, amount = base + change,
           effort = time ? hours * time + Number(extra) + (follow === "free" || follow === "change" ? 8 : 0) : 0,
           expense = effort * cost;
         return {
@@ -156,12 +156,12 @@ function decisions() {
           effort,
           expense,
           profit: amount - expense,
-          deposit: amount * advance,
-          mid: amount * mid,
+          deposit: base * advance,
+          mid: base * mid,
           gap: Math.max(
             0,
-            expense / 2 - amount * advance,
-            expense - amount * (advance + mid),
+            (time ? (hours * time + Number(extra)) * cost / 2 : 0) - base * advance,
+            expense - base * (advance + mid),
           ),
         };
       },
@@ -209,3 +209,4 @@ function decisions() {
   form.onsubmit = (ev) => ev.preventDefault();
   choose(0);
 }
+
