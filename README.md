@@ -13,15 +13,15 @@
 
 All historical figures are owner-reported; original evidence is pending. Research and outreach are separate totals, formal priced quotations are unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
 
-## Experience the deal
+## Experience the deal — cinematic edition 6.0
 
-**[Start with the recruiter overview](https://zero-to-pipeline-aahana.vercel.app/)** — 30-second executive summary, five chapters, switchable role-specific capability map and an interactive commercial decision. [Sales](https://zero-to-pipeline-aahana.vercel.app/?role=business#capabilities) · [Marketing](https://zero-to-pipeline-aahana.vercel.app/?role=marketing#capabilities) · [Growth](https://zero-to-pipeline-aahana.vercel.app/?role=growth#capabilities) · [Technical](https://zero-to-pipeline-aahana.vercel.app/?role=technical#capabilities).
+**[Start with the recruiter overview](https://zero-to-pipeline-aahana.vercel.app/)** — 30-second executive summary, animated geographic projection, five scroll-linked visual chapters, interactive role-specific capability map and a model-backed commercial decision. Motion can be paused and honors reduced-motion preferences. [Sales](https://zero-to-pipeline-aahana.vercel.app/?role=business#capabilities) · [Marketing](https://zero-to-pipeline-aahana.vercel.app/?role=marketing#capabilities) · [Growth](https://zero-to-pipeline-aahana.vercel.app/?role=growth#capabilities) · [Technical](https://zero-to-pipeline-aahana.vercel.app/?role=technical#capabilities).
 
 [![Recruiter experience preview](dist/assets/recruiter-preview.jpg)](https://zero-to-pipeline-aahana.vercel.app/)
 
-[Executive brief PDF](dist/reports/Zero_to_Pipeline_Executive_Brief.pdf) · [90-second screen walkthrough](https://zero-to-pipeline-aahana.vercel.app/reports/Zero_to_Pipeline_Recruiter_Walkthrough.mp4) · [Recruiter experience notes](docs/RECRUITER_EXPERIENCE.md) · [Interview guide](docs/INTERVIEW_GUIDE.md)
+[Executive brief PDF](dist/reports/Zero_to_Pipeline_Executive_Brief.pdf) · [73-second cinematic walkthrough](https://zero-to-pipeline-aahana.vercel.app/reports/Zero_to_Pipeline_Cinematic_Walkthrough.mp4) · [Recruiter experience notes](docs/RECRUITER_EXPERIENCE.md) · [Interview guide](docs/INTERVIEW_GUIDE.md)
 
-**Explore the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Try the $5,000 recruiter challenge, save or replay branches and decision changes, inspect a capacity-constrained 2,000-trial forecast, compare three negotiation terms and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
+**Explore the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Try the $5,000 recruiter challenge, save or replay branches and decision changes, inspect a capacity-constrained 2,000-trial forecast, compare three negotiation terms, inspect the live commercial X-ray and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
 
 | Experience | What to inspect |
 |---|---|
@@ -37,7 +37,7 @@ All historical figures are owner-reported; original evidence is pending. Researc
 | [Encrypted evidence vault](https://zero-to-pipeline-aahana.vercel.app/studio.html#vault) | Local passphrase-based encryption, backup and restore. No server uploads or public documents. |
 | [Sales kit](https://zero-to-pipeline-aahana.vercel.app/studio.html#kit) | Downloadable worksheets, guides, Excel and editable decks |
 
-[View the actual public FreeZone B2B site](https://freezoneb2b.vercel.app/) · [One-page PDF](dist/reports/Zero_to_Pipeline_Case_Study.pdf) · [17-sheet workbook](dist/reports/Zero_to_Pipeline_Commercial_Intelligence.xlsx) · [Editable presentation](dist/reports/Commercial_Review.pptx) · [Download toolkit](dist/reports/Toolkit.zip)
+[View the actual public FreeZone B2B site](https://freezoneb2b.vercel.app/) · [One-page PDF](dist/reports/Zero_to_Pipeline_Case_Study.pdf) · [17-sheet workbook (prior release)](dist/reports/Zero_to_Pipeline_Commercial_Intelligence.xlsx) · [Editable presentation (prior release)](dist/reports/Commercial_Review.pptx) · [Download toolkit](dist/reports/Toolkit.zip)
 
 ![FreeZone public homepage observed December 19, 2026](dist/assets/freezone-public.jpg)
 
