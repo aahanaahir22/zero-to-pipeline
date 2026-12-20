@@ -27,3 +27,18 @@ Default seed 20261010, 250 funded accounts, $517.50 acquisition, 48 hours per ac
 
 ## Known limitations
 No fitted market-specific conversion estimates, exchange-rate or tax model, individual deal heterogeneity, correlated outcomes, seasonality, parameter uncertainty, authenticated record signatures, or scheduling optimization. The historical case, original Excel/deck/video, legacy CRM and reference resources remain independent and are not silently regenerated from this simulated model. The lab is not a real marketing experiment or a multi-user production sales system.
+
+## Recruiter challenge and decision trail
+
+The optional launch brief starts at 100 eligible accounts, $300 acquisition cap, 120 delivery hours and a $5,000 revenue objective. The initial plan is deliberately infeasible: the candidate should explain what needs to change rather than pretend the target is achievable. Inputs remain editable to explore trade-offs. Nine transparent pass/review/revise checks cover commercial feasibility, profitability, cash, scope, analytical reasoning, data quality, risk, capacity and decision consistency. This is not a hiring score. The comparison runs the same model for protect-fee, discounted-price and walk-away offers. The walk-away option assumes no alternative project revenue. Direct-cost reservation price excludes sunk acquisition/fixed costs and is not a complete willingness-to-accept analysis.
+
+The most recent 30 simulated changes retain validated before/after configuration snapshots in session storage, with a replay action. Saved branches can be restored. The Markdown readout includes assessment checks and the decision trail; the JSON integrity record reproduces the current model only. The rounded reverse-stage approach rounds up after each conditional conversion; the expectation-based total is separately displayed.
+
+Run `python analytics/flight_reference.py` to independently reconcile exact default binomial probabilities with seeded Monte Carlo. Exact expected accepted wins 1.8585; simulated 1.8400. Exact loss probability 11.6806%; simulated 13.0500%. Differences are expected Monte Carlo sampling variation.
+
+## Local release audit (20 December 2026)
+
+- Node regression suite: 15 passing tests. Existing Python/SQLite fixture passed; independent exact-binomial reference passed.
+- Playwright Chromium at 1440×900 and 390×844: scenario choices, branch comparison/restore, undo, assignment imbalance, zero capacity, JSON download/import, recruiter challenge, assessment and trail replay; no JavaScript page errors or horizontal overflow.
+- Local axe scan of the initial Flight Recorder view at both sizes: zero detected WCAG 2 A/AA and 2.1 A/AA rule violations; 26 rules passed at each size. Automated scans are partial, not a WCAG conformance certification.
+- Local, unthrottled headless Chromium navigation (one run each): DOMContentLoaded 255 ms desktop / 181 ms mobile viewport; load 259 / 183 ms. Five default single-model runs per viewport: 22–44 ms desktop, 22–42 ms mobile. These are local development measurements, not field data or mobile-device performance scores.

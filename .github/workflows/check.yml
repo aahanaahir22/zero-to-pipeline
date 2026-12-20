@@ -10,8 +10,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node tests/core.test.cjs
-      - run: node tests/render.test.cjs
-      - run: node tests/sales.test.cjs
-      - run: node --test tests/owner.test.cjs tests/experiment.test.cjs
+      - run: node --test tests/*.test.cjs
       - run: python analytics/check.py
+      - run: python analytics/flight_reference.py

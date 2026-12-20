@@ -23,5 +23,20 @@ function evidence(kind){const f={winner:[240,42,240,72],uncertain:[120,20,120,25
 function checksum(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
 function record(s){const state=validate(s),payload={version:VERSION,kind:'illustrative',state,result:simulate(state)};return {...payload,checksum:checksum(JSON.stringify(payload))}}
 function restore(r){if(!r||r.version!==VERSION||r.kind!=='illustrative')throw Error('Unsupported record');const clean=record(r.state);if(r.checksum!==clean.checksum||JSON.stringify(r.result)!==JSON.stringify(clean.result))throw Error('Record has changed or belongs to another model version');return clean.state}
-return {VERSION,TRIALS,defaults,markets,choices,bounds,validate,dealCash,spec,simulate,evidence,record,restore};
+function alternatives(s){s=validate(s);return ['protect','discount','walk'].map(offer=>{const q={...s,offer},r=simulate(q);return {offer,fee:r.deal.base,profit:r.deal.profit,margin:r.deal.revenue?r.deal.profit/r.deal.revenue:null,gap:r.deal.peakGap,hours:r.deal.hours,meanContribution:r.meanContribution,targetChance:r.probTarget}})}
+function reverseStages(s){s=validate(s);const m=spec(s),needed=m.deal.revenue?Math.ceil(s.target/m.deal.revenue):s.target?null:0;const need=[needed];for(let i=3;i>=0;i--)need.unshift(need[0]===null?null:need[0]===0?0:m.rate[i]>0?Math.ceil(need[0]/m.rate[i]):null);return {accounts:need[0],replies:need[1],meetings:need[2],proposals:need[3],wins:need[4],budget:need[0]===null?null:need[0]*m.cost}}
+const challenge=Object.freeze({...defaults,outreach:100,budget:30000,capacityHours:120,target:500000});
+function assess(s,r=simulate(s)){s=validate(s);const e=evidence(s.experiment),minimumPrice=r.deal.hours?Math.max(0,r.deal.cost-r.deal.change):null;
+return [
+['Feasibility',r.reverse.feasible?'pass':'revise',r.reverse.feasible?'Expected plan is within current constraints.':'Required wins/outreach exceed available capacity or funded demand.'],
+['Profitability',r.meanContribution>=0?'pass':'revise','Expected contribution includes direct costs, acquisition and fixed cost.'],
+['Cash discipline',r.deal.peakGap===0?'pass':'review',r.deal.peakGap===0?'No modeled per-deal cash deficit.':'Reserve funds for the modeled per-deal gap; portfolio exposure is shown separately.'],
+['Customer requirements',s.scope==='paid'?'pass':'review',s.scope==='paid'?'Extra work requires approval and a separate fee.':s.scope==='free'?'Unbilled scope consumes capacity.':'Declining scope needs buyer agreement.'],
+['Analytical reasoning',e.decision.startsWith('Candidate')?'pass':'review',e.decision+'. Do not claim forecast causality from this fixture.'],
+['Data quality',s.experiment==='imbalance'?'revise':'review',s.experiment==='imbalance'?'Assignment mismatch requires investigation.':'No assignment imbalance in selected aggregate fixture; other quality checks still needed.'],
+['Risk management',r.probLoss<=.25?'pass':'review','Loss probability assessed against a stated illustrative 25% threshold.'],
+['Delivery capacity',r.meanUnserved>.5?'review':'pass','Potential wins exceeding capacity are not counted as sales.'],
+['Decision consistency',s.offer==='walk'?'review':minimumPrice!==null&&r.deal.base>=minimumPrice?'pass':'revise','Direct-cost reservation price shown below; portfolio costs are additional.']
+]}
+return {VERSION,TRIALS,defaults,markets,choices,bounds,validate,dealCash,spec,simulate,evidence,record,restore,alternatives,reverseStages,challenge,assess};
 });

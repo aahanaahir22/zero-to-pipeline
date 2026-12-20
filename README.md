@@ -15,7 +15,7 @@ All historical figures are owner-reported; original evidence is pending. Researc
 
 ## Experience the deal
 
-**Start with the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Save branches, inspect a capacity-constrained 2,000-trial forecast, compare cash terms and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
+**Start with the [Deal Flight Recorder](https://zero-to-pipeline-aahana.vercel.app/flight.html).** Five connected decisions move a simulated international acquisition plan from market selection to delivery. Try the $5,000 recruiter challenge, save or replay branches and decision changes, inspect a capacity-constrained 2,000-trial forecast, compare three negotiation terms and download a reproducible decision record. The original sale remains read-only, owner-reported history. [Model methodology](docs/FLIGHT_RECORDER.md).
 
 | Experience | What to inspect |
 |---|---|
