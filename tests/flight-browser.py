@@ -18,6 +18,8 @@ with sync_playwright() as p:
         page.locator('#branch').click();page.get_by_role('radio',name='London · UK').check()
         assert page.locator('#metrics').inner_text()!=original
         assert 'Δ contribution' in page.locator('#compare').inner_text()
+        page.locator('#restore-branch').click();assert page.locator('#metrics').inner_text()==original
+        page.locator('#rewind').click();assert page.locator('#metrics').inner_text()!=original
         page.locator('#rewind').click();assert page.locator('#metrics').inner_text()==original
         page.locator('#next').click();page.get_by_role('radio',name='Lead with lower price').check()
         page.locator('#next').click();page.get_by_role('radio',name='Assignment imbalance').check()
@@ -30,9 +32,10 @@ with sync_playwright() as p:
         page.locator('#file').set_input_files(dl.value.path())
         assert 'reproduced successfully' in page.locator('#status').inner_text()
         page.locator('#reset').click();assert page.locator('#metrics').inner_text()==original
+        page.locator('#challenge').click();assert page.get_by_label('Maximum eligible accounts').input_value()=='100';assert '$5,000.00' in page.locator('#metrics').inner_text();assert page.locator('#rubric .rubric-row').count()==9;assert page.locator('#alternatives .strategy').count()==3;page.get_by_role('radio',name='Singapore').check();page.locator('#decision-log [data-restore]').last.click();assert page.get_by_role('radio',name='Dubai · UAE').is_checked();page.locator('#reset').click()
         assert not errors,errors
         page.screenshot(path=f'/tmp/ztp-flight-{width}.png',full_page=True)
         page.close()
     browser.close()
 server.shutdown()
-print('PASS desktop and mobile: decisions, branch, undo, SRM, zero capacity, JSON export/import, reset, no JS errors or horizontal overflow')
+print('PASS desktop and mobile: decisions, branch, undo, SRM, zero capacity, JSON export/import, recruiter challenge, rubric, trail replay, reset, no JS errors or horizontal overflow')
