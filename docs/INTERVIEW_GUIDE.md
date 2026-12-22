@@ -1,6 +1,6 @@
 # Interview guide
 ## 30 seconds
-I took a reported B2B website opportunity from LinkedIn outreach to a paid engagement and delivery. The reported campaign produced 250 pitches, 55 positive replies, 45 meetings, one paid customer and $800 paid revenue. The owner reports agreement on October 23 (corrected date) and approximately one month of delivery. Four selected redacted LinkedIn excerpts document two threads, requirements and a pricing inquiry; payment and acceptance records remain pending. I kept that case separate from the decision models and practice experiments.
+I took a reported B2B website opportunity from LinkedIn outreach to a paid engagement and delivery. The reported campaign produced 250 pitches, 55 positive replies, 45 meetings, one paid customer and $800 paid revenue. The owner reports agreement on October 23 (corrected date) and approximately one month of delivery. Four selected LinkedIn excerpts document two threads, requirements and a pricing inquiry; a fifth record is received draft-based feedback (not independently authored). Payment and acceptance records remain pending. I kept that case separate from the decision models and practice experiments.
 
 ## 3 minutes
 1. Open the homepage and choose the role: sales, marketing, growth or technical.

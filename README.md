@@ -11,13 +11,13 @@
 |---:|---:|---:|---:|---:|---:|
 | Researched | Unique pitches | Positive replies | Meetings | Customer | Paid revenue |
 
-Historical totals and the agreement/payment remain owner-reported. Four anonymized excerpts now document selected outreach, requirements and a pricing inquiry. Research and outreach are separate totals, formal priced quotations are unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
+Historical totals and the agreement/payment remain owner-reported. Four selected LinkedIn excerpts document outreach, requirements and a pricing inquiry; one received draft-based feedback email is also registered. Research and outreach are separate totals, formal priced quotations are unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
 
 ## New: commercial evidence dossier
 
 [Inspect the redacted evidence chronology](https://zero-to-pipeline-aahana.vercel.app/evidence.html) · [Evidence register and source limitations](docs/EVIDENCE_REGISTER.md)
 
-Four selected, owner-supplied screenshots cover two LinkedIn threads and one commercial inquiry. Oct 21 → Oct 23 is two calendar days from visible outreach to pricing inquiry, not independently established time to close. The owner corrected the agreement date to Oct 23, superseding the former Oct 10/eight-day claim. Original payment, call and acceptance records remain pending.
+Four selected, owner-supplied LinkedIn screenshots cover two threads and one commercial inquiry. A fifth record shows a received December 21 email matching a suggested testimonial draft; its sender's project-manager affiliation and permission to publish are owner-reported. Oct 21 → Oct 23 is two calendar days from visible outreach to pricing inquiry, not independently established time to close. The owner corrected the agreement date to Oct 23, superseding the former Oct 10/eight-day claim. Original payment, call and acceptance records remain pending.
 
 ## Experience the deal — cinematic edition 6.0
 
@@ -83,7 +83,7 @@ Oct 23 is the corrected reported agreement. The 21 days from reported Oct 2 camp
 
 **Why does the replay show 100 dots?** Each dot represents one person in the initial research pool. The overlap with the 250 outreach proposals is unknown. I keep those totals separate. Outreach proposals were initial pitches, and the number of formal price quotes is unknown.
 
-These are my reported totals. The repository includes one anonymized customer record and omits private conversations and payment documents. The ratios describe activity volume. For example, 45 meetings divided by 250 pitches gives 18 meetings per 100 pitches. Without linked records, I cannot say how many different people attended or which message worked best.
+These are my reported totals. The repository includes one owner-reported customer record and selected redacted conversation excerpts; payment documents are not included. The ratios describe activity volume. For example, 45 meetings divided by 250 pitches gives 18 meetings per 100 pitches. Without linked records, I cannot say how many different people attended or which message worked best.
 
 **What I would measure next.** I would link each pitch to a prospect ID, record first meetings separately from follow-ups, and capture a reason when an opportunity ends. That would let me investigate where deals stalled before changing the pitch.
 
@@ -127,4 +127,4 @@ Migration: export JSON from the previous local workspace, then sign in and use R
 
 Local static experience: `python3 -m http.server 8000 --directory dist`. Private API: deploy from repo root with the supplied Vercel output-directory configuration, install dependencies, and set the above server-only environment variables. Run `node --test tests/*.test.cjs` and `python analytics/check.py`. For single-owner key rotation, change the sensitive digest in the deployment environment, redeploy and clear prior session tokens under explicit operator authorization. A full independent security review has not been performed.
 
-The historical sale remains owner-reported. Only anonymized selected outreach excerpts are published; original inbox screenshots, client identities, payment records, call logs and externally authenticated endorsement are not included.
+The historical sale remains owner-reported. The dossier publishes selected redacted outreach excerpts and a received draft-based feedback email. The named LinkedIn prospect is shown with owner-reported consent; unrelated identity/inbox details and the email sender's identifiers are masked. Payment records, call logs and independently authored or authenticated endorsement are not included.
