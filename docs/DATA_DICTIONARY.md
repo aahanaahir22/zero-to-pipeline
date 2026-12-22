@@ -9,7 +9,9 @@
 | Formal quote count | Unknown | Missing |
 | Paying customers | 1 | Owner-reported |
 | Collected revenue | USD 800 | Owner-reported |
-| Elapsed sales period | Oct 10 minus Oct 2, 2026 = 8 days | Owner-reported dates |
+| Corrected elapsed campaign-to-agreement period | Oct 23 minus Oct 2, 2026 = 21 calendar days | Owner-reported dates; supersedes prior Oct 10 / eight-day claim |
+| Visible outreach-to-price-inquiry interval | Oct 23 minus Oct 21 = 2 calendar days | Selected screenshots E02/E04; not independently established time to agreement |
+| Selected evidence sample | Four excerpts; two threads; one commercial inquiry | Owner-supplied screenshots; not independently authenticated or representative |
 | Delivery | Approximately one month after agreement | Owner-reported |
 | Reply/pitch | 55/250 = 22% | Derived ratio |
 | Meetings/pitch | 45/250 = 18% | Derived activity ratio |
@@ -23,3 +25,5 @@
 | Forecast | Expected wins = min(outreach × response × close, capacity); gross = revenue − direct cost; contribution − acquisition spend | Hypothetical / planning |
 
 Granular records are never reconstructed from aggregate results. The SQL fixture is explicitly synthetic. See analytics/README.md.
+
+See [Evidence register](EVIDENCE_REGISTER.md) for chronology and verification boundaries.
