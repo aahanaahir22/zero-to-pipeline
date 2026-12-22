@@ -1,0 +1,8 @@
+metric,definition,baseline_start,baseline_end,baseline_value,post_start,post_end,post_value,source_reference,permission_status,limitations
+Website visitors,Unique visitors from agreed analytics system,,,,,,,,,,
+Qualified enquiries,Buyer enquiries meeting agreed qualification criteria,,,,,,,,,,
+RFQs,Unique structured quote requests (deduplicate),,,,,,,,,,
+Buyer registrations,Confirmed new buyer accounts (exclude tests),,,,,,,,,,
+Qualified enquiry conversion,Qualified enquiries divided by eligible enquiries,,,,,,,,,,
+RFQ-to-order conversion,Orders divided by linked eligible RFQs,,,,,,,,,,
+Manual handling time,Median minutes per comparable enquiry (record sample size),,,,,,,,,,
