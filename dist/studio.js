@@ -89,10 +89,10 @@ const slides = [
   ],
   [
     "Commercial closure",
-    "Eight days to agreement",
-    "Campaign start was October 2, 2026. One Dubai customer agreed to the engagement on October 10.",
+    "Oct 23 agreement · owner-reported",
+    "Campaign start was reported as October 2. The corrected reported agreement is October 23; selected records show an Oct 21 pitch and Oct 23 inquiry.",
     "$800",
-    "The eight days measure campaign start to agreement.",
+    "21 days between reported start and corrected reported agreement; two visible days from pitch to inquiry do not establish close.",
   ],
   [
     "Implementation",
@@ -173,7 +173,7 @@ const paths = {
 };
 function brief() {
   main.innerHTML = `<div class="deck"><div class="row"><small>OWNER-REPORTED / OCTOBER 2026</small>${button("Full screen", "full")}<a href="${pdf}" download>Executive PDF</a></div><div id="slide"></div><div><div class="track"><i></i></div><div class="row">${button("← Previous", "prev")}<span id="position"></span>${button("Next →", "next")}<a href="#intelligence">Sales intelligence</a><a href="#map">International route</a></div></div></div>
-<section><h2>India to Dubai</h2><details open><summary>Toggle route graphic</summary><svg viewBox="0 0 600 175" role="img" aria-label="Schematic commercial route from India to Dubai"><path fill="none" stroke="#176B52" stroke-width="4" class="route" d="M500 118 Q300 -70 100 118"/><circle cx="100" cy="118" r="8"/><circle cx="500" cy="118" r="8"/><text x="60" y="155">Dubai, UAE</text><text x="480" y="155">India</text></svg></details>October 2 · Campaign start → October 10 · Dubai agreement → approximately one month of implementation. <a href="https://freezoneb2b.vercel.app/">View FreeZone B2B</a></section>`;
+<section><h2>India to Dubai</h2><details open><summary>Toggle route graphic</summary><svg viewBox="0 0 600 175" role="img" aria-label="Schematic commercial route from India to Dubai"><path fill="none" stroke="#176B52" stroke-width="4" class="route" d="M500 118 Q300 -70 100 118"/><circle cx="100" cy="118" r="8"/><circle cx="500" cy="118" r="8"/><text x="60" y="155">Dubai, UAE</text><text x="480" y="155">India</text></svg></details>October 2 · Reported campaign start → October 21 · Visible pitch → October 23 · Visible inquiry / reported agreement → reported implementation. <a href="https://freezoneb2b.vercel.app/">View FreeZone B2B</a></section>`;
   let i = 0,
     order = paths["Three-minute pitch"];
   $(".deck").insertAdjacentHTML(
