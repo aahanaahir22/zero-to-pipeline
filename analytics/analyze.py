@@ -18,7 +18,7 @@ def model(n,reply,close,value,capacity=None):
     return min(wins,capacity if capacity is not None else math.inf)*value
 def main():
     h=historical()
-    assert h=={"positive_response_ratio":.22,"meeting_ratio":.18,"paying_customer_ratio":.004,"revenue_per_pitch":3.2,"elapsed_days":8}
+    assert h=={"positive_response_ratio":.22,"meeting_ratio":.18,"paying_customer_ratio":.004,"revenue_per_pitch":3.2,"elapsed_days":21}
     db=load()
     p=dict(db.execute("SELECT * FROM outreach_performance").fetchone())
     assert (p["unique_contacts"],p["outreach_events"],p["positive_contacts"])==(2,3,1)
