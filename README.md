@@ -5,13 +5,19 @@
 
 **Aahana Ahir · India → Dubai, UAE · October 2026**
 
-> I took a B2B business concept from LinkedIn outreach through discovery, agreement and website delivery. One paying customer, $800 in reported revenue, eight calendar days to agreement, and approximately one month of implementation.
+> I took a B2B business concept from LinkedIn outreach through discovery, agreement and website delivery. One paying customer, $800 in reported revenue, a corrected owner-reported agreement on October 23, and approximately one month of implementation.
 
 | **100** | **250** | **55** | **45** | **1** | **$800** |
 |---:|---:|---:|---:|---:|---:|
 | Researched | Unique pitches | Positive replies | Meetings | Customer | Paid revenue |
 
-All historical figures are owner-reported; original evidence is pending. Research and outreach are separate totals, formal priced quotations are unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
+Historical totals and the agreement/payment remain owner-reported. Four anonymized excerpts now document selected outreach, requirements and a pricing inquiry. Research and outreach are separate totals, formal priced quotations are unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
+
+## New: commercial evidence dossier
+
+[Inspect the redacted evidence chronology](https://zero-to-pipeline-aahana.vercel.app/evidence.html) · [Evidence register and source limitations](docs/EVIDENCE_REGISTER.md)
+
+Four selected, owner-supplied screenshots cover two LinkedIn threads and one commercial inquiry. Oct 21 → Oct 23 is two calendar days from visible outreach to pricing inquiry, not independently established time to close. The owner corrected the agreement date to Oct 23, superseding the former Oct 10/eight-day claim. Original payment, call and acceptance records remain pending.
 
 ## Experience the deal — cinematic edition 6.0
 
@@ -57,10 +63,13 @@ The customer knew how he wanted his B2B business to work. He needed someone to t
 | Milestone | What happened |
 | --- | --- |
 | October 2 | I began the campaign and used LinkedIn for outreach. |
-| October 10 | The Dubai customer and I agreed on the website engagement. |
+| October 20 | Visible separate agency prospect pitch; no response shown. |
+| October 21 | Initial visible outreach in the thread identified with the FreeZone engagement. |
+| Day not visible | Prospect describes desired B2B features; Aahana replies with solution scope. |
+| October 23 | Visible pricing/time inquiry; owner reports agreement on the same date (not shown in the screenshot). |
 | Following month | I built FreeZone B2B, incorporated requested changes and upgrades, and delivered the site. |
 
-The eight days measure elapsed time to agreement. Delivery took a separate month.
+Oct 23 is the corrected reported agreement. The 21 days from reported Oct 2 campaign start to reported Oct 23 agreement are owner-reported; the visible two days from Oct 21 outreach to Oct 23 inquiry are distinct. Older downloadable materials may contain the superseded Oct 10/eight-day claim.
 
 ## Read the numbers
 
@@ -118,4 +127,4 @@ Migration: export JSON from the previous local workspace, then sign in and use R
 
 Local static experience: `python3 -m http.server 8000 --directory dist`. Private API: deploy from repo root with the supplied Vercel output-directory configuration, install dependencies, and set the above server-only environment variables. Run `node --test tests/*.test.cjs` and `python analytics/check.py`. For single-owner key rotation, change the sensitive digest in the deployment environment, redeploy and clear prior session tokens under explicit operator authorization. A full independent security review has not been performed.
 
-The historical sale remains owner-reported. The repository does not contain private outreach, customer identity, payment records or original meeting documentation.
+The historical sale remains owner-reported. Only anonymized selected outreach excerpts are published; original inbox screenshots, client identities, payment records, call logs and externally authenticated endorsement are not included.

@@ -1,5 +1,5 @@
 (function(root){
-  const historical=Object.freeze({owner:"Aahana Ahir",research:100,outreach:250,positive:55,meetings:45,customers:1,revenue:800,formalQuotes:null,start:"2026-10-02",close:"2026-10-10",implementation:"Approximately one month",market:"Dubai, UAE",source:"Owner-reported; supporting records pending",currency:"USD"});
+  const historical=Object.freeze({owner:"Aahana Ahir",research:100,outreach:250,positive:55,meetings:45,customers:1,revenue:800,formalQuotes:null,start:"2026-10-02",close:"2026-10-23",implementation:"Approximately one month",market:"Dubai, UAE",source:"Owner-reported; selected redacted outreach excerpts available; agreement/payment not independently verified",currency:"USD"});
   const ratio=(n,d)=>Number.isFinite(n)&&Number.isFinite(d)&&d>0?n/d:null;
   const metricRows=()=>[
     ["Positive response ratio", historical.positive,historical.outreach,"positive responses / unique outreach pitches"],
