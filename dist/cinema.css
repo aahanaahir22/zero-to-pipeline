@@ -32,3 +32,6 @@
 @media(max-width:660px){.cinematic .hero-visual{grid-template-rows:auto auto 168px;gap:3px}.cinematic .visual-meta{grid-row:1}.cinematic .visual-outcome{grid-row:2;margin:0}.cinematic .route-stage{grid-row:3;min-height:168px}.route-stage canvas{min-height:168px}.route-note{font-size:9px;max-width:200px}.cinematic .hero-metrics{margin-top:0}}
 @media(prefers-reduced-motion:no-preference){::view-transition-old(root){animation-duration:.18s}::view-transition-new(root){animation-duration:.35s}}
 @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+/* Campaign 02 interlude preserves documentary rhythm on the recruiter landing. */
+.cinematic #campaign02 .campaign-paths{margin:24px 0 14px}.cinematic #campaign02 h2 em{color:#4a6b51}.cinematic #campaign02 .case-trace strong{color:#254b3e}.cinematic #campaign02 .path{min-height:158px}@media(max-width:660px){.cinematic #campaign02 .campaign-paths{margin:18px 0 10px}.cinematic #campaign02 .path{min-height:0}}
