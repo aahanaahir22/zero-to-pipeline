@@ -11,7 +11,7 @@
 | Collected revenue | USD 800 | Owner-reported |
 | Corrected elapsed campaign-to-agreement period | Oct 23 minus Oct 2, 2026 = 21 calendar days | Owner-reported dates; supersedes prior Oct 10 / eight-day claim |
 | Visible outreach-to-price-inquiry interval | Oct 23 minus Oct 21 = 2 calendar days | Selected screenshots E02/E04; not independently established time to agreement |
-| Selected evidence sample | Four excerpts; two threads; one commercial inquiry | Owner-supplied screenshots; not independently authenticated or representative |
+| Selected evidence sample | Four LinkedIn excerpts; two threads; one commercial inquiry; one separate received draft-based email | Owner-supplied screenshots; email receipt located in Gmail, affiliation and publication permission owner-reported; sample not representative |
 | Delivery | Approximately one month after agreement | Owner-reported |
 | Reply/pitch | 55/250 = 22% | Derived ratio |
 | Meetings/pitch | 45/250 = 18% | Derived activity ratio |
