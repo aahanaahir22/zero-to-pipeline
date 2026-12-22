@@ -17,7 +17,7 @@ The displayed dates omit the year; the owner-provided December 2026 capture cont
 
 ## Timeline reconciliation
 
-The earlier Oct 2 start / Oct 10 agreement (eight days) is prior owner-reported history. The Oct 21 outreach and Oct 23 commercial inquiry in the identified prospect thread are inconsistent with presenting that agreement as established by this sample. Pending owner clarification, the current public case omits the closing interval as an established metric. Older downloadable assets and raw historical inputs may still contain the prior dates; consult this register before using them.
+The earlier Oct 2 start / Oct 10 agreement (eight days) is prior owner-reported history. The Oct 21 outreach and Oct 23 commercial inquiry in the identified prospect thread are inconsistent with presenting that agreement as established by this sample. The owner has corrected the agreement date to Oct 23, 2026. The previous Oct 10 / eight-day claim is superseded. Oct 2 remains a reported campaign start, yielding 21 calendar days to the corrected reported agreement; this is not independently verified. Oct 21 to Oct 23 is two calendar days from the visible pitch to the inquiry, not proof of agreement. Older downloadable assets may contain the prior dates; consult this register before using them.
 
 Observed elapsed calendar days between the two dated messages in thread B: **2** (Oct 21 to Oct 23; outreach to inquiry, not close). No conversion percentage is inferred from four screenshots.
 
@@ -26,7 +26,7 @@ Observed elapsed calendar days between the two dated messages in thread B: **2**
 - Sample supported: two selected pitches; requirements discussion; one pricing/time inquiry; one no-response notice.
 - Public artifact: FreeZone B2B homepage. This establishes the public artifact exists, not its contractual acceptance or revenue.
 - Owner-reported: 100 research, 250 unique pitches, 55 positive replies, 45 meeting events, one paying customer, $800 revenue, approximate delivery duration. The sample does not validate totals.
-- Missing: complete prospect-linked ledger, call logs, formal priced quote/acceptance, payment proof, exact agreement/handover date.
+- Missing: complete prospect-linked ledger, call logs, formal priced quote/acceptance, payment proof, independent agreement/handover date evidence.
 - Customer endorsement: not published pending confirmation of sender authority/affiliation, authorship, and permission to publish. A supplied email image is not independent confirmation.
 
 ## Redacted derivative hashes
