@@ -23,6 +23,12 @@ Four original LinkedIn screenshots and one draft-based feedback email remain int
 
 [Open the interactive Pipeline Lab](https://zero-to-pipeline-aahana.vercel.app/pipeline-lab.html). Synthetic opportunities only: evidence-gated autopsy, negotiation practice, proposal revision comparison and capacity-aware forecasting. No messages are sent and no CRM is connected.
 
+## Revenue Intelligence Command Center — versioned training data
+
+[Open Revenue Intelligence](https://zero-to-pipeline-aahana.vercel.app/revops/) · [Reporting, SQL and external-tool toolkit](revops/README.md)
+
+A shared, clearly synthetic commercial training snapshot of 60 accounts and 42 opportunities, with configurable forecasts, data filters, stale-deal suggestions and CSV/JSON exports. All metrics are reconciled against independent Pandas calculations and tested in JavaScript; CI executes the PostgreSQL schema and reconciliation in an isolated test database. No live CRM writes, customer conversions, campaign results or collected revenue are asserted.
+
 ## Validation lab — practice and evidence collection
 
 [Open the validation lab](https://zero-to-pipeline-aahana.vercel.app/validation.html) · [Validation runbook](docs/VALIDATION_RUNBOOK.md)

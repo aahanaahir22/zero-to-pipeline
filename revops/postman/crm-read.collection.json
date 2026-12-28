@@ -1,0 +1,218 @@
+{
+  "info": {
+    "name": "Authorized CRM read-only smoke checks \u2014 configure sandbox credentials locally",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "hubspot_token",
+      "value": ""
+    },
+    {
+      "key": "salesforce_instance",
+      "value": ""
+    },
+    {
+      "key": "salesforce_token",
+      "value": ""
+    },
+    {
+      "key": "salesforce_api_version",
+      "value": ""
+    },
+    {
+      "key": "app_url",
+      "value": "https://zero-to-pipeline-aahana.vercel.app"
+    }
+  ],
+  "item": [
+    {
+      "name": "HubSpot test companies",
+      "request": {
+        "method": "GET",
+        "url": "https://api.hubapi.com/crm/v3/objects/companies?limit=5",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{hubspot_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200 authorized read',()=>pm.response.to.have.status(200));",
+              "pm.test('Result shape',()=>pm.expect(pm.response.json().results).to.be.an('array'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "HubSpot test contacts",
+      "request": {
+        "method": "GET",
+        "url": "https://api.hubapi.com/crm/v3/objects/contacts?limit=5",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{hubspot_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200 authorized read',()=>pm.response.to.have.status(200));",
+              "pm.test('Result shape',()=>pm.expect(pm.response.json().results).to.be.an('array'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "HubSpot test deals",
+      "request": {
+        "method": "GET",
+        "url": "https://api.hubapi.com/crm/v3/objects/deals?limit=5",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{hubspot_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200 authorized read',()=>pm.response.to.have.status(200));",
+              "pm.test('Result shape',()=>pm.expect(pm.response.json().results).to.be.an('array'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Salesforce org type check",
+      "request": {
+        "method": "GET",
+        "url": "{{salesforce_instance}}/services/data/{{salesforce_api_version}}/query?q=SELECT%20Id%2C%20IsSandbox%2C%20OrganizationType%20FROM%20Organization%20LIMIT%201",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{salesforce_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200',()=>pm.response.to.have.status(200));",
+              "pm.test('Isolated test organization',()=>{let o=pm.response.json().records[0];pm.expect(o.IsSandbox===true||o.OrganizationType==='Developer Edition').to.eql(true);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Anonymous CRM access denied",
+      "request": {
+        "method": "GET",
+        "url": "{{app_url}}/api/crm",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('401',()=>pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Anonymous Salesforce access denied",
+      "request": {
+        "method": "GET",
+        "url": "{{app_url}}/api/salesforce",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('401',()=>pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

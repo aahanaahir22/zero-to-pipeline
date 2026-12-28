@@ -1,0 +1,19 @@
+{
+  "accounts": 60,
+  "as_of": "2026-12-15",
+  "booked_usd": 119000,
+  "classification": "SYNTHETIC PRACTICE ONLY",
+  "closed_lost": 7,
+  "closed_won": 13,
+  "converted_leads": 42,
+  "dataset_sha256": "f8108ad1d685ab3b24fbe93fc87a0f46a2d9c8253c574f62f311a461b725ace4",
+  "leads": 60,
+  "leads_conversion": 0.7,
+  "mean_sales_cycle_days": 29.65,
+  "open": 22,
+  "opportunities": 42,
+  "pipeline_usd": 212500,
+  "stale_open": 7,
+  "weighted_pipeline_usd": 112375.0,
+  "win_rate": 0.65
+}

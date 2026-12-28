@@ -1,0 +1,85 @@
+opportunity_id,sequence,stage,event_date,provenance
+PRACTICE-O001,1,discovery,2026-06-22,synthetic
+PRACTICE-O001,2,closed won,2026-07-12,synthetic
+PRACTICE-O002,1,discovery,2026-06-24,synthetic
+PRACTICE-O002,2,qualified,2026-07-02,synthetic
+PRACTICE-O003,1,discovery,2026-06-26,synthetic
+PRACTICE-O003,2,proposal,2026-07-04,synthetic
+PRACTICE-O004,1,discovery,2026-06-28,synthetic
+PRACTICE-O004,2,negotiation,2026-07-06,synthetic
+PRACTICE-O005,1,discovery,2026-06-30,synthetic
+PRACTICE-O005,2,closed lost,2026-07-24,synthetic
+PRACTICE-O006,1,discovery,2026-07-02,synthetic
+PRACTICE-O006,2,closed won,2026-07-27,synthetic
+PRACTICE-O007,1,discovery,2026-07-04,synthetic
+PRACTICE-O007,2,proposal,2026-07-12,synthetic
+PRACTICE-O008,1,discovery,2026-07-06,synthetic
+PRACTICE-O008,2,closed won,2026-08-02,synthetic
+PRACTICE-O009,1,discovery,2026-07-08,synthetic
+PRACTICE-O009,2,closed lost,2026-08-05,synthetic
+PRACTICE-O010,1,discovery,2026-07-10,synthetic
+PRACTICE-O010,2,qualified,2026-07-18,synthetic
+PRACTICE-O011,1,discovery,2026-07-12,synthetic
+PRACTICE-O011,2,closed won,2026-08-11,synthetic
+PRACTICE-O012,1,discovery,2026-07-14,synthetic
+PRACTICE-O012,2,negotiation,2026-07-22,synthetic
+PRACTICE-O013,1,discovery,2026-07-16,synthetic
+PRACTICE-O013,2,closed lost,2026-08-17,synthetic
+PRACTICE-O014,1,discovery,2026-07-18,synthetic
+PRACTICE-O014,2,qualified,2026-07-26,synthetic
+PRACTICE-O015,1,discovery,2026-07-20,synthetic
+PRACTICE-O015,2,closed won,2026-08-23,synthetic
+PRACTICE-O016,1,discovery,2026-07-22,synthetic
+PRACTICE-O016,2,closed won,2026-08-26,synthetic
+PRACTICE-O017,1,discovery,2026-07-24,synthetic
+PRACTICE-O017,2,closed lost,2026-08-29,synthetic
+PRACTICE-O018,1,discovery,2026-07-26,synthetic
+PRACTICE-O018,2,qualified,2026-08-03,synthetic
+PRACTICE-O019,1,discovery,2026-07-28,synthetic
+PRACTICE-O019,2,proposal,2026-08-05,synthetic
+PRACTICE-O020,1,discovery,2026-07-30,synthetic
+PRACTICE-O020,2,negotiation,2026-08-07,synthetic
+PRACTICE-O021,1,discovery,2026-08-01,synthetic
+PRACTICE-O021,2,closed won,2026-09-10,synthetic
+PRACTICE-O022,1,discovery,2026-08-03,synthetic
+PRACTICE-O022,2,closed won,2026-08-23,synthetic
+PRACTICE-O023,1,discovery,2026-08-05,synthetic
+PRACTICE-O023,2,proposal,2026-08-13,synthetic
+PRACTICE-O024,1,discovery,2026-08-07,synthetic
+PRACTICE-O024,2,negotiation,2026-08-15,synthetic
+PRACTICE-O025,1,discovery,2026-08-09,synthetic
+PRACTICE-O025,2,closed lost,2026-09-01,synthetic
+PRACTICE-O026,1,discovery,2026-08-11,synthetic
+PRACTICE-O026,2,closed won,2026-09-04,synthetic
+PRACTICE-O027,1,discovery,2026-08-13,synthetic
+PRACTICE-O027,2,proposal,2026-08-21,synthetic
+PRACTICE-O028,1,discovery,2026-08-15,synthetic
+PRACTICE-O028,2,negotiation,2026-08-23,synthetic
+PRACTICE-O029,1,discovery,2026-08-17,synthetic
+PRACTICE-O029,2,closed won,2026-09-13,synthetic
+PRACTICE-O030,1,discovery,2026-08-19,synthetic
+PRACTICE-O030,2,qualified,2026-08-27,synthetic
+PRACTICE-O031,1,discovery,2026-08-21,synthetic
+PRACTICE-O031,2,closed won,2026-09-19,synthetic
+PRACTICE-O032,1,discovery,2026-08-23,synthetic
+PRACTICE-O032,2,negotiation,2026-08-31,synthetic
+PRACTICE-O033,1,discovery,2026-08-25,synthetic
+PRACTICE-O033,2,closed lost,2026-09-25,synthetic
+PRACTICE-O034,1,discovery,2026-08-27,synthetic
+PRACTICE-O034,2,qualified,2026-09-04,synthetic
+PRACTICE-O035,1,discovery,2026-08-29,synthetic
+PRACTICE-O035,2,proposal,2026-09-06,synthetic
+PRACTICE-O036,1,discovery,2026-08-31,synthetic
+PRACTICE-O036,2,closed won,2026-10-04,synthetic
+PRACTICE-O037,1,discovery,2026-09-02,synthetic
+PRACTICE-O037,2,closed lost,2026-10-07,synthetic
+PRACTICE-O038,1,discovery,2026-09-04,synthetic
+PRACTICE-O038,2,qualified,2026-09-12,synthetic
+PRACTICE-O039,1,discovery,2026-09-06,synthetic
+PRACTICE-O039,2,proposal,2026-09-14,synthetic
+PRACTICE-O040,1,discovery,2026-09-08,synthetic
+PRACTICE-O040,2,negotiation,2026-09-16,synthetic
+PRACTICE-O041,1,discovery,2026-09-10,synthetic
+PRACTICE-O041,2,closed won,2026-10-19,synthetic
+PRACTICE-O042,1,discovery,2026-09-12,synthetic
+PRACTICE-O042,2,qualified,2026-09-20,synthetic
