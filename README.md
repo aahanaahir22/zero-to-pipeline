@@ -29,6 +29,7 @@ Four original LinkedIn screenshots and one draft-based feedback email remain int
 
 - Reproducible synthetic 250-account A/B replay, with 7-day and 14-day maturity gates, confidence interval, sample-size planning and separately labeled audit exports. No real outreach; Campaign 02 remains unexecuted.
 - Four-task pilot form and consent-aware local readout with duplicate detection and owner-test exclusion. No independent participants have been verified.
+- [Dated FreeZone artifact check](docs/FREEZONE_ARTIFACT_CHECK.md): three public routes returned HTTP 200; the directory displayed 2,873 source-listed companies, 69 countries/regions and 7,894 catalogue references. These are displayed coverage, not adoption or impact.
 - Baseline/follow-up worksheet for normalized inquiry volume, quote turnaround and conversion. No verified customer impact has been established.
 - Owner-only HubSpot verification receipt for all three read scopes, up to two pages each, excluding CRM record fields and IDs. A configured token alone does not establish live access.
 
