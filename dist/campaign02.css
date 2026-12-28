@@ -28,3 +28,7 @@ header{position:relative;z-index:5;display:flex;align-items:center;justify-conte
 @view-transition{navigation:auto}
 @media(prefers-reduced-motion:no-preference){::view-transition-old(root){animation-duration:.18s}::view-transition-new(root){animation-duration:.35s}}
 @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+.progress span{width:100%}
+
+.detail form{display:grid;gap:8px;margin:15px 0;padding:12px;border:1px solid var(--line);background:#f2f5e9}.detail button:disabled{opacity:.55;cursor:not-allowed}

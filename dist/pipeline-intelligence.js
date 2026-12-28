@@ -1,0 +1,44 @@
+(function(root,factory){const x=factory();if(typeof module==='object')module.exports=x;else root.PipelineLab=x})(globalThis,()=>{
+'use strict';
+const dimensions=[
+ ['fit','ICP and solution fit','Confirm buyer workflow and commercially relevant scope.'],
+ ['pain','Business problem','Record an explicit pain statement and its commercial impact.'],
+ ['authority','Decision authority','Identify the budget owner and decision-making process.'],
+ ['budget','Budget','Confirm realistic funding range and procurement approval.'],
+ ['timing','Timing','Establish deadline, urgency and decision milestones.'],
+ ['technical','Technical feasibility','Validate integration, security and delivery requirements.'],
+ ['margin','Commercial viability','Review costs, capacity and minimum margin.'],
+ ['legal','Legal and procurement','Confirm procurement, contractual and privacy requirements.'],
+ ['permission','Contact permission','Check lawful outreach and suppression before engagement.'],
+ ['success','Success criteria','Agree measurable acceptance and customer outcome criteria.']
+];
+const scenarios=[
+ {name:'Distributor catalogue pilot',summary:'A hypothetical food distributor needs a structured trade catalogue, but the budget owner is missing.',price:1600,cost:650,hours:28,states:{fit:'verified',pain:'verified',technical:'reported',budget:'reported',permission:'verified',timing:'reported',success:'unknown',authority:'unknown',margin:'verified',legal:'unknown'}},
+ {name:'Exporter integration request',summary:'A hypothetical exporter wants an ERP integration on a compressed schedule; feasibility is disputed.',price:2400,cost:1750,hours:60,states:{fit:'verified',pain:'reported',technical:'contradicted',budget:'verified',permission:'verified',timing:'verified',authority:'verified',margin:'reported',legal:'unknown',success:'reported'}},
+ {name:'Warm referral, unclear business case',summary:'A hypothetical manufacturer introduces a champion but has not confirmed the need or decision criteria.',price:1200,cost:400,hours:20,states:{fit:'reported',pain:'unknown',technical:'unknown',budget:'unknown',permission:'verified',timing:'unknown',authority:'reported',margin:'verified',legal:'unknown',success:'unknown'}}
+];
+const allowed=['unknown','reported','verified','contradicted'];
+function seed(i){const s=scenarios[i];if(!s)throw Error('Unknown scenario');return {scenario:i,evidence:Object.fromEntries(dimensions.map(([key,label])=>[key,{state:s.states[key],note:s.states[key]==='verified'?'Synthetic case evidence: '+label:s.states[key]==='contradicted'?'Synthetic case evidence conflicts with feasibility.':'',owner:'',due:''}])),versions:[],approval:null,stage:'Research',events:[]}}
+function inspect(evidence){
+ const gaps=[];let verified=0;
+ for(const [key,label,action] of dimensions){const entry=evidence[key];if(!entry||!allowed.includes(entry.state))throw Error('Invalid evidence state: '+key);if(entry.state==='verified'&&!String(entry.note||'').trim())throw Error('Verified evidence requires a note: '+label);
+ if(entry.state==='verified')verified++;else gaps.push({key,label,state:entry.state,action,priority:['permission','technical','fit','margin'].includes(key)?'Blocker':'Review',owner:entry.owner||'Unassigned',due:entry.due||'Not set'})}
+ const blocked=gaps.filter(x=>x.priority==='Blocker');const contradicted=gaps.filter(x=>x.state==='contradicted');const decision=contradicted.length?'HOLD · resolve contradictory evidence':blocked.length?'HOLD · critical evidence missing':gaps.length?'DISCOVERY · resolve evidence gaps':'PROCEED · ready for proposal review';
+ return {verified,total:dimensions.length,decision,gaps:[...blocked,...gaps.filter(x=>x.priority!=='Blocker')],ready:gaps.length===0}
+}
+function number(v,label,min=0,max=Infinity){if(v===''||v===null||v===undefined||!Number.isFinite(Number(v))||Number(v)<min||Number(v)>max)throw Error(label+' must be between '+min+' and '+(max===Infinity?'a finite maximum':max));return Number(v)}
+function proposal(price,cost,hours){price=number(price,'Price',1);cost=number(cost,'Cost');hours=number(hours,'Delivery hours',1);return {price,cost,hours,contribution:price-cost,margin:(price-cost)/price,perHour:(price-cost)/hours}}
+function revise(state,values,at){if(!['Research','Discovery','Proposal review','Negotiation'].includes(state.stage))throw Error('Agreement locks proposal revisions; create a new opportunity for scope changes.');const v={id:'P'+(state.versions.length+1),...proposal(values.price,values.cost,values.hours),created:at};return {...state,versions:[...state.versions,v],approval:null,events:[...state.events,{at,event:'Proposal '+v.id+' created; previous approval cleared'}]}}
+function approve(state,at){if(!inspect(state.evidence).ready)throw Error('Resolve evidence gaps before approval.');const v=state.versions.at(-1);if(!v)throw Error('Create a proposal revision first.');if(v.margin<.25)throw Error('Margin is below the illustrative 25% floor.');return {...state,approval:v.id,events:[...state.events,{at,event:'Approved exact revision '+v.id}]}}
+function updateEvidence(state,key,entry,at){if(!dimensions.some(x=>x[0]===key))throw Error('Unknown evidence item');if(!['Research','Discovery','Proposal review','Negotiation'].includes(state.stage))throw Error('Post-agreement evidence changes require a separate change-control workflow.');const evidence={...state.evidence,[key]:entry};inspect(evidence);return {...state,evidence,approval:null,events:[...state.events,{at,event:'Evidence updated: '+key+'; any approval cleared'}]}}
+const stages=['Research','Discovery','Proposal review','Negotiation','Agreement','Payment','Delivery','Acceptance','Customer success'];
+function advance(state,proof,at){const i=stages.indexOf(state.stage);if(i<0||i===stages.length-1)throw Error('No next stage');if(!String(proof||'').trim())throw Error('Record a synthetic evidence reference for this transition.');const next=stages[i+1];if(next==='Discovery'&&state.evidence.permission.state!=='verified')throw Error('Contact permission must be verified.');if(['Proposal review','Negotiation','Agreement'].includes(next)&&!inspect(state.evidence).ready)throw Error('Resolve autopsy evidence gaps first.');if(next==='Agreement'&&state.approval!==state.versions.at(-1)?.id)throw Error('Approve the latest proposal revision before agreement.');if(next==='Agreement'&&!state.approval)throw Error('No approved proposal.');return {...state,stage:next,events:[...state.events,{at,event:state.stage+' → '+next,proof:String(proof).trim()}]}}
+function forecast(x){const outreach=number(x.outreach,'Outreach',0,1000000),reply=number(x.reply,'Reply rate',0,100)/100,meeting=number(x.meeting,'Meetings per reply',0,100)/100,close=number(x.close,'Close rate',0,100)/100,cap=number(x.cap,'Available delivery hours'),acquisition=number(x.acquisition,'Acquisition cost'),p=proposal(x.price,x.cost,x.hours);const replies=outreach*reply,meetings=replies*meeting,demand=meetings*close,capacity=Math.floor(cap/p.hours),wins=Math.min(demand,capacity);return {outreach,replies,meetings,demand,capacity,wins,revenue:wins*p.price,contribution:wins*p.contribution-acquisition,cac:wins?acquisition/wins:null,margin:p.margin,capacityLimited:demand>capacity}}
+const personas=[
+ {name:'CFO',question:'Your proposal costs more than the incumbent. Why should we fund it?',choices:['Promise a guaranteed 3× return.','Ask about baseline costs and agree a measurable pilot with downside limits.','Discount immediately without changing scope.'],correct:1,feedback:'Quantify baseline cost, isolate assumptions, and establish a measurable pilot before claiming ROI.'},
+ {name:'CTO',question:'We need an ERP integration and have strict security requirements. Can you commit today?',choices:['Commit first and inspect the API afterward.','Avoid the technical question.','Request integration documentation, security requirements and a technical discovery session.'],correct:2,feedback:'Turn unknown requirements into a technical validation plan; do not promise unverified capability.'},
+ {name:'Procurement',question:'Can you cut 25% if we sign by Friday?',choices:['Review margin and trade concessions for smaller scope or different terms.','Accept the discount regardless of cost.','Refuse to discuss any options.'],correct:0,feedback:'Protect unit economics, exchange concessions rather than giving them away, and document approval.'},
+ {name:'Commercial director',question:'Our sales team already uses spreadsheets. Why change?',choices:['Claim every spreadsheet is obsolete.','Map the current handoff, ask where time is lost and test one measurable workflow.','Replace their entire process immediately.'],correct:1,feedback:'Discover friction before prescribing a solution. Use a narrow measurable implementation.'}
+];
+return {dimensions,scenarios,seed,inspect,proposal,revise,approve,updateEvidence,stages,advance,forecast,personas};
+});

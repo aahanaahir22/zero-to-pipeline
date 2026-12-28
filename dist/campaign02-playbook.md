@@ -2,11 +2,11 @@
 
 Aahana Ahir · Campaign 02 · Version 1.0 · 22 December 2026
 
-**Field guide, not a record of executed outreach.** First campaign totals and $800 collected revenue are owner-reported; the second campaign is unlaunched. Use the 100 public-source accounts as a research starting point. Do not claim a business pain, buying intent, results, or a client relationship that has not been established.
+**Field guide, not a record of executed outreach.** First campaign totals and $800 collected revenue are owner-reported; the second campaign is unlaunched. Use the 250 public-source accounts as a research starting point. Do not claim a business pain, buying intent, results, or a client relationship that has not been established.
 
 ## 1. Ideal customer profile and buying committee
 
-**Primary ICP:** B2B food distributors, wholesalers, importers and manufacturers serving multiple business buyers. Look for a trade catalogue, price/quantity inquiries, buyer onboarding, supplier relationships and repeated order or quotation steps. The ideal engagement is a clearly scoped digital workflow that can complement the prospect's present software rather than replace a sophisticated ERP. The initial 100 named organizations cover the US, UK, UAE and Singapore.
+**Primary ICP:** B2B food distributors, wholesalers, importers and manufacturers serving multiple business buyers. Look for a trade catalogue, price/quantity inquiries, buyer onboarding, supplier relationships and repeated order or quotation steps. The ideal engagement is a clearly scoped digital workflow that can complement the prospect's present software rather than replace a sophisticated ERP. The 250 named organizations cover the US, UK, UAE and Singapore.
 
 | Persona | What to discover | Relevant demonstration |
 |---|---|---|
@@ -29,7 +29,7 @@ Aahana Ahir · Campaign 02 · Version 1.0 · 22 December 2026
 
 ## 3. Launch plan and A/B protocol
 
-**Full-campaign targets only:** 250 unique eligible accounts, 50–65 positive replies, 2–3 paid customers, $1,600–$2,400 collected revenue assuming $800 each. First research batch: 100, 25 per market; another 150 require research. The fixed first-batch assignment is 50 A and 50 B, stratified by region (alternating 13/12 splits). Freeze eligibility before first send, retain assignment, and register exclusions with rationale prior to contact.
+**Full-campaign targets only:** 250 unique eligible accounts, 50–65 positive replies, 2–3 paid customers, $1,600–$2,400 collected revenue assuming $800 each. Research register: 250 named organizations (US 65, UK 75, UAE 35, Singapore 75); eligibility pending. Fixed assignment: 125 A and 125 B, balanced by region with original assignments preserved. Freeze eligibility before first send, retain assignment, and register exclusions with rationale prior to contact.
 
 | Control | Rule |
 |---|---|
@@ -41,7 +41,7 @@ Aahana Ahir · Campaign 02 · Version 1.0 · 22 December 2026
 | Primary metric | Qualified meeting actually held within 14 days of assignment |
 | Secondary metrics | Positive reply, paid win, collected revenue within 14 days; track long-term wins separately |
 | Evidence | Assignment and first-contact dates, dated reply/meeting/close; explicit no/unknown; duplicate detection |
-| Decision | 95% Wilson/Newcombe intervals, 8 percentage-point minimum practical lift, 50 per arm planned pilot, report inconclusive unless completeness and precision justify a candidate |
+| Decision | 95% Wilson/Newcombe intervals, 8 percentage-point minimum practical lift, 125 per arm planned pilot, report inconclusive unless completeness and precision justify a candidate |
 | Monitoring | Review opt-outs, complaints, source validation, sample mismatch and missing data; stop for compliance issues |
 
 The pilot is exploratory and may be underpowered. Use the existing experiment lab's sample-size planning for a future powered study. Do not keep testing until a desirable result appears. Use the same service offer and ask in both arms. Report all outcomes including unanswered outreach, and wait for a complete observation window before scoring outcomes. Qualified meeting means a held conversation with a relevant buyer role, a plausible need and an agreed next step; exclude no-shows. Positive reply means expressed interest or a useful discussion request, not politeness or automated responses. Won means independently documented payment collected in the commercial ledger.
@@ -125,4 +125,4 @@ Request permission to use aggregated analytics. Establish matching baseline and 
 
 **Evidence gates:** dated deal acceptance; redacted payment record; real call dates/durations; second-campaign documented wins; independently authored client feedback; client impact record. The existing recommendation was received but follows a prepared draft; it is not independent endorsement. Sponsor approval does not validate financial claims.
 
-**Recommended public recruiter statement today:** "I prepared a source-backed 100-account, four-market research pilot and a preregistered outreach experiment for a second B2B acquisition campaign. Campaign 02 outcomes are pending." Once independently documented, replace with actual results and dated evidence, never targets.
+**Recommended public recruiter statement today:** "I prepared a source-backed 250-account, four-market research pilot and a preregistered outreach experiment for a second B2B acquisition campaign. Campaign 02 outcomes are pending." Once independently documented, replace with actual results and dated evidence, never targets.
