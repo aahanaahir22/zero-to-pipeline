@@ -1,1 +1,1 @@
-{"name":"zero-to-pipeline","version":"7.0.0","private":true,"scripts":{"test":"node --test tests/*.test.cjs"},"dependencies":{"@neondatabase/serverless":"1.0.2"},"engines":{"node":">=22"}}
+{"name":"zero-to-pipeline","version":"8.0.0","private":true,"scripts":{"test":"node --test tests/*.test.cjs"},"dependencies":{"@neondatabase/serverless":"1.0.2"},"engines":{"node":">=22"}}
