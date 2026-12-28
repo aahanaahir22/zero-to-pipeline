@@ -1,0 +1,37 @@
+name: Native n8n practice execution
+on:
+  push:
+    paths:
+      - 'revops/automation/**'
+      - '.github/workflows/n8n-practice.yml'
+  pull_request:
+    paths:
+      - 'revops/automation/**'
+      - '.github/workflows/n8n-practice.yml'
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run native manual workflow in isolated Docker
+        run: |
+          mkdir -p /tmp/n8n-import
+          node -e 'const fs=require("node:fs"),w=require("./revops/automation/pipeline-hygiene.n8n.json");w.id="RevOpsPractice01";fs.writeFileSync("/tmp/n8n-import/workflow.json",JSON.stringify(w))'
+          docker pull docker.n8n.io/n8nio/n8n:3.7.6
+          docker volume create n8n-practice-data
+          trap 'docker volume rm n8n-practice-data >/dev/null 2>&1 || true' EXIT
+          docker run --rm -v n8n-practice-data:/home/node/.n8n -v /tmp/n8n-import:/files:ro -e N8N_DIAGNOSTICS_ENABLED=false -e N8N_VERSION_NOTIFICATIONS_ENABLED=false docker.n8n.io/n8nio/n8n:3.7.6 import:workflow --input=/files/workflow.json
+          docker run --rm -v n8n-practice-data:/home/node/.n8n -e N8N_DIAGNOSTICS_ENABLED=false -e N8N_VERSION_NOTIFICATIONS_ENABLED=false docker.n8n.io/n8nio/n8n:3.7.6 execute --id=RevOpsPractice01 --rawOutput | tee n8n-execution.txt
+          grep -q '212500' n8n-execution.txt
+          grep -q '112375' n8n-execution.txt
+          grep -q 'SYNTHETIC PRACTICE ONLY' n8n-execution.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: n8n-practice-execution
+          path: n8n-execution.txt
