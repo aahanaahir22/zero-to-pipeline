@@ -1,0 +1,112 @@
+{
+  "info": {
+    "name": "Commercial training API (local fixture, no provider calls)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8766"
+    }
+  ],
+  "item": [
+    {
+      "name": "Public synthetic snapshot",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/revops/commercial.json",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200',()=>pm.response.to.have.status(200));",
+              "let d=pm.response.json();pm.test('Synthetic classification and 42 opportunities',()=>{pm.expect(d.classification).to.eql('SYNTHETIC PRACTICE ONLY');pm.expect(d.opportunities.length).to.eql(42);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reconciled summary",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/training/summary",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200',()=>pm.response.to.have.status(200));",
+              "let d=pm.response.json();pm.test('Pipeline and weighted forecast',()=>{pm.expect(d.pipeline_usd).to.eql(212500);pm.expect(d.weighted_pipeline_usd).to.eql(112375);pm.expect(d.stale_open).to.eql(7);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Market validation",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/training/summary?market=invalid",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('400',()=>pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reject mutation",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/api/training/summary",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('405',()=>pm.response.to.have.status(405));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

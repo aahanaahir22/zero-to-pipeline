@@ -1,0 +1,43 @@
+opportunity_id,account_id,lead_id,market,industry,rep,source,stage,outcome,amount_usd,probability,opened,closed,expected_close,last_activity,snapshot_date,provenance
+PRACTICE-O001,PRACTICE-A001,PRACTICE-L001,UK,Wholesale,Practice rep 1,practice-search,closed won,won,3000,1,2026-06-22,2026-07-12,2026-07-12,2026-07-12,2026-12-15,synthetic
+PRACTICE-O002,PRACTICE-A002,PRACTICE-L002,UAE,Wholesale,Practice rep 1,practice-search,qualified,open,6500,0.35,2026-06-24,,2026-12-22,2026-12-14,2026-12-15,synthetic
+PRACTICE-O003,PRACTICE-A003,PRACTICE-L003,SG,Wholesale,Practice rep 1,practice-search,proposal,open,10000,0.55,2026-06-26,,2027-01-05,2026-12-13,2026-12-15,synthetic
+PRACTICE-O004,PRACTICE-A004,PRACTICE-L004,UK,Wholesale,Practice rep 2,practice-referral,negotiation,open,13500,0.75,2026-06-28,,2027-01-19,2026-12-12,2026-12-15,synthetic
+PRACTICE-O005,PRACTICE-A005,PRACTICE-L005,UAE,Wholesale,Practice rep 2,practice-referral,closed lost,lost,17000,0,2026-06-30,2026-07-24,2026-07-24,2026-07-24,2026-12-15,synthetic
+PRACTICE-O006,PRACTICE-A006,PRACTICE-L006,SG,Wholesale,Practice rep 2,practice-referral,closed won,won,5500,1,2026-07-02,2026-07-27,2026-07-27,2026-07-27,2026-12-15,synthetic
+PRACTICE-O007,PRACTICE-A007,PRACTICE-L007,UK,Wholesale,Practice rep 3,practice-partner,proposal,open,9000,0.55,2026-07-04,,2026-12-22,2026-12-09,2026-12-15,synthetic
+PRACTICE-O008,PRACTICE-A008,PRACTICE-L008,UAE,Wholesale,Practice rep 3,practice-partner,closed won,won,12500,1,2026-07-06,2026-08-02,2026-08-02,2026-08-02,2026-12-15,synthetic
+PRACTICE-O009,PRACTICE-A009,PRACTICE-L009,SG,Wholesale,Practice rep 3,practice-partner,closed lost,lost,16000,0,2026-07-08,2026-08-05,2026-08-05,2026-08-05,2026-12-15,synthetic
+PRACTICE-O010,PRACTICE-A010,PRACTICE-L010,UK,Logistics,Practice rep 1,practice-search,qualified,open,4500,0.35,2026-07-10,,2027-02-02,2026-12-06,2026-12-15,synthetic
+PRACTICE-O011,PRACTICE-A011,PRACTICE-L011,UAE,Logistics,Practice rep 1,practice-search,closed won,won,8000,1,2026-07-12,2026-08-11,2026-08-11,2026-08-11,2026-12-15,synthetic
+PRACTICE-O012,PRACTICE-A012,PRACTICE-L012,SG,Logistics,Practice rep 1,practice-search,negotiation,open,11500,0.75,2026-07-14,,2026-12-22,2026-12-04,2026-12-15,synthetic
+PRACTICE-O013,PRACTICE-A013,PRACTICE-L013,UK,Logistics,Practice rep 2,practice-referral,closed lost,lost,15000,0,2026-07-16,2026-08-17,2026-08-17,2026-08-17,2026-12-15,synthetic
+PRACTICE-O014,PRACTICE-A014,PRACTICE-L014,UAE,Logistics,Practice rep 2,practice-referral,qualified,open,3500,0.35,2026-07-18,,2027-01-19,2026-12-02,2026-12-15,synthetic
+PRACTICE-O015,PRACTICE-A015,PRACTICE-L015,SG,Logistics,Practice rep 2,practice-referral,closed won,won,7000,1,2026-07-20,2026-08-23,2026-08-23,2026-08-23,2026-12-15,synthetic
+PRACTICE-O016,PRACTICE-A016,PRACTICE-L016,UK,Logistics,Practice rep 3,practice-partner,closed won,won,10500,1,2026-07-22,2026-08-26,2026-08-26,2026-08-26,2026-12-15,synthetic
+PRACTICE-O017,PRACTICE-A017,PRACTICE-L017,UAE,Logistics,Practice rep 3,practice-partner,closed lost,lost,14000,0,2026-07-24,2026-08-29,2026-08-29,2026-08-29,2026-12-15,synthetic
+PRACTICE-O018,PRACTICE-A018,PRACTICE-L018,SG,Logistics,Practice rep 3,practice-partner,qualified,open,17500,0.35,2026-07-26,,2027-01-05,2026-11-28,2026-12-15,synthetic
+PRACTICE-O019,PRACTICE-A019,PRACTICE-L019,UK,Manufacturing,Practice rep 1,practice-search,proposal,open,6000,0.55,2026-07-28,,2027-01-19,2026-11-27,2026-12-15,synthetic
+PRACTICE-O020,PRACTICE-A020,PRACTICE-L020,UAE,Manufacturing,Practice rep 1,practice-search,negotiation,open,9500,0.75,2026-07-30,,2027-02-02,2026-11-26,2026-12-15,synthetic
+PRACTICE-O021,PRACTICE-A021,PRACTICE-L021,SG,Manufacturing,Practice rep 1,practice-search,closed won,won,13000,1,2026-08-01,2026-09-10,2026-09-10,2026-09-10,2026-12-15,synthetic
+PRACTICE-O022,PRACTICE-A022,PRACTICE-L022,UK,Manufacturing,Practice rep 2,practice-referral,closed won,won,16500,1,2026-08-03,2026-08-23,2026-08-23,2026-08-23,2026-12-15,synthetic
+PRACTICE-O023,PRACTICE-A023,PRACTICE-L023,UAE,Manufacturing,Practice rep 2,practice-referral,proposal,open,5000,0.55,2026-08-05,,2027-01-05,2026-11-23,2026-12-15,synthetic
+PRACTICE-O024,PRACTICE-A024,PRACTICE-L024,SG,Manufacturing,Practice rep 2,practice-referral,negotiation,open,8500,0.75,2026-08-07,,2027-01-19,2026-12-15,2026-12-15,synthetic
+PRACTICE-O025,PRACTICE-A025,PRACTICE-L025,UK,Manufacturing,Practice rep 3,practice-partner,closed lost,lost,12000,0,2026-08-09,2026-09-01,2026-09-01,2026-09-01,2026-12-15,synthetic
+PRACTICE-O026,PRACTICE-A026,PRACTICE-L026,UAE,Manufacturing,Practice rep 3,practice-partner,closed won,won,15500,1,2026-08-11,2026-09-04,2026-09-04,2026-09-04,2026-12-15,synthetic
+PRACTICE-O027,PRACTICE-A027,PRACTICE-L027,SG,Manufacturing,Practice rep 3,practice-partner,proposal,open,4000,0.55,2026-08-13,,2026-12-22,2026-12-12,2026-12-15,synthetic
+PRACTICE-O028,PRACTICE-A028,PRACTICE-L028,UK,Wholesale,Practice rep 1,practice-search,negotiation,open,7500,0.75,2026-08-15,,2027-01-05,2026-12-11,2026-12-15,synthetic
+PRACTICE-O029,PRACTICE-A029,PRACTICE-L029,UAE,Wholesale,Practice rep 1,practice-search,closed won,won,11000,1,2026-08-17,2026-09-13,2026-09-13,2026-09-13,2026-12-15,synthetic
+PRACTICE-O030,PRACTICE-A030,PRACTICE-L030,SG,Wholesale,Practice rep 1,practice-search,qualified,open,14500,0.35,2026-08-19,,2027-02-02,2026-12-09,2026-12-15,synthetic
+PRACTICE-O031,PRACTICE-A031,PRACTICE-L031,UK,Wholesale,Practice rep 2,practice-referral,closed won,won,3000,1,2026-08-21,2026-09-19,2026-09-19,2026-09-19,2026-12-15,synthetic
+PRACTICE-O032,PRACTICE-A032,PRACTICE-L032,UAE,Wholesale,Practice rep 2,practice-referral,negotiation,open,6500,0.75,2026-08-23,,2026-12-22,2026-12-07,2026-12-15,synthetic
+PRACTICE-O033,PRACTICE-A033,PRACTICE-L033,SG,Wholesale,Practice rep 2,practice-referral,closed lost,lost,10000,0,2026-08-25,2026-09-25,2026-09-25,2026-09-25,2026-12-15,synthetic
+PRACTICE-O034,PRACTICE-A034,PRACTICE-L034,UK,Wholesale,Practice rep 3,practice-partner,qualified,open,13500,0.35,2026-08-27,,2027-01-19,2026-12-05,2026-12-15,synthetic
+PRACTICE-O035,PRACTICE-A035,PRACTICE-L035,UAE,Wholesale,Practice rep 3,practice-partner,proposal,open,17000,0.55,2026-08-29,,2027-02-02,2026-12-04,2026-12-15,synthetic
+PRACTICE-O036,PRACTICE-A036,PRACTICE-L036,SG,Wholesale,Practice rep 3,practice-partner,closed won,won,5500,1,2026-08-31,2026-10-04,2026-10-04,2026-10-04,2026-12-15,synthetic
+PRACTICE-O037,PRACTICE-A037,PRACTICE-L037,UK,Logistics,Practice rep 1,practice-search,closed lost,lost,9000,0,2026-09-02,2026-10-07,2026-10-07,2026-10-07,2026-12-15,synthetic
+PRACTICE-O038,PRACTICE-A038,PRACTICE-L038,UAE,Logistics,Practice rep 1,practice-search,qualified,open,12500,0.35,2026-09-04,,2027-01-05,2026-12-01,2026-12-15,synthetic
+PRACTICE-O039,PRACTICE-A039,PRACTICE-L039,SG,Logistics,Practice rep 1,practice-search,proposal,open,16000,0.55,2026-09-06,,2027-01-19,2026-11-30,2026-12-15,synthetic
+PRACTICE-O040,PRACTICE-A040,PRACTICE-L040,UK,Logistics,Practice rep 2,practice-referral,negotiation,open,4500,0.75,2026-09-08,,2027-02-02,2026-11-29,2026-12-15,synthetic
+PRACTICE-O041,PRACTICE-A041,PRACTICE-L041,UAE,Logistics,Practice rep 2,practice-referral,closed won,won,8000,1,2026-09-10,2026-10-19,2026-10-19,2026-10-19,2026-12-15,synthetic
+PRACTICE-O042,PRACTICE-A042,PRACTICE-L042,SG,Logistics,Practice rep 2,practice-referral,qualified,open,11500,0.35,2026-09-12,,2026-12-22,2026-11-27,2026-12-15,synthetic

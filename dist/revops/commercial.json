@@ -1,0 +1,3189 @@
+{
+  "accounts": [
+    {
+      "account_id": "PRACTICE-A001",
+      "account_name": "Fictional account 001",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A002",
+      "account_name": "Fictional account 002",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A003",
+      "account_name": "Fictional account 003",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A004",
+      "account_name": "Fictional account 004",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A005",
+      "account_name": "Fictional account 005",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A006",
+      "account_name": "Fictional account 006",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A007",
+      "account_name": "Fictional account 007",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A008",
+      "account_name": "Fictional account 008",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A009",
+      "account_name": "Fictional account 009",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A010",
+      "account_name": "Fictional account 010",
+      "industry": "Logistics",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A011",
+      "account_name": "Fictional account 011",
+      "industry": "Logistics",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A012",
+      "account_name": "Fictional account 012",
+      "industry": "Logistics",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A013",
+      "account_name": "Fictional account 013",
+      "industry": "Logistics",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A014",
+      "account_name": "Fictional account 014",
+      "industry": "Logistics",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A015",
+      "account_name": "Fictional account 015",
+      "industry": "Logistics",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A016",
+      "account_name": "Fictional account 016",
+      "industry": "Logistics",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A017",
+      "account_name": "Fictional account 017",
+      "industry": "Logistics",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A018",
+      "account_name": "Fictional account 018",
+      "industry": "Logistics",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A019",
+      "account_name": "Fictional account 019",
+      "industry": "Manufacturing",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A020",
+      "account_name": "Fictional account 020",
+      "industry": "Manufacturing",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A021",
+      "account_name": "Fictional account 021",
+      "industry": "Manufacturing",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A022",
+      "account_name": "Fictional account 022",
+      "industry": "Manufacturing",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A023",
+      "account_name": "Fictional account 023",
+      "industry": "Manufacturing",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A024",
+      "account_name": "Fictional account 024",
+      "industry": "Manufacturing",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A025",
+      "account_name": "Fictional account 025",
+      "industry": "Manufacturing",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A026",
+      "account_name": "Fictional account 026",
+      "industry": "Manufacturing",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A027",
+      "account_name": "Fictional account 027",
+      "industry": "Manufacturing",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A028",
+      "account_name": "Fictional account 028",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A029",
+      "account_name": "Fictional account 029",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A030",
+      "account_name": "Fictional account 030",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A031",
+      "account_name": "Fictional account 031",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A032",
+      "account_name": "Fictional account 032",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A033",
+      "account_name": "Fictional account 033",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A034",
+      "account_name": "Fictional account 034",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A035",
+      "account_name": "Fictional account 035",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A036",
+      "account_name": "Fictional account 036",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A037",
+      "account_name": "Fictional account 037",
+      "industry": "Logistics",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A038",
+      "account_name": "Fictional account 038",
+      "industry": "Logistics",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A039",
+      "account_name": "Fictional account 039",
+      "industry": "Logistics",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A040",
+      "account_name": "Fictional account 040",
+      "industry": "Logistics",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A041",
+      "account_name": "Fictional account 041",
+      "industry": "Logistics",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A042",
+      "account_name": "Fictional account 042",
+      "industry": "Logistics",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A043",
+      "account_name": "Fictional account 043",
+      "industry": "Logistics",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A044",
+      "account_name": "Fictional account 044",
+      "industry": "Logistics",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A045",
+      "account_name": "Fictional account 045",
+      "industry": "Logistics",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A046",
+      "account_name": "Fictional account 046",
+      "industry": "Manufacturing",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A047",
+      "account_name": "Fictional account 047",
+      "industry": "Manufacturing",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A048",
+      "account_name": "Fictional account 048",
+      "industry": "Manufacturing",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A049",
+      "account_name": "Fictional account 049",
+      "industry": "Manufacturing",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A050",
+      "account_name": "Fictional account 050",
+      "industry": "Manufacturing",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A051",
+      "account_name": "Fictional account 051",
+      "industry": "Manufacturing",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A052",
+      "account_name": "Fictional account 052",
+      "industry": "Manufacturing",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A053",
+      "account_name": "Fictional account 053",
+      "industry": "Manufacturing",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A054",
+      "account_name": "Fictional account 054",
+      "industry": "Manufacturing",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "source": "practice-partner"
+    },
+    {
+      "account_id": "PRACTICE-A055",
+      "account_name": "Fictional account 055",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A056",
+      "account_name": "Fictional account 056",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A057",
+      "account_name": "Fictional account 057",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "source": "practice-search"
+    },
+    {
+      "account_id": "PRACTICE-A058",
+      "account_name": "Fictional account 058",
+      "industry": "Wholesale",
+      "market": "UK",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A059",
+      "account_name": "Fictional account 059",
+      "industry": "Wholesale",
+      "market": "UAE",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    },
+    {
+      "account_id": "PRACTICE-A060",
+      "account_name": "Fictional account 060",
+      "industry": "Wholesale",
+      "market": "SG",
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "source": "practice-referral"
+    }
+  ],
+  "activities": [
+    {
+      "activity_date": "2026-07-12",
+      "activity_id": "PRACTICE-E001",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O001",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-14",
+      "activity_id": "PRACTICE-E002",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O002",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-13",
+      "activity_id": "PRACTICE-E003",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O003",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-12",
+      "activity_id": "PRACTICE-E004",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O004",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-07-24",
+      "activity_id": "PRACTICE-E005",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O005",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-07-27",
+      "activity_id": "PRACTICE-E006",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O006",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-09",
+      "activity_id": "PRACTICE-E007",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O007",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-02",
+      "activity_id": "PRACTICE-E008",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O008",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-05",
+      "activity_id": "PRACTICE-E009",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O009",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-06",
+      "activity_id": "PRACTICE-E010",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O010",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-11",
+      "activity_id": "PRACTICE-E011",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O011",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-04",
+      "activity_id": "PRACTICE-E012",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O012",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-17",
+      "activity_id": "PRACTICE-E013",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O013",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-02",
+      "activity_id": "PRACTICE-E014",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O014",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-23",
+      "activity_id": "PRACTICE-E015",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O015",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-26",
+      "activity_id": "PRACTICE-E016",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O016",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-29",
+      "activity_id": "PRACTICE-E017",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O017",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-11-28",
+      "activity_id": "PRACTICE-E018",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O018",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-11-27",
+      "activity_id": "PRACTICE-E019",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O019",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-11-26",
+      "activity_id": "PRACTICE-E020",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O020",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-09-10",
+      "activity_id": "PRACTICE-E021",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O021",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-08-23",
+      "activity_id": "PRACTICE-E022",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O022",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-11-23",
+      "activity_id": "PRACTICE-E023",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O023",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-15",
+      "activity_id": "PRACTICE-E024",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O024",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-09-01",
+      "activity_id": "PRACTICE-E025",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O025",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-09-04",
+      "activity_id": "PRACTICE-E026",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O026",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-12",
+      "activity_id": "PRACTICE-E027",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O027",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-11",
+      "activity_id": "PRACTICE-E028",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O028",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-09-13",
+      "activity_id": "PRACTICE-E029",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O029",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-09",
+      "activity_id": "PRACTICE-E030",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O030",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-09-19",
+      "activity_id": "PRACTICE-E031",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O031",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-07",
+      "activity_id": "PRACTICE-E032",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O032",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-09-25",
+      "activity_id": "PRACTICE-E033",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O033",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-05",
+      "activity_id": "PRACTICE-E034",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O034",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-04",
+      "activity_id": "PRACTICE-E035",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O035",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-10-04",
+      "activity_id": "PRACTICE-E036",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O036",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-10-07",
+      "activity_id": "PRACTICE-E037",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O037",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-12-01",
+      "activity_id": "PRACTICE-E038",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O038",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-11-30",
+      "activity_id": "PRACTICE-E039",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O039",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-11-29",
+      "activity_id": "PRACTICE-E040",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O040",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-10-19",
+      "activity_id": "PRACTICE-E041",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O041",
+      "provenance": "synthetic"
+    },
+    {
+      "activity_date": "2026-11-27",
+      "activity_id": "PRACTICE-E042",
+      "kind": "practice review",
+      "opportunity_id": "PRACTICE-O042",
+      "provenance": "synthetic"
+    }
+  ],
+  "as_of": "2026-12-15",
+  "campaigns": [
+    {
+      "channel": "Search",
+      "clicks": 1000,
+      "conversions": 15,
+      "market": "UK",
+      "month": "2026-12",
+      "provenance": "synthetic scenario; no ads ran",
+      "spend_usd": 2000
+    },
+    {
+      "channel": "Display",
+      "clicks": 2400,
+      "conversions": 5,
+      "market": "UK",
+      "month": "2026-12",
+      "provenance": "synthetic scenario; no ads ran",
+      "spend_usd": 1000
+    },
+    {
+      "channel": "Search",
+      "clicks": 1000,
+      "conversions": 15,
+      "market": "UAE",
+      "month": "2026-12",
+      "provenance": "synthetic scenario; no ads ran",
+      "spend_usd": 2000
+    },
+    {
+      "channel": "Display",
+      "clicks": 2400,
+      "conversions": 5,
+      "market": "UAE",
+      "month": "2026-12",
+      "provenance": "synthetic scenario; no ads ran",
+      "spend_usd": 1000
+    },
+    {
+      "channel": "Search",
+      "clicks": 1000,
+      "conversions": 15,
+      "market": "SG",
+      "month": "2026-12",
+      "provenance": "synthetic scenario; no ads ran",
+      "spend_usd": 2000
+    },
+    {
+      "channel": "Display",
+      "clicks": 2400,
+      "conversions": 5,
+      "market": "SG",
+      "month": "2026-12",
+      "provenance": "synthetic scenario; no ads ran",
+      "spend_usd": 1000
+    }
+  ],
+  "classification": "SYNTHETIC PRACTICE ONLY",
+  "contacts": [
+    {
+      "account_id": "PRACTICE-A001",
+      "contact_id": "PRACTICE-C001",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A002",
+      "contact_id": "PRACTICE-C002",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A003",
+      "contact_id": "PRACTICE-C003",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A004",
+      "contact_id": "PRACTICE-C004",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A005",
+      "contact_id": "PRACTICE-C005",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A006",
+      "contact_id": "PRACTICE-C006",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A007",
+      "contact_id": "PRACTICE-C007",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A008",
+      "contact_id": "PRACTICE-C008",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A009",
+      "contact_id": "PRACTICE-C009",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A010",
+      "contact_id": "PRACTICE-C010",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A011",
+      "contact_id": "PRACTICE-C011",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A012",
+      "contact_id": "PRACTICE-C012",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A013",
+      "contact_id": "PRACTICE-C013",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A014",
+      "contact_id": "PRACTICE-C014",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A015",
+      "contact_id": "PRACTICE-C015",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A016",
+      "contact_id": "PRACTICE-C016",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A017",
+      "contact_id": "PRACTICE-C017",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A018",
+      "contact_id": "PRACTICE-C018",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A019",
+      "contact_id": "PRACTICE-C019",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A020",
+      "contact_id": "PRACTICE-C020",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A021",
+      "contact_id": "PRACTICE-C021",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A022",
+      "contact_id": "PRACTICE-C022",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A023",
+      "contact_id": "PRACTICE-C023",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A024",
+      "contact_id": "PRACTICE-C024",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A025",
+      "contact_id": "PRACTICE-C025",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A026",
+      "contact_id": "PRACTICE-C026",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A027",
+      "contact_id": "PRACTICE-C027",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A028",
+      "contact_id": "PRACTICE-C028",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A029",
+      "contact_id": "PRACTICE-C029",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A030",
+      "contact_id": "PRACTICE-C030",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A031",
+      "contact_id": "PRACTICE-C031",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A032",
+      "contact_id": "PRACTICE-C032",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A033",
+      "contact_id": "PRACTICE-C033",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A034",
+      "contact_id": "PRACTICE-C034",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A035",
+      "contact_id": "PRACTICE-C035",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A036",
+      "contact_id": "PRACTICE-C036",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A037",
+      "contact_id": "PRACTICE-C037",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A038",
+      "contact_id": "PRACTICE-C038",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A039",
+      "contact_id": "PRACTICE-C039",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A040",
+      "contact_id": "PRACTICE-C040",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A041",
+      "contact_id": "PRACTICE-C041",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A042",
+      "contact_id": "PRACTICE-C042",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A043",
+      "contact_id": "PRACTICE-C043",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A044",
+      "contact_id": "PRACTICE-C044",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A045",
+      "contact_id": "PRACTICE-C045",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A046",
+      "contact_id": "PRACTICE-C046",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A047",
+      "contact_id": "PRACTICE-C047",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A048",
+      "contact_id": "PRACTICE-C048",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A049",
+      "contact_id": "PRACTICE-C049",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A050",
+      "contact_id": "PRACTICE-C050",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A051",
+      "contact_id": "PRACTICE-C051",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A052",
+      "contact_id": "PRACTICE-C052",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A053",
+      "contact_id": "PRACTICE-C053",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A054",
+      "contact_id": "PRACTICE-C054",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A055",
+      "contact_id": "PRACTICE-C055",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A056",
+      "contact_id": "PRACTICE-C056",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A057",
+      "contact_id": "PRACTICE-C057",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    },
+    {
+      "account_id": "PRACTICE-A058",
+      "contact_id": "PRACTICE-C058",
+      "provenance": "synthetic",
+      "role": "Economic buyer"
+    },
+    {
+      "account_id": "PRACTICE-A059",
+      "contact_id": "PRACTICE-C059",
+      "provenance": "synthetic",
+      "role": "Champion"
+    },
+    {
+      "account_id": "PRACTICE-A060",
+      "contact_id": "PRACTICE-C060",
+      "provenance": "synthetic",
+      "role": "Technical reviewer"
+    }
+  ],
+  "leads": [
+    {
+      "account_id": "PRACTICE-A001",
+      "converted": true,
+      "converted_date": "2026-06-22",
+      "created": "2026-06-18",
+      "lead_id": "PRACTICE-L001",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A002",
+      "converted": true,
+      "converted_date": "2026-06-24",
+      "created": "2026-06-20",
+      "lead_id": "PRACTICE-L002",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A003",
+      "converted": true,
+      "converted_date": "2026-06-26",
+      "created": "2026-06-22",
+      "lead_id": "PRACTICE-L003",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A004",
+      "converted": true,
+      "converted_date": "2026-06-28",
+      "created": "2026-06-24",
+      "lead_id": "PRACTICE-L004",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A005",
+      "converted": true,
+      "converted_date": "2026-06-30",
+      "created": "2026-06-26",
+      "lead_id": "PRACTICE-L005",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A006",
+      "converted": true,
+      "converted_date": "2026-07-02",
+      "created": "2026-06-28",
+      "lead_id": "PRACTICE-L006",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A007",
+      "converted": true,
+      "converted_date": "2026-07-04",
+      "created": "2026-06-30",
+      "lead_id": "PRACTICE-L007",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A008",
+      "converted": true,
+      "converted_date": "2026-07-06",
+      "created": "2026-07-02",
+      "lead_id": "PRACTICE-L008",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A009",
+      "converted": true,
+      "converted_date": "2026-07-08",
+      "created": "2026-07-04",
+      "lead_id": "PRACTICE-L009",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A010",
+      "converted": true,
+      "converted_date": "2026-07-10",
+      "created": "2026-07-06",
+      "lead_id": "PRACTICE-L010",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A011",
+      "converted": true,
+      "converted_date": "2026-07-12",
+      "created": "2026-07-08",
+      "lead_id": "PRACTICE-L011",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A012",
+      "converted": true,
+      "converted_date": "2026-07-14",
+      "created": "2026-07-10",
+      "lead_id": "PRACTICE-L012",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A013",
+      "converted": true,
+      "converted_date": "2026-07-16",
+      "created": "2026-07-12",
+      "lead_id": "PRACTICE-L013",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A014",
+      "converted": true,
+      "converted_date": "2026-07-18",
+      "created": "2026-07-14",
+      "lead_id": "PRACTICE-L014",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A015",
+      "converted": true,
+      "converted_date": "2026-07-20",
+      "created": "2026-07-16",
+      "lead_id": "PRACTICE-L015",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A016",
+      "converted": true,
+      "converted_date": "2026-07-22",
+      "created": "2026-07-18",
+      "lead_id": "PRACTICE-L016",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A017",
+      "converted": true,
+      "converted_date": "2026-07-24",
+      "created": "2026-07-20",
+      "lead_id": "PRACTICE-L017",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A018",
+      "converted": true,
+      "converted_date": "2026-07-26",
+      "created": "2026-07-22",
+      "lead_id": "PRACTICE-L018",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A019",
+      "converted": true,
+      "converted_date": "2026-07-28",
+      "created": "2026-07-24",
+      "lead_id": "PRACTICE-L019",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A020",
+      "converted": true,
+      "converted_date": "2026-07-30",
+      "created": "2026-07-26",
+      "lead_id": "PRACTICE-L020",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A021",
+      "converted": true,
+      "converted_date": "2026-08-01",
+      "created": "2026-07-28",
+      "lead_id": "PRACTICE-L021",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A022",
+      "converted": true,
+      "converted_date": "2026-08-03",
+      "created": "2026-07-30",
+      "lead_id": "PRACTICE-L022",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A023",
+      "converted": true,
+      "converted_date": "2026-08-05",
+      "created": "2026-08-01",
+      "lead_id": "PRACTICE-L023",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A024",
+      "converted": true,
+      "converted_date": "2026-08-07",
+      "created": "2026-08-03",
+      "lead_id": "PRACTICE-L024",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A025",
+      "converted": true,
+      "converted_date": "2026-08-09",
+      "created": "2026-08-05",
+      "lead_id": "PRACTICE-L025",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A026",
+      "converted": true,
+      "converted_date": "2026-08-11",
+      "created": "2026-08-07",
+      "lead_id": "PRACTICE-L026",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A027",
+      "converted": true,
+      "converted_date": "2026-08-13",
+      "created": "2026-08-09",
+      "lead_id": "PRACTICE-L027",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A028",
+      "converted": true,
+      "converted_date": "2026-08-15",
+      "created": "2026-08-11",
+      "lead_id": "PRACTICE-L028",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A029",
+      "converted": true,
+      "converted_date": "2026-08-17",
+      "created": "2026-08-13",
+      "lead_id": "PRACTICE-L029",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A030",
+      "converted": true,
+      "converted_date": "2026-08-19",
+      "created": "2026-08-15",
+      "lead_id": "PRACTICE-L030",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A031",
+      "converted": true,
+      "converted_date": "2026-08-21",
+      "created": "2026-08-17",
+      "lead_id": "PRACTICE-L031",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A032",
+      "converted": true,
+      "converted_date": "2026-08-23",
+      "created": "2026-08-19",
+      "lead_id": "PRACTICE-L032",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A033",
+      "converted": true,
+      "converted_date": "2026-08-25",
+      "created": "2026-08-21",
+      "lead_id": "PRACTICE-L033",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A034",
+      "converted": true,
+      "converted_date": "2026-08-27",
+      "created": "2026-08-23",
+      "lead_id": "PRACTICE-L034",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A035",
+      "converted": true,
+      "converted_date": "2026-08-29",
+      "created": "2026-08-25",
+      "lead_id": "PRACTICE-L035",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A036",
+      "converted": true,
+      "converted_date": "2026-08-31",
+      "created": "2026-08-27",
+      "lead_id": "PRACTICE-L036",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A037",
+      "converted": true,
+      "converted_date": "2026-09-02",
+      "created": "2026-08-29",
+      "lead_id": "PRACTICE-L037",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A038",
+      "converted": true,
+      "converted_date": "2026-09-04",
+      "created": "2026-08-31",
+      "lead_id": "PRACTICE-L038",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A039",
+      "converted": true,
+      "converted_date": "2026-09-06",
+      "created": "2026-09-02",
+      "lead_id": "PRACTICE-L039",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A040",
+      "converted": true,
+      "converted_date": "2026-09-08",
+      "created": "2026-09-04",
+      "lead_id": "PRACTICE-L040",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A041",
+      "converted": true,
+      "converted_date": "2026-09-10",
+      "created": "2026-09-06",
+      "lead_id": "PRACTICE-L041",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A042",
+      "converted": true,
+      "converted_date": "2026-09-12",
+      "created": "2026-09-08",
+      "lead_id": "PRACTICE-L042",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A043",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-10",
+      "lead_id": "PRACTICE-L043",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A044",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-12",
+      "lead_id": "PRACTICE-L044",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A045",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-14",
+      "lead_id": "PRACTICE-L045",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A046",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-16",
+      "lead_id": "PRACTICE-L046",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A047",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-18",
+      "lead_id": "PRACTICE-L047",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A048",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-20",
+      "lead_id": "PRACTICE-L048",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A049",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-22",
+      "lead_id": "PRACTICE-L049",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A050",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-24",
+      "lead_id": "PRACTICE-L050",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A051",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-26",
+      "lead_id": "PRACTICE-L051",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A052",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-28",
+      "lead_id": "PRACTICE-L052",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A053",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-09-30",
+      "lead_id": "PRACTICE-L053",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A054",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-10-02",
+      "lead_id": "PRACTICE-L054",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A055",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-10-04",
+      "lead_id": "PRACTICE-L055",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A056",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-10-06",
+      "lead_id": "PRACTICE-L056",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A057",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-10-08",
+      "lead_id": "PRACTICE-L057",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A058",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-10-10",
+      "lead_id": "PRACTICE-L058",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A059",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-10-12",
+      "lead_id": "PRACTICE-L059",
+      "provenance": "synthetic"
+    },
+    {
+      "account_id": "PRACTICE-A060",
+      "converted": false,
+      "converted_date": null,
+      "created": "2026-10-14",
+      "lead_id": "PRACTICE-L060",
+      "provenance": "synthetic"
+    }
+  ],
+  "opportunities": [
+    {
+      "account_id": "PRACTICE-A001",
+      "amount_usd": 3000,
+      "closed": "2026-07-12",
+      "expected_close": "2026-07-12",
+      "industry": "Wholesale",
+      "last_activity": "2026-07-12",
+      "lead_id": "PRACTICE-L001",
+      "market": "UK",
+      "opened": "2026-06-22",
+      "opportunity_id": "PRACTICE-O001",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A002",
+      "amount_usd": 6500,
+      "closed": null,
+      "expected_close": "2026-12-22",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-14",
+      "lead_id": "PRACTICE-L002",
+      "market": "UAE",
+      "opened": "2026-06-24",
+      "opportunity_id": "PRACTICE-O002",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "qualified"
+    },
+    {
+      "account_id": "PRACTICE-A003",
+      "amount_usd": 10000,
+      "closed": null,
+      "expected_close": "2027-01-05",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-13",
+      "lead_id": "PRACTICE-L003",
+      "market": "SG",
+      "opened": "2026-06-26",
+      "opportunity_id": "PRACTICE-O003",
+      "outcome": "open",
+      "probability": 0.55,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "proposal"
+    },
+    {
+      "account_id": "PRACTICE-A004",
+      "amount_usd": 13500,
+      "closed": null,
+      "expected_close": "2027-01-19",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-12",
+      "lead_id": "PRACTICE-L004",
+      "market": "UK",
+      "opened": "2026-06-28",
+      "opportunity_id": "PRACTICE-O004",
+      "outcome": "open",
+      "probability": 0.75,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "negotiation"
+    },
+    {
+      "account_id": "PRACTICE-A005",
+      "amount_usd": 17000,
+      "closed": "2026-07-24",
+      "expected_close": "2026-07-24",
+      "industry": "Wholesale",
+      "last_activity": "2026-07-24",
+      "lead_id": "PRACTICE-L005",
+      "market": "UAE",
+      "opened": "2026-06-30",
+      "opportunity_id": "PRACTICE-O005",
+      "outcome": "lost",
+      "probability": 0,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed lost"
+    },
+    {
+      "account_id": "PRACTICE-A006",
+      "amount_usd": 5500,
+      "closed": "2026-07-27",
+      "expected_close": "2026-07-27",
+      "industry": "Wholesale",
+      "last_activity": "2026-07-27",
+      "lead_id": "PRACTICE-L006",
+      "market": "SG",
+      "opened": "2026-07-02",
+      "opportunity_id": "PRACTICE-O006",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A007",
+      "amount_usd": 9000,
+      "closed": null,
+      "expected_close": "2026-12-22",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-09",
+      "lead_id": "PRACTICE-L007",
+      "market": "UK",
+      "opened": "2026-07-04",
+      "opportunity_id": "PRACTICE-O007",
+      "outcome": "open",
+      "probability": 0.55,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "proposal"
+    },
+    {
+      "account_id": "PRACTICE-A008",
+      "amount_usd": 12500,
+      "closed": "2026-08-02",
+      "expected_close": "2026-08-02",
+      "industry": "Wholesale",
+      "last_activity": "2026-08-02",
+      "lead_id": "PRACTICE-L008",
+      "market": "UAE",
+      "opened": "2026-07-06",
+      "opportunity_id": "PRACTICE-O008",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A009",
+      "amount_usd": 16000,
+      "closed": "2026-08-05",
+      "expected_close": "2026-08-05",
+      "industry": "Wholesale",
+      "last_activity": "2026-08-05",
+      "lead_id": "PRACTICE-L009",
+      "market": "SG",
+      "opened": "2026-07-08",
+      "opportunity_id": "PRACTICE-O009",
+      "outcome": "lost",
+      "probability": 0,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "closed lost"
+    },
+    {
+      "account_id": "PRACTICE-A010",
+      "amount_usd": 4500,
+      "closed": null,
+      "expected_close": "2027-02-02",
+      "industry": "Logistics",
+      "last_activity": "2026-12-06",
+      "lead_id": "PRACTICE-L010",
+      "market": "UK",
+      "opened": "2026-07-10",
+      "opportunity_id": "PRACTICE-O010",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "qualified"
+    },
+    {
+      "account_id": "PRACTICE-A011",
+      "amount_usd": 8000,
+      "closed": "2026-08-11",
+      "expected_close": "2026-08-11",
+      "industry": "Logistics",
+      "last_activity": "2026-08-11",
+      "lead_id": "PRACTICE-L011",
+      "market": "UAE",
+      "opened": "2026-07-12",
+      "opportunity_id": "PRACTICE-O011",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A012",
+      "amount_usd": 11500,
+      "closed": null,
+      "expected_close": "2026-12-22",
+      "industry": "Logistics",
+      "last_activity": "2026-12-04",
+      "lead_id": "PRACTICE-L012",
+      "market": "SG",
+      "opened": "2026-07-14",
+      "opportunity_id": "PRACTICE-O012",
+      "outcome": "open",
+      "probability": 0.75,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "negotiation"
+    },
+    {
+      "account_id": "PRACTICE-A013",
+      "amount_usd": 15000,
+      "closed": "2026-08-17",
+      "expected_close": "2026-08-17",
+      "industry": "Logistics",
+      "last_activity": "2026-08-17",
+      "lead_id": "PRACTICE-L013",
+      "market": "UK",
+      "opened": "2026-07-16",
+      "opportunity_id": "PRACTICE-O013",
+      "outcome": "lost",
+      "probability": 0,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed lost"
+    },
+    {
+      "account_id": "PRACTICE-A014",
+      "amount_usd": 3500,
+      "closed": null,
+      "expected_close": "2027-01-19",
+      "industry": "Logistics",
+      "last_activity": "2026-12-02",
+      "lead_id": "PRACTICE-L014",
+      "market": "UAE",
+      "opened": "2026-07-18",
+      "opportunity_id": "PRACTICE-O014",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "qualified"
+    },
+    {
+      "account_id": "PRACTICE-A015",
+      "amount_usd": 7000,
+      "closed": "2026-08-23",
+      "expected_close": "2026-08-23",
+      "industry": "Logistics",
+      "last_activity": "2026-08-23",
+      "lead_id": "PRACTICE-L015",
+      "market": "SG",
+      "opened": "2026-07-20",
+      "opportunity_id": "PRACTICE-O015",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A016",
+      "amount_usd": 10500,
+      "closed": "2026-08-26",
+      "expected_close": "2026-08-26",
+      "industry": "Logistics",
+      "last_activity": "2026-08-26",
+      "lead_id": "PRACTICE-L016",
+      "market": "UK",
+      "opened": "2026-07-22",
+      "opportunity_id": "PRACTICE-O016",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A017",
+      "amount_usd": 14000,
+      "closed": "2026-08-29",
+      "expected_close": "2026-08-29",
+      "industry": "Logistics",
+      "last_activity": "2026-08-29",
+      "lead_id": "PRACTICE-L017",
+      "market": "UAE",
+      "opened": "2026-07-24",
+      "opportunity_id": "PRACTICE-O017",
+      "outcome": "lost",
+      "probability": 0,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "closed lost"
+    },
+    {
+      "account_id": "PRACTICE-A018",
+      "amount_usd": 17500,
+      "closed": null,
+      "expected_close": "2027-01-05",
+      "industry": "Logistics",
+      "last_activity": "2026-11-28",
+      "lead_id": "PRACTICE-L018",
+      "market": "SG",
+      "opened": "2026-07-26",
+      "opportunity_id": "PRACTICE-O018",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "qualified"
+    },
+    {
+      "account_id": "PRACTICE-A019",
+      "amount_usd": 6000,
+      "closed": null,
+      "expected_close": "2027-01-19",
+      "industry": "Manufacturing",
+      "last_activity": "2026-11-27",
+      "lead_id": "PRACTICE-L019",
+      "market": "UK",
+      "opened": "2026-07-28",
+      "opportunity_id": "PRACTICE-O019",
+      "outcome": "open",
+      "probability": 0.55,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "proposal"
+    },
+    {
+      "account_id": "PRACTICE-A020",
+      "amount_usd": 9500,
+      "closed": null,
+      "expected_close": "2027-02-02",
+      "industry": "Manufacturing",
+      "last_activity": "2026-11-26",
+      "lead_id": "PRACTICE-L020",
+      "market": "UAE",
+      "opened": "2026-07-30",
+      "opportunity_id": "PRACTICE-O020",
+      "outcome": "open",
+      "probability": 0.75,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "negotiation"
+    },
+    {
+      "account_id": "PRACTICE-A021",
+      "amount_usd": 13000,
+      "closed": "2026-09-10",
+      "expected_close": "2026-09-10",
+      "industry": "Manufacturing",
+      "last_activity": "2026-09-10",
+      "lead_id": "PRACTICE-L021",
+      "market": "SG",
+      "opened": "2026-08-01",
+      "opportunity_id": "PRACTICE-O021",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A022",
+      "amount_usd": 16500,
+      "closed": "2026-08-23",
+      "expected_close": "2026-08-23",
+      "industry": "Manufacturing",
+      "last_activity": "2026-08-23",
+      "lead_id": "PRACTICE-L022",
+      "market": "UK",
+      "opened": "2026-08-03",
+      "opportunity_id": "PRACTICE-O022",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A023",
+      "amount_usd": 5000,
+      "closed": null,
+      "expected_close": "2027-01-05",
+      "industry": "Manufacturing",
+      "last_activity": "2026-11-23",
+      "lead_id": "PRACTICE-L023",
+      "market": "UAE",
+      "opened": "2026-08-05",
+      "opportunity_id": "PRACTICE-O023",
+      "outcome": "open",
+      "probability": 0.55,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "proposal"
+    },
+    {
+      "account_id": "PRACTICE-A024",
+      "amount_usd": 8500,
+      "closed": null,
+      "expected_close": "2027-01-19",
+      "industry": "Manufacturing",
+      "last_activity": "2026-12-15",
+      "lead_id": "PRACTICE-L024",
+      "market": "SG",
+      "opened": "2026-08-07",
+      "opportunity_id": "PRACTICE-O024",
+      "outcome": "open",
+      "probability": 0.75,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "negotiation"
+    },
+    {
+      "account_id": "PRACTICE-A025",
+      "amount_usd": 12000,
+      "closed": "2026-09-01",
+      "expected_close": "2026-09-01",
+      "industry": "Manufacturing",
+      "last_activity": "2026-09-01",
+      "lead_id": "PRACTICE-L025",
+      "market": "UK",
+      "opened": "2026-08-09",
+      "opportunity_id": "PRACTICE-O025",
+      "outcome": "lost",
+      "probability": 0,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "closed lost"
+    },
+    {
+      "account_id": "PRACTICE-A026",
+      "amount_usd": 15500,
+      "closed": "2026-09-04",
+      "expected_close": "2026-09-04",
+      "industry": "Manufacturing",
+      "last_activity": "2026-09-04",
+      "lead_id": "PRACTICE-L026",
+      "market": "UAE",
+      "opened": "2026-08-11",
+      "opportunity_id": "PRACTICE-O026",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A027",
+      "amount_usd": 4000,
+      "closed": null,
+      "expected_close": "2026-12-22",
+      "industry": "Manufacturing",
+      "last_activity": "2026-12-12",
+      "lead_id": "PRACTICE-L027",
+      "market": "SG",
+      "opened": "2026-08-13",
+      "opportunity_id": "PRACTICE-O027",
+      "outcome": "open",
+      "probability": 0.55,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "proposal"
+    },
+    {
+      "account_id": "PRACTICE-A028",
+      "amount_usd": 7500,
+      "closed": null,
+      "expected_close": "2027-01-05",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-11",
+      "lead_id": "PRACTICE-L028",
+      "market": "UK",
+      "opened": "2026-08-15",
+      "opportunity_id": "PRACTICE-O028",
+      "outcome": "open",
+      "probability": 0.75,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "negotiation"
+    },
+    {
+      "account_id": "PRACTICE-A029",
+      "amount_usd": 11000,
+      "closed": "2026-09-13",
+      "expected_close": "2026-09-13",
+      "industry": "Wholesale",
+      "last_activity": "2026-09-13",
+      "lead_id": "PRACTICE-L029",
+      "market": "UAE",
+      "opened": "2026-08-17",
+      "opportunity_id": "PRACTICE-O029",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A030",
+      "amount_usd": 14500,
+      "closed": null,
+      "expected_close": "2027-02-02",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-09",
+      "lead_id": "PRACTICE-L030",
+      "market": "SG",
+      "opened": "2026-08-19",
+      "opportunity_id": "PRACTICE-O030",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "qualified"
+    },
+    {
+      "account_id": "PRACTICE-A031",
+      "amount_usd": 3000,
+      "closed": "2026-09-19",
+      "expected_close": "2026-09-19",
+      "industry": "Wholesale",
+      "last_activity": "2026-09-19",
+      "lead_id": "PRACTICE-L031",
+      "market": "UK",
+      "opened": "2026-08-21",
+      "opportunity_id": "PRACTICE-O031",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A032",
+      "amount_usd": 6500,
+      "closed": null,
+      "expected_close": "2026-12-22",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-07",
+      "lead_id": "PRACTICE-L032",
+      "market": "UAE",
+      "opened": "2026-08-23",
+      "opportunity_id": "PRACTICE-O032",
+      "outcome": "open",
+      "probability": 0.75,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "negotiation"
+    },
+    {
+      "account_id": "PRACTICE-A033",
+      "amount_usd": 10000,
+      "closed": "2026-09-25",
+      "expected_close": "2026-09-25",
+      "industry": "Wholesale",
+      "last_activity": "2026-09-25",
+      "lead_id": "PRACTICE-L033",
+      "market": "SG",
+      "opened": "2026-08-25",
+      "opportunity_id": "PRACTICE-O033",
+      "outcome": "lost",
+      "probability": 0,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed lost"
+    },
+    {
+      "account_id": "PRACTICE-A034",
+      "amount_usd": 13500,
+      "closed": null,
+      "expected_close": "2027-01-19",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-05",
+      "lead_id": "PRACTICE-L034",
+      "market": "UK",
+      "opened": "2026-08-27",
+      "opportunity_id": "PRACTICE-O034",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "qualified"
+    },
+    {
+      "account_id": "PRACTICE-A035",
+      "amount_usd": 17000,
+      "closed": null,
+      "expected_close": "2027-02-02",
+      "industry": "Wholesale",
+      "last_activity": "2026-12-04",
+      "lead_id": "PRACTICE-L035",
+      "market": "UAE",
+      "opened": "2026-08-29",
+      "opportunity_id": "PRACTICE-O035",
+      "outcome": "open",
+      "probability": 0.55,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "proposal"
+    },
+    {
+      "account_id": "PRACTICE-A036",
+      "amount_usd": 5500,
+      "closed": "2026-10-04",
+      "expected_close": "2026-10-04",
+      "industry": "Wholesale",
+      "last_activity": "2026-10-04",
+      "lead_id": "PRACTICE-L036",
+      "market": "SG",
+      "opened": "2026-08-31",
+      "opportunity_id": "PRACTICE-O036",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 3",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-partner",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A037",
+      "amount_usd": 9000,
+      "closed": "2026-10-07",
+      "expected_close": "2026-10-07",
+      "industry": "Logistics",
+      "last_activity": "2026-10-07",
+      "lead_id": "PRACTICE-L037",
+      "market": "UK",
+      "opened": "2026-09-02",
+      "opportunity_id": "PRACTICE-O037",
+      "outcome": "lost",
+      "probability": 0,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "closed lost"
+    },
+    {
+      "account_id": "PRACTICE-A038",
+      "amount_usd": 12500,
+      "closed": null,
+      "expected_close": "2027-01-05",
+      "industry": "Logistics",
+      "last_activity": "2026-12-01",
+      "lead_id": "PRACTICE-L038",
+      "market": "UAE",
+      "opened": "2026-09-04",
+      "opportunity_id": "PRACTICE-O038",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "qualified"
+    },
+    {
+      "account_id": "PRACTICE-A039",
+      "amount_usd": 16000,
+      "closed": null,
+      "expected_close": "2027-01-19",
+      "industry": "Logistics",
+      "last_activity": "2026-11-30",
+      "lead_id": "PRACTICE-L039",
+      "market": "SG",
+      "opened": "2026-09-06",
+      "opportunity_id": "PRACTICE-O039",
+      "outcome": "open",
+      "probability": 0.55,
+      "provenance": "synthetic",
+      "rep": "Practice rep 1",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-search",
+      "stage": "proposal"
+    },
+    {
+      "account_id": "PRACTICE-A040",
+      "amount_usd": 4500,
+      "closed": null,
+      "expected_close": "2027-02-02",
+      "industry": "Logistics",
+      "last_activity": "2026-11-29",
+      "lead_id": "PRACTICE-L040",
+      "market": "UK",
+      "opened": "2026-09-08",
+      "opportunity_id": "PRACTICE-O040",
+      "outcome": "open",
+      "probability": 0.75,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "negotiation"
+    },
+    {
+      "account_id": "PRACTICE-A041",
+      "amount_usd": 8000,
+      "closed": "2026-10-19",
+      "expected_close": "2026-10-19",
+      "industry": "Logistics",
+      "last_activity": "2026-10-19",
+      "lead_id": "PRACTICE-L041",
+      "market": "UAE",
+      "opened": "2026-09-10",
+      "opportunity_id": "PRACTICE-O041",
+      "outcome": "won",
+      "probability": 1,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "closed won"
+    },
+    {
+      "account_id": "PRACTICE-A042",
+      "amount_usd": 11500,
+      "closed": null,
+      "expected_close": "2026-12-22",
+      "industry": "Logistics",
+      "last_activity": "2026-11-27",
+      "lead_id": "PRACTICE-L042",
+      "market": "SG",
+      "opened": "2026-09-12",
+      "opportunity_id": "PRACTICE-O042",
+      "outcome": "open",
+      "probability": 0.35,
+      "provenance": "synthetic",
+      "rep": "Practice rep 2",
+      "snapshot_date": "2026-12-15",
+      "source": "practice-referral",
+      "stage": "qualified"
+    }
+  ],
+  "schema": "commercial-training-v1",
+  "targets": [
+    {
+      "market": "UK",
+      "month": "2026-12",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "UK",
+      "month": "2027-01",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "UK",
+      "month": "2027-02",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "UAE",
+      "month": "2026-12",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "UAE",
+      "month": "2027-01",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "UAE",
+      "month": "2027-02",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "SG",
+      "month": "2026-12",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "SG",
+      "month": "2027-01",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    },
+    {
+      "market": "SG",
+      "month": "2027-02",
+      "provenance": "synthetic",
+      "target_usd": 35000
+    }
+  ],
+  "transitions": [
+    {
+      "event_date": "2026-06-22",
+      "opportunity_id": "PRACTICE-O001",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-12",
+      "opportunity_id": "PRACTICE-O001",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-06-24",
+      "opportunity_id": "PRACTICE-O002",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-02",
+      "opportunity_id": "PRACTICE-O002",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    },
+    {
+      "event_date": "2026-06-26",
+      "opportunity_id": "PRACTICE-O003",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-04",
+      "opportunity_id": "PRACTICE-O003",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "proposal"
+    },
+    {
+      "event_date": "2026-06-28",
+      "opportunity_id": "PRACTICE-O004",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-06",
+      "opportunity_id": "PRACTICE-O004",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "negotiation"
+    },
+    {
+      "event_date": "2026-06-30",
+      "opportunity_id": "PRACTICE-O005",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-24",
+      "opportunity_id": "PRACTICE-O005",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed lost"
+    },
+    {
+      "event_date": "2026-07-02",
+      "opportunity_id": "PRACTICE-O006",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-27",
+      "opportunity_id": "PRACTICE-O006",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-07-04",
+      "opportunity_id": "PRACTICE-O007",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-12",
+      "opportunity_id": "PRACTICE-O007",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "proposal"
+    },
+    {
+      "event_date": "2026-07-06",
+      "opportunity_id": "PRACTICE-O008",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-02",
+      "opportunity_id": "PRACTICE-O008",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-07-08",
+      "opportunity_id": "PRACTICE-O009",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-05",
+      "opportunity_id": "PRACTICE-O009",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed lost"
+    },
+    {
+      "event_date": "2026-07-10",
+      "opportunity_id": "PRACTICE-O010",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-18",
+      "opportunity_id": "PRACTICE-O010",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    },
+    {
+      "event_date": "2026-07-12",
+      "opportunity_id": "PRACTICE-O011",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-11",
+      "opportunity_id": "PRACTICE-O011",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-07-14",
+      "opportunity_id": "PRACTICE-O012",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-22",
+      "opportunity_id": "PRACTICE-O012",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "negotiation"
+    },
+    {
+      "event_date": "2026-07-16",
+      "opportunity_id": "PRACTICE-O013",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-17",
+      "opportunity_id": "PRACTICE-O013",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed lost"
+    },
+    {
+      "event_date": "2026-07-18",
+      "opportunity_id": "PRACTICE-O014",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-07-26",
+      "opportunity_id": "PRACTICE-O014",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    },
+    {
+      "event_date": "2026-07-20",
+      "opportunity_id": "PRACTICE-O015",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-23",
+      "opportunity_id": "PRACTICE-O015",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-07-22",
+      "opportunity_id": "PRACTICE-O016",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-26",
+      "opportunity_id": "PRACTICE-O016",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-07-24",
+      "opportunity_id": "PRACTICE-O017",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-29",
+      "opportunity_id": "PRACTICE-O017",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed lost"
+    },
+    {
+      "event_date": "2026-07-26",
+      "opportunity_id": "PRACTICE-O018",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-03",
+      "opportunity_id": "PRACTICE-O018",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    },
+    {
+      "event_date": "2026-07-28",
+      "opportunity_id": "PRACTICE-O019",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-05",
+      "opportunity_id": "PRACTICE-O019",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "proposal"
+    },
+    {
+      "event_date": "2026-07-30",
+      "opportunity_id": "PRACTICE-O020",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-07",
+      "opportunity_id": "PRACTICE-O020",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "negotiation"
+    },
+    {
+      "event_date": "2026-08-01",
+      "opportunity_id": "PRACTICE-O021",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-10",
+      "opportunity_id": "PRACTICE-O021",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-08-03",
+      "opportunity_id": "PRACTICE-O022",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-23",
+      "opportunity_id": "PRACTICE-O022",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-08-05",
+      "opportunity_id": "PRACTICE-O023",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-13",
+      "opportunity_id": "PRACTICE-O023",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "proposal"
+    },
+    {
+      "event_date": "2026-08-07",
+      "opportunity_id": "PRACTICE-O024",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-15",
+      "opportunity_id": "PRACTICE-O024",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "negotiation"
+    },
+    {
+      "event_date": "2026-08-09",
+      "opportunity_id": "PRACTICE-O025",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-01",
+      "opportunity_id": "PRACTICE-O025",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed lost"
+    },
+    {
+      "event_date": "2026-08-11",
+      "opportunity_id": "PRACTICE-O026",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-04",
+      "opportunity_id": "PRACTICE-O026",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-08-13",
+      "opportunity_id": "PRACTICE-O027",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-21",
+      "opportunity_id": "PRACTICE-O027",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "proposal"
+    },
+    {
+      "event_date": "2026-08-15",
+      "opportunity_id": "PRACTICE-O028",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-23",
+      "opportunity_id": "PRACTICE-O028",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "negotiation"
+    },
+    {
+      "event_date": "2026-08-17",
+      "opportunity_id": "PRACTICE-O029",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-13",
+      "opportunity_id": "PRACTICE-O029",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-08-19",
+      "opportunity_id": "PRACTICE-O030",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-27",
+      "opportunity_id": "PRACTICE-O030",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    },
+    {
+      "event_date": "2026-08-21",
+      "opportunity_id": "PRACTICE-O031",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-19",
+      "opportunity_id": "PRACTICE-O031",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-08-23",
+      "opportunity_id": "PRACTICE-O032",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-08-31",
+      "opportunity_id": "PRACTICE-O032",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "negotiation"
+    },
+    {
+      "event_date": "2026-08-25",
+      "opportunity_id": "PRACTICE-O033",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-25",
+      "opportunity_id": "PRACTICE-O033",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed lost"
+    },
+    {
+      "event_date": "2026-08-27",
+      "opportunity_id": "PRACTICE-O034",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-04",
+      "opportunity_id": "PRACTICE-O034",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    },
+    {
+      "event_date": "2026-08-29",
+      "opportunity_id": "PRACTICE-O035",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-06",
+      "opportunity_id": "PRACTICE-O035",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "proposal"
+    },
+    {
+      "event_date": "2026-08-31",
+      "opportunity_id": "PRACTICE-O036",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-10-04",
+      "opportunity_id": "PRACTICE-O036",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-09-02",
+      "opportunity_id": "PRACTICE-O037",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-10-07",
+      "opportunity_id": "PRACTICE-O037",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed lost"
+    },
+    {
+      "event_date": "2026-09-04",
+      "opportunity_id": "PRACTICE-O038",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-12",
+      "opportunity_id": "PRACTICE-O038",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    },
+    {
+      "event_date": "2026-09-06",
+      "opportunity_id": "PRACTICE-O039",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-14",
+      "opportunity_id": "PRACTICE-O039",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "proposal"
+    },
+    {
+      "event_date": "2026-09-08",
+      "opportunity_id": "PRACTICE-O040",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-16",
+      "opportunity_id": "PRACTICE-O040",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "negotiation"
+    },
+    {
+      "event_date": "2026-09-10",
+      "opportunity_id": "PRACTICE-O041",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-10-19",
+      "opportunity_id": "PRACTICE-O041",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "closed won"
+    },
+    {
+      "event_date": "2026-09-12",
+      "opportunity_id": "PRACTICE-O042",
+      "provenance": "synthetic",
+      "sequence": 1,
+      "stage": "discovery"
+    },
+    {
+      "event_date": "2026-09-20",
+      "opportunity_id": "PRACTICE-O042",
+      "provenance": "synthetic",
+      "sequence": 2,
+      "stage": "qualified"
+    }
+  ]
+}

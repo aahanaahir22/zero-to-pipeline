@@ -1,0 +1,7 @@
+market,channel,month,spend_usd,clicks,conversions,provenance
+UK,Search,2026-12,2000,1000,15,synthetic scenario; no ads ran
+UK,Display,2026-12,1000,2400,5,synthetic scenario; no ads ran
+UAE,Search,2026-12,2000,1000,15,synthetic scenario; no ads ran
+UAE,Display,2026-12,1000,2400,5,synthetic scenario; no ads ran
+SG,Search,2026-12,2000,1000,15,synthetic scenario; no ads ran
+SG,Display,2026-12,1000,2400,5,synthetic scenario; no ads ran
