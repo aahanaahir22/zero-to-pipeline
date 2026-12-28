@@ -1,7 +1,12 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 from zipfile import ZipFile
-import json
+import json,time,urllib.request
+for attempt in range(30):
+ try:
+  urllib.request.urlopen("http://127.0.0.1:8765/campaign02.html",timeout=1).close();break
+ except OSError:
+  time.sleep(0.5)
 with sync_playwright() as p:
  b=p.chromium.launch(args=['--no-sandbox'])
  page=b.new_page(accept_downloads=True,viewport={'width':1365,'height':900})
@@ -12,6 +17,13 @@ with sync_playwright() as p:
  page.select_option('#segment','food sector (verify)');assert '50 / 250' in page.locator('#count').inner_text()
  with page.expect_download() as d:page.click('#export-research')
  assert len(Path(d.value.path()).read_text().splitlines())==51
+ page.click('#save-segment');page.click('#clear-segment');assert '250 / 250' in page.locator('#count').inner_text()
+ page.click('#load-segment');assert '50 / 250' in page.locator('#count').inner_text()
+ assert page.get_by_role('button',name='Copy assigned draft').is_disabled()
+ page.locator('#account-detail select').select_option('Cleared for draft')
+ page.locator('#account-detail form input').first.fill('Synthetic test screening reference')
+ page.get_by_role('button',name='Save screening').click()
+ assert page.get_by_role('button',name='Copy assigned draft').is_enabled()
  with page.expect_download() as d:page.click('#export-workbook')
  with ZipFile(d.value.path()) as z: assert 'xl/workbook.xml' in z.namelist()
  page.goto('http://127.0.0.1:8765/pipeline-lab.html')
