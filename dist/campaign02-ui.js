@@ -43,6 +43,8 @@ $('asof').addEventListener('change',renderExperiment);$('planned').addEventListe
 for(const k of Object.keys(costs)){$(k).value=costs[k];$(k).addEventListener('change',()=>{if($(k).value!==''&&(!Number.isFinite(+$(k).value)||+$(k).value<0)){notice('Enter a nonnegative actual value or leave blank.');$(k).value=costs[k];return}costs[k]=$(k).value;save();renderStats()})}
 $('ledger-form').addEventListener('submit',event=>{event.preventDefault();const a=accounts.find(x=>x.id===$('entry-account').value),row=M.blank(a);for(const k of keys)row[k]=$(k).value;try{M.validate(row,accounts);rows=rows.filter(r=>r.id!==row.id);if(row.stage!=='Unassigned')rows.push(row);if(save())notice('Saved locally · '+row.id+' · '+row.stage);renderAccounts();renderStats()}catch(e){notice(e.message)}});
 $('export-research').addEventListener('click',()=>download('Campaign_02_Research_Filtered.csv',M.csv(currentFilters().map(a=>({...a,status:byId(a.id)?.stage||'Not contacted',eligibility:screeningOf(a.id).status,nextAction:screeningOf(a.id).next})),['id','region','name','location','segment','observation','source','checked','origin','website','role','pain','value','score','reason','intent','arm','status','eligibility','nextAction']),'text/csv;charset=utf-8'));
+
+$('export-commercial').addEventListener('click',async()=>{const b=$('export-commercial');b.disabled=true;b.textContent='Preparing workbook…';try{const parts=await Promise.all(Array.from({length:5},(_,i)=>fetch('workbook8/'+i+'.txt').then(r=>{if(!r.ok)throw Error('Workbook unavailable');return r.text()})));const bytes=Uint8Array.from(atob(parts.join('')),c=>c.charCodeAt(0));download('Zero_to_Pipeline_Commercial_Workbook.xlsx',bytes,'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');b.textContent='18-sheet commercial workbook'}catch(e){b.textContent='Retry workbook download'}finally{b.disabled=false}});
 $('export-workbook').addEventListener('click',()=>{const decoded=Uint8Array.from(atob(window.CampaignWorkbook),c=>c.charCodeAt(0));download('Zero_to_Pipeline_250_Prospect_Accounts.xlsx',decoded,'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')});
 $('ledger-export').addEventListener('click',()=>download('Campaign_02_Local_Ledger.csv',M.csv(rows,Object.keys(M.blank(accounts[0]))),'text/csv;charset=utf-8'));
 $('backup').addEventListener('click',()=>download('Campaign_02_Local_Backup.json',JSON.stringify({version:1,rows,costs,screening},null,2),'application/json'));
@@ -51,3 +53,5 @@ $('reset').addEventListener('click',()=>{if(!confirm('Clear all local campaign r
 $('export-experiment').addEventListener('click',()=>download('Campaign_02_Experiment_14day.csv',M.experimentCsv(rows,$('asof').value),'text/csv;charset=utf-8'));
 loadEntry();renderAccounts();renderStats();
 })();
+
+// Public workbook contains research and blank actual outcomes only.
