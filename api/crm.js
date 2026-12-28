@@ -32,7 +32,8 @@ function makeHandler(getSql,env=process.env,fetcher=fetch){return async(req,res)
  if(!env.ZTP_HUBSPOT_TOKEN)return send(503,{error:'Connect an authorized HubSpot private app read-only token in Vercel settings.'});
  let b;try{b=typeof req.body==='string'?JSON.parse(req.body):req.body||{};}catch{return send(400,{error:'Invalid JSON'})}
  if(!b||!Object.hasOwn(types,b.type)||b.cursor!==undefined&&!/^\d{1,30}$/.test(b.cursor))return send(400,{error:'Invalid object or cursor'});
- const result=await page(env.ZTP_HUBSPOT_TOKEN,b.type,b.cursor,fetcher);return send(200,result)
+ if(b.verify!==undefined&&typeof b.verify!=='boolean')return send(400,{error:'Invalid verification flag'});
+ const result=await page(env.ZTP_HUBSPOT_TOKEN,b.type,b.cursor,fetcher);return send(200,b.verify?{recordCount:result.records.length,next:result.next,syncedAt:result.syncedAt,source:result.source}:result)
  }catch(e){return send(e.status||502,{error:e.status?e.message:'CRM request failed. No remote mutation occurred.'})}
 }}
 module.exports=makeHandler(url=>require('@neondatabase/serverless').neon(url));module.exports.makeHandler=makeHandler;module.exports.page=page;module.exports.mapRecord=mapRecord;
