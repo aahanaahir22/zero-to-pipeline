@@ -1,0 +1,1 @@
+module.exports=(req,res)=>{res.setHeader('Cache-Control','no-store');if(req.method!=='GET'){res.setHeader('Allow','GET');return res.status(405).json({error:'Method not allowed'})}return res.status(200).json({status:'ok',release:'7.0.0',scope:'public application liveness only',commit:process.env.VERCEL_GIT_COMMIT_SHA||null})};

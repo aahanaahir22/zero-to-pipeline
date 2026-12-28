@@ -28,3 +28,5 @@ header{position:relative;z-index:5;display:flex;align-items:center;justify-conte
 @view-transition{navigation:auto}
 @media(prefers-reduced-motion:no-preference){::view-transition-old(root){animation-duration:.18s}::view-transition-new(root){animation-duration:.35s}}
 @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+.progress span{width:100%}
