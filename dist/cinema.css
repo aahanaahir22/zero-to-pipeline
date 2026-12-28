@@ -35,3 +35,6 @@
 
 /* Campaign 02 interlude preserves documentary rhythm on the recruiter landing. */
 .cinematic #campaign02 .campaign-paths{margin:24px 0 14px}.cinematic #campaign02 h2 em{color:#4a6b51}.cinematic #campaign02 .case-trace strong{color:#254b3e}.cinematic #campaign02 .path{min-height:158px}@media(max-width:660px){.cinematic #campaign02 .campaign-paths{margin:18px 0 10px}.cinematic #campaign02 .path{min-height:0}}
+
+/* Keep the documented INR quotation readable without widening mobile layouts. */
+.cinematic .visual-outcome{grid-template-columns:minmax(0,1fr) minmax(0,auto)}.cinematic .visual-outcome strong{font-size:clamp(44px,6.2vw,88px);letter-spacing:-.06em;white-space:nowrap}.cinematic .guide-nav button[data-act="4"] strong{font-size:clamp(28px,3.5vw,48px);letter-spacing:-.055em}.cinematic .guide-stat{min-width:0}.cinematic .guide-stat strong{overflow-wrap:anywhere}@media(max-width:850px){.cinematic .visual-outcome{grid-template-columns:minmax(0,1fr)}.cinematic .visual-outcome p{max-width:none}.cinematic .visual-outcome strong{font-size:clamp(42px,9vw,70px)}}

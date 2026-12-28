@@ -52,3 +52,21 @@ test("stage filter keeps one consistent active control and visible count", () =>
   listeners.get("all")(); assert.equal(records.filter(r=>!r.hidden).length,5);
   assert.equal(count.textContent,"5 records");
 });
+
+test("authenticated inbox review is distinct from original screenshots and private records", () => {
+  assert.equal((html.match(/data-observation="/g) || []).length, 9);
+  assert.match(html, /twelve distinct pitch threads/i);
+  assert.match(html, /not a full inbox export/i);
+  assert.match(html, /quoted · not paid/i);
+  assert.match(html, /not a formal approved invoice, acceptance or collected revenue/i);
+  assert.match(html, /not reconcile the separate owner-reported USD 800/i);
+  assert.match(html, /walkthrough link.*marked seen/i);
+  const itemBreakdown = html.match(/<dl class="ev-quote-lines">([\s\S]*?)<\/dl>/)[1];
+  const amounts = [...itemBreakdown.matchAll(/<dd>₹([\d,]+)<\/dd>/g)].map(m => Number(m[1].replace(/,/g, "")));
+  assert.equal(amounts.length, 8);
+  assert.equal(amounts.slice(0, 7).reduce((a,b)=>a+b, 0), amounts[7]);
+  assert.equal(amounts[7], 45000);
+  const review = html.split('id="linkedin-review"')[1].split('id="records"')[0];
+  assert.doesNotMatch(review, /https?:\/\/|\+91\s*\d|@gmail\.com|linkedin\.com\/in\//i);
+  assert.match(review, /paraphrased review notes/i);
+});

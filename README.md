@@ -5,19 +5,19 @@
 
 **Aahana Ahir · India → Dubai, UAE · October 2026**
 
-> I took a B2B business concept from LinkedIn outreach through discovery, agreement and website delivery. One paying customer, $800 in reported revenue, a corrected owner-reported agreement on October 23, and approximately one month of implementation.
+> I explored a B2B business concept through LinkedIn outreach, discovery, a dated ₹45,000 itemized quotation and a shared website walkthrough. The public FreeZone B2B artifact supports my technical contribution. The historical $800 revenue and Oct 23 agreement remain owner-reported, not established by the quotation.
 
 | **100** | **250** | **55** | **45** | **1** | **$800** |
 |---:|---:|---:|---:|---:|---:|
-| Researched | Unique pitches | Positive replies | Meetings | Customer | Paid revenue |
+| Reported research | Reported pitches | Reported positive replies | Reported meetings | Reported customer | Reported revenue |
 
-Historical totals and the agreement/payment remain owner-reported. Four selected LinkedIn excerpts document outreach, requirements and a pricing inquiry; one received draft-based feedback email is also registered. Research and outreach are separate totals, formal priced quotations are unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
+Historical totals and the agreement/payment remain owner-reported. The five original redacted records are preserved; the Dec 28 authenticated LinkedIn inbox review documents twelve distinct pitch threads, positive interest, a commercial quotation and walkthrough sharing. Research and outreach are separate totals, the full formal quotation count is unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
 
 ## New: commercial evidence dossier
 
 [Inspect the redacted evidence chronology](https://zero-to-pipeline-aahana.vercel.app/evidence.html) · [Evidence register and source limitations](docs/EVIDENCE_REGISTER.md)
 
-Four selected, owner-supplied LinkedIn screenshots cover two threads and one commercial inquiry. A fifth record shows a received December 21 email matching a suggested testimonial draft; its sender's project-manager affiliation and permission to publish are owner-reported. Oct 21 → Oct 23 is two calendar days from visible outreach to pricing inquiry, not independently established time to close. The owner corrected the agreement date to Oct 23, superseding the former Oct 10/eight-day claim. Original payment, call and acceptance records remain pending.
+Four original LinkedIn screenshots and one draft-based feedback email remain intact. **Nine new dated observations** from a Dec 28 authenticated LinkedIn inbox review cover a twelve-thread pitch sample, agency interest, call references, technical requirements, revisions, a **₹45,000 itemized quotation (Nov 13)** and a walkthrough link marked seen (Nov 14). The review is paraphrased and redacted, not a complete export or independent audit. The quote is not acceptance or payment and does not reconcile the reported $800. The original screenshot showed Oct 21 → Oct 23 as outreach to inquiry; the live inbox displayed the inquiry on Oct 22 and reply on Oct 23. Timezone is unknown. The corrected Oct 23 agreement remains owner-reported; original payment, completed call logs and acceptance remain unconfirmed.
 
 ## Pipeline Lab — recruiter walkthrough
 
@@ -80,10 +80,14 @@ The customer knew how he wanted his B2B business to work. He needed someone to t
 | October 20 | Visible separate agency prospect pitch; no response shown. |
 | October 21 | Initial visible outreach in the thread identified with the FreeZone engagement. |
 | Day not visible | Prospect describes desired B2B features; Aahana replies with solution scope. |
-| October 23 | Visible pricing/time inquiry; owner reports agreement on the same date (not shown in the screenshot). |
-| Following month | I built FreeZone B2B, incorporated requested changes and upgrades, and delivered the site. |
+| October 22–23 | Price/time inquiry and response (display dates differ from screenshot timezone); owner reports Oct 23 agreement, not shown. |
+| October 24–29 | Call references and follow-up; no completed meeting log. |
+| October 25 | Prospect-shared technical brief. |
+| November 2, 11–12 | Draft and codebase discussions; implementation planning. |
+| November 13 | ₹45,000 seller's itemized quotation; no accepted invoice or payment. |
+| November 14–19 | Walkthrough link shared and marked seen; follow-ups, no sign-off shown. |
 
-Oct 23 is the corrected reported agreement. The 21 days from reported Oct 2 campaign start to reported Oct 23 agreement are owner-reported; the visible two days from Oct 21 outreach to Oct 23 inquiry are distinct. Older downloadable materials may contain the superseded Oct 10/eight-day claim.
+Oct 23 is the corrected reported agreement. The 21 days from reported Oct 2 campaign start to reported Oct 23 agreement are owner-reported; the original screenshot's visible two calendar days from outreach to inquiry are distinct; the later inbox displayed the inquiry Oct 22 with a reply Oct 23, with timezone unknown. Older downloadable materials may contain the superseded Oct 10/eight-day claim.
 
 ## Read the numbers
 
@@ -95,9 +99,9 @@ Oct 23 is the corrected reported agreement. The 21 days from reported Oct 2 camp
 | Paying customers | 1 | 0.4% |
 | Paid revenue | $800 | $3.20 per proposal |
 
-**Why does the replay show 100 dots?** Each dot represents one person in the initial research pool. The overlap with the 250 outreach proposals is unknown. I keep those totals separate. Outreach proposals were initial pitches, and the number of formal price quotes is unknown.
+**Why does the replay show 100 dots?** Each dot represents one person in the initial research pool. The overlap with the 250 outreach proposals is unknown. I keep those totals separate. Outreach proposals were initial pitches, and the total number of formal price quotes is unknown. A ₹45,000 seller quotation is documented for this opportunity.
 
-These are my reported totals. The repository includes one owner-reported customer record and selected redacted conversation excerpts; payment documents are not included. The ratios describe activity volume. For example, 45 meetings divided by 250 pitches gives 18 meetings per 100 pitches. Without linked records, I cannot say how many different people attended or which message worked best.
+These are my reported totals. The repository includes one owner-reported customer record and selected redacted conversation excerpts; the authenticated inbox review adds quote and follow-up evidence, but payment documents are not included. The ratios are based on reported aggregates, not the selected twelve-thread sample. For example, 45 meetings divided by 250 pitches gives 18 meetings per 100 pitches. Without linked records, I cannot say how many different people attended or which message worked best.
 
 **What I would measure next.** I would link each pitch to a prospect ID, record first meetings separately from follow-ups, and capture a reason when an opportunity ends. That would let me investigate where deals stalled before changing the pitch.
 
@@ -141,7 +145,7 @@ Migration: export JSON from the previous local workspace, then sign in and use R
 
 Local static experience: `python3 -m http.server 8000 --directory dist`. Private API: deploy from repo root with the supplied Vercel output-directory configuration, install dependencies, and set the above server-only environment variables. Run `node --test tests/*.test.cjs` and `python analytics/check.py`. For single-owner key rotation, change the sensitive digest in the deployment environment, redeploy and clear prior session tokens under explicit operator authorization. A full independent security review has not been performed.
 
-The historical sale remains owner-reported. The dossier publishes selected redacted outreach excerpts and a received draft-based feedback email. The named LinkedIn prospect is shown with owner-reported consent; unrelated identity/inbox details and the email sender's identifiers are masked. Payment records, call logs and independently authored or authenticated endorsement are not included.
+The historical sale remains owner-reported. The dossier publishes selected redacted outreach excerpts, a received draft-based feedback email and anonymized summaries from the authenticated LinkedIn inbox review. The named LinkedIn prospect is shown with owner-reported consent; unrelated identity/inbox details and the email sender's identifiers are masked. Payment records, call logs and independently authored or authenticated endorsement are not included.
 
 ## Release 8 — commercial operations
 

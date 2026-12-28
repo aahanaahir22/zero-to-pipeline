@@ -26,7 +26,7 @@ with sync_playwright() as p:
         page.locator('[data-cap="experiment"]').click()
         assert page.locator('#cap-detail a').first.get_attribute('href')=='experiment.html'
         page.locator('#guide-next').click();assert 'Interest' in page.locator('#guide-body').inner_text()
-        page.locator('[data-act="4"]').click();assert '$800' in page.locator('#guide-body').inner_text()
+        page.locator('[data-act="4"]').click();assert '₹45,000' in page.locator('#guide-body').inner_text() and 'NOT COLLECTED' in page.locator('#guide-body').inner_text()
         assert page.locator('#engine-mode').inner_text()=='DELIVERY'
         base=page.locator('#decision-output').inner_text()
         page.locator('input[name=offer][value=discount]').check()

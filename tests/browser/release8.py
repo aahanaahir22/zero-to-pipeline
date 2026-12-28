@@ -29,6 +29,22 @@ with sync_playwright() as p:
     page.keyboard.press('Tab');assert page.evaluate('document.activeElement !== document.body')
     assert page.locator('h1').count()==1
     assert page.locator('input:not([type=hidden]),textarea,select').evaluate_all('(els)=>els.every(e=>e.labels?.length || e.getAttribute("aria-label"))'),(name,path)
+   page.goto(base+'evidence.html')
+   assert page.locator('[data-observation]').count()==9
+   assert page.locator('[data-stage]').count()==5
+   assert '₹45,000' in page.locator('.ev-quote-total').inner_text()
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(name,width,'evidence')
+   page.locator('[data-filter="commercial"]').click()
+   assert page.locator('#ev-count').inner_text()=='1 record'
+   assert page.locator('[data-observation]:visible').count()==9
+   page.locator('[data-filter="all"]').click()
+   assert page.locator('#ev-count').inner_text()=='5 records'
+   page.goto(base+'index.html')
+   assert '₹45,000' in page.locator('.visual-outcome').inner_text()
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(name,width,'homepage')
+   page.locator('[data-act="4"]').click()
+   assert '₹45,000' in page.locator('#guide-body').inner_text()
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(name,width,'guide')
    assert not errors,errors
    page.close()
    print(name,width,'workbook download, pilot consent export, guarded routes, local-model status, keyboard and labels passed')
