@@ -22,11 +22,18 @@ HubSpot retains its existing authenticated read-only connector and receipt. Test
 | Postman/Newman | Importable public fixture and read-only provider collections; CI local practice collection execution |
 | HubSpot | Existing private read connector; live verification independently pending |
 | Salesforce/SOQL | Sandbox-approved read adapter, four object checks and mocked authorization tests; actual org credentials pending |
-| n8n | Importable inactive manual workflow, tested Code-node logic; native runtime not yet executed |
+| n8n | Native manual workflow imported and executed in isolated Docker (n8n 3.7.6); 42 fictional opportunities, 7 internal suggestions, 0 external writes. [CI evidence](https://github.com/aahanaahir22/zero-to-pipeline/actions/runs/52363617745) |
 | Power BI | Power Query M, DAX measure definitions, data and five report specifications; actual Desktop report not yet verified |
 | Tableau | Data and calculation/report specifications; native workbook and publication pending |
 | GA4 / Ads / Looker Studio / Apollo / Power Automate | Not connected; do not list as hands-on completed unless exercised in actual service |
 | Excel | Existing commercial workbook retained |
-| Google Sheets | Reporting handoff uses the synthetic snapshot; native import evidence tracked separately |
+| Google Sheets | Native 4-tab workbook imported, live formulas and 7 KPI outputs reconciled; filters and source-year labels verified. Private workbook not published. No scheduled n8n-to-Sheets sync claimed. |
 
 Official docs: https://developers.hubspot.com/docs/getting-started/account-types ; https://developer.salesforce.com/docs/platform/api-rest/guide/quickstart-dev-org.html ; https://docs.n8n.io/ ; https://learning.postman.com/docs/reference/newman-cli/migrate-to-postman-cli/ .
+
+## Verification record — 29 December 2026
+
+- [Shared commercial training CI](https://github.com/aahanaahir22/zero-to-pipeline/actions/runs/52362754330): native PostgreSQL 16 assertions, Pandas comparison, 6 new Node tests, 4 Newman requests / 6 assertions / 0 failures, desktop and mobile Chromium screenshots.
+- [Native n8n](https://github.com/aahanaahir22/zero-to-pipeline/actions/runs/52363617745): manual trigger → read-only public synthetic JSON → validated hygiene results. Pipeline USD 212,500; weighted USD 112,375; seven stale suggestions; zero external writes. The disposable runner does not host a production automation service.
+- Native Google Sheets private reporting workbook contains Summary, Opportunities, Leads, Market indicators. Verified in Sheets (not just an exported XLSX): 22 open, 13 fictional won, 7 fictional lost, 65% closed win rate, 70% lead conversion, and the same open/weighted pipeline totals. The external private link is deliberately not published.
+- Salesforce and HubSpot live sandbox verification, native BI files/publishing, GA4, live ad reporting and customer outcomes remain unverified. No unsupported adoption claims.
