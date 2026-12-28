@@ -3,3 +3,5 @@
 
 .brief>header{background:#0c2b23;color:#fff3df;padding:20px 24px;border-left:4px solid #dba566}.brief>header .section-kicker{color:#a9ebc7;margin-bottom:10px}.brief>header .intro{color:#d4e6d9;margin-bottom:0}.brief-kpis b{color:#235e46}.brief-kpis div:last-child b{color:#9c631e}.brief-kpis{border-color:#a3bdab}.brief h2{color:#12372b}
 @media print{.brief>header{padding:20px 24px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.brief>header .intro{margin-bottom:0}.brief section{margin-top:18px}.brief footer{margin-top:16px}}
+
+.brief-kpis>div{min-width:0}.brief-kpis>div:last-child b{font-size:clamp(22px,3.5vw,31px);overflow-wrap:anywhere}.brief nav{flex-wrap:wrap;gap:8px}
