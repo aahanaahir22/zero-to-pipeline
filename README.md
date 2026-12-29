@@ -1,5 +1,5 @@
 # ZERO / PIPELINE
-### Real-world customer acquisition · International B2B sales · Commercial intelligence
+### B2B acquisition case study and commercial analytics
 
 [![Live project](https://img.shields.io/badge/LIVE-INTERACTIVE%20CASE-dfff42?style=for-the-badge&labelColor=15251d)](https://zero-to-pipeline-aahana.vercel.app/) [![Commercial integrity](https://github.com/aahanaahir22/zero-to-pipeline/actions/workflows/verify.yml/badge.svg)](https://github.com/aahanaahir22/zero-to-pipeline/actions/workflows/verify.yml)
 
@@ -13,7 +13,18 @@
 
 Historical totals and the agreement/payment remain owner-reported. The five original redacted records are preserved; the Dec 28 authenticated LinkedIn inbox review documents twelve distinct pitch threads, positive interest, a commercial quotation and walkthrough sharing. Research and outreach are separate totals, the full formal quotation count is unknown, and meetings may include repeated attendees. [Metric dictionary](docs/DATA_DICTIONARY.md).
 
-## New: commercial evidence dossier
+## Review the strongest evidence first
+
+| Review area | Start here |
+|---|---|
+| Sales and discovery | [Redacted evidence dossier](https://zero-to-pipeline-aahana.vercel.app/evidence.html): selected outreach, scope discussions, the dated quotation and walkthrough sharing. |
+| Revenue operations | [Revenue Intelligence](https://zero-to-pipeline-aahana.vercel.app/revops/): synthetic training snapshot, forecasts, exports and reconciliation. |
+| Marketing experimentation | [Experiment decision lab](https://zero-to-pipeline-aahana.vercel.app/experiment.html): assignment checks, confidence intervals and decision memos on labeled practice fixtures. |
+| Technical delivery | [Public FreeZone B2B artifact](https://freezoneb2b.vercel.app/) and [engineering evidence](docs/ARCHITECTURE.md). |
+
+Historical outreach totals, agreement and payment remain owner-reported; the training and experiment datasets are synthetic. The quotation is not proof of payment.
+
+## Commercial evidence dossier
 
 [Inspect the redacted evidence chronology](https://zero-to-pipeline-aahana.vercel.app/evidence.html) · [Evidence register and source limitations](docs/EVIDENCE_REGISTER.md)
 
